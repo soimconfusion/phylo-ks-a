@@ -1,0 +1,201 @@
+accession,organism,taxid,classes,domain,domain_label,domain_id,locus_tag,protein_start,protein_end,domain_subtype,seq_source,class_group,length,seq_id
+BGC0000004,Aspergillus oryzae,5062,PKS/Unknown,KS,PKS_KS,nrpspksdomains_pksA_PKS_KS.1,pksA,374,805,Iterative-KS,asdomain_translation,PKS,431,KS0001_BGC0000004
+BGC0000011,Aspergillus ochraceoroseus,138278,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ACH72901.1_PKS_KS.1,ACH72901.1,972,1350,Iterative-KS,asdomain_translation,PKS,378,KS0002_BGC0000011
+BGC0000018,Streptomyces eurythermus,42237,PKS/Unknown,KS,PKS_KS,nrpspksdomains_angAI_PKS_KS.3,angAI,2556,2982,Modular-KS,asdomain_translation,PKS,426,KS0003_BGC0000018
+BGC0000022,Aspergillus nidulans FGSC A4,227321,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AN1036.2_PKS_KS.1,AN1036.2,14,412,Iterative-KS,asdomain_translation,PKS,398,KS0004_BGC0000022
+BGC0000042,Streptomyces sp. MJ635-86F5,1321967,PKS/Unknown,KS,PKS_KS,nrpspksdomains_cmiP4_PKS_KS.2,cmiP4,1127,1554,Modular-KS,asdomain_translation,PKS,427,KS0005_BGC0000042
+BGC0000045,Aspergillus terreus,33178,PKS/Unknown,KS,PKS_KS,nrpspksdomains_curS2_PKS_KS.1,curS2,368,799,Iterative-KS,asdomain_translation,PKS,431,KS0006_BGC0000045
+BGC0000050,Streptomyces aculeolatus,270689,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ABB88519.1_PKS_KS.3,ABB88519.1,2780,3205,Modular-KS,asdomain_translation,PKS,425,KS0007_BGC0000050
+BGC0000052,Streptomyces aizunensis,255848,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AAX98184.1_PKS_KS.2,AAX98184.1,1690,2119,Modular-KS,asdomain_translation,PKS,429,KS0008_BGC0000052
+BGC0000073,Streptomyces halstedii,1944,PKS/Unknown,KS,PKS_KS,nrpspksdomains_hlsC_PKS_KS.1,hlsC,36,461,Modular-KS,asdomain_translation,PKS,425,KS0009_BGC0000073
+BGC0000091,Streptomyces sp. CNQ-617,483421,PKS/Unknown,KS,PKS_KS,nrpspksdomains_marX_PKS_KS.2,marX,501,957,Enediyne-KS,asdomain_translation,PKS,456,KS0010_BGC0000091
+BGC0000096,Streptomyces mycarofaciens,1949,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ctg1_orf27_PKS_KS.3,ctg1_orf27,2526,2951,Modular-KS,asdomain_translation,PKS,425,KS0011_BGC0000096
+BGC0000099,Talaromyces marneffei,37727,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ADH01663.1_PKS_KS.1,ADH01663.1,378,794,Iterative-KS,asdomain_translation,PKS,416,KS0012_BGC0000099
+BGC0000103,Mycobacterium ulcerans Agy99,362242,PKS/Unknown,KS,PKS_KS,nrpspksdomains_MUP040c_PKS_KS.9,MUP040c,15109,15531,Modular-KS,asdomain_translation,PKS,422,KS0013_BGC0000103
+BGC0000110,Streptomyces orinoci,67339,PKS/Type I,KS,PKS_KS,nrpspksdomains_norB_PKS_KS.1,norB,36,461,Modular-KS,asdomain_translation,PKS,425,KS0014_BGC0000110
+BGC0000111,Streptomyces carzinostaticus,1897,PKS/Unknown,KS,PKS_KS,nrpspksdomains_BAD38875.1_PKS_KS.1,BAD38875.1,38,466,Hybrid-KS,asdomain_translation,PKS,428,KS0015_BGC0000111
+BGC0000112,Streptomyces carzinostaticus subsp. neocarzinostaticus,167636,PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_AAM77986.1_PKS_KS.1,AAM77986.1,0,418,Modular-KS,asdomain_translation,PKS,418,KS0016_BGC0000112
+BGC0000126,Streptomyces platensis,58346,PKS/Unknown,KS,PKS_KS,nrpspksdomains_pldAII_PKS_KS.3,pldAII,3663,4088,Modular-KS,asdomain_translation,PKS,425,KS0017_BGC0000126
+BGC0000129,Aspergillus fumigatus Af293,330879,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AFUA_6G13930_PKS_KS.1,AFUA_6G13930,6,441,Iterative-KS,asdomain_translation,PKS,435,KS0018_BGC0000129
+BGC0000133,Amycolatopsis orientalis,31958,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AFI57007.1_PKS_KS.1,AFI57007.1,38,461,Modular-KS,asdomain_translation,PKS,423,KS0019_BGC0000133
+BGC0000136,Amycolatopsis mediterranei S699,713604,PKS/Unknown,KS,PKS_KS,nrpspksdomains_rifA_PKS_KS.3,rifA,3173,3595,Modular-KS,asdomain_translation,PKS,422,KS0020_BGC0000136
+BGC0000137,Salinispora arenicola CNS-205,391037,PKS/Unknown,KS,PKS_KS,nrpspksdomains_Sare_1246_PKS_KS.2,Sare_1246,2305,2730,Modular-KS,asdomain_translation,PKS,425,KS0021_BGC0000137
+BGC0000141,Streptomyces achromogenes subsp. rubradiris,285531,PKS/Unknown,KS,PKS_KS,nrpspksdomains_rubB_PKS_KS.1,rubB,36,462,Modular-KS,asdomain_translation,PKS,426,KS0022_BGC0000141
+BGC0000148,Saccharopolyspora spinosa,60894,PKS/Type I,KS,PKS_KS,nrpspksdomains_spnE_PKS_KS.1,spnE,35,460,Modular-KS,asdomain_translation,PKS,425,KS0023_BGC0000148
+BGC0000151,Streptomyces ambofaciens ATCC 23877,278992,PKS/Type I; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_SAMR0474_PKS_KS.4,SAMR0474,4588,5002,Modular-KS,asdomain_translation,PKS,414,KS0024_BGC0000151
+BGC0000152,Aspergillus nidulans,162425,PKS/Unknown,KS,PKS_KS,nrpspksdomains_stcJ_PKS_KS.1,stcJ,947,1323,Iterative-KS,asdomain_translation,PKS,376,KS0025_BGC0000152
+BGC0000159,Streptomyces spiroverticillatus,67366,PKS/Type I,KS,PKS_KS,nrpspksdomains_ttmH_PKS_KS.3,ttmH,3815,4239,Modular-KS,asdomain_translation,PKS,424,KS0026_BGC0000159
+BGC0000160,Aspergillus terreus NIH2624,341663,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ATEG_06275_PKS_KS.1,ATEG_06275,46,471,Iterative-KS,asdomain_translation,PKS,425,KS0027_BGC0000160
+BGC0000166,Streptomyces fradiae,1906,PKS/Unknown,KS,PKS_KS,nrpspksdomains_tylG_rename2_PKS_KS.2,tylG_rename2,1557,1984,Modular-KS,asdomain_translation,PKS,427,KS0028_BGC0000166
+BGC0000171,Streptomyces himastatinicus ATCC 53653,457427,PKS/Type I,KS,PKS_KS,nrpspksdomains_smdI_PKS_KS.4,smdI,3802,4229,Trans-AT-KS,asdomain_translation,PKS,427,KS0029_BGC0000171
+BGC0000177,Streptomyces platensis subsp. rosaceus,684832,PKS/Type I,KS,PKS_KS,nrpspksdomains_ACY01390.1_PKS_KS.1,ACY01390.1,13,443,Trans-AT-KS,asdomain_translation,PKS,430,KS0030_BGC0000177
+BGC0000198,Salinispora arenicola CNB527,1137250,PKS/Type II; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_B033_RS0101660_PKS_KS.1,B033_RS0101660,6,391,Iterative-KS,asdomain_translation,PKS,385,KS0031_BGC0000198
+BGC0000202,Kibdelosporangium sp. MJ126-NF4,703222,PKS/Unknown,KS,PKS_KS,nrpspksdomains_azicA_PKS_KS.1,azicA,5,398,Iterative-KS,asdomain_translation,PKS,393,KS0032_BGC0000202
+BGC0000202,Kibdelosporangium sp. MJ126-NF4,703222,PKS/Unknown,KS,PKS_KS,nrpspksdomains_azicB_PKS_KS.1,azicB,63,402,Iterative-KS,asdomain_translation,PKS,339,KS0033_BGC0000202
+BGC0000204,Streptomyces sp. A2991200,431672,PKS/Type II,KS,PKS_KS,nrpspksdomains_benA_PKS_KS.1,benA,8,398,Iterative-KS,asdomain_translation,PKS,390,KS0034_BGC0000204
+BGC0000210,Streptomyces griseus subsp. griseus,67263,PKS/Type II; saccharide/oligosaccharide,KS,PKS_KS,nrpspksdomains_cmmP_PKS_KS.1,cmmP,7,394,Iterative-KS,asdomain_translation,PKS,387,KS0035_BGC0000210
+BGC0000212,Streptomyces sp. SPB074,465543,PKS/Type II,KS,PKS_KS,nrpspksdomains_SSBG_00494_PKS_KS.1,SSBG_00494,8,398,Iterative-KS,asdomain_translation,PKS,390,KS0036_BGC0000212
+BGC0000237,Streptomyces sanglieri,193460,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lcz31_PKS_KS.1,lcz31,5,391,Iterative-KS,asdomain_translation,PKS,386,KS0037_BGC0000237
+BGC0000238,Streptomyces rishiriensis,68264,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lct31_PKS_KS.1,lct31,5,388,Iterative-KS,asdomain_translation,PKS,383,KS0038_BGC0000238
+BGC0000242,Streptomyces tendae,1932,PKS/Unknown,KS,PKS_KS,nrpspksdomains_llpE_PKS_KS.1,llpE,50,403,Iterative-KS,asdomain_translation,PKS,353,KS0039_BGC0000242
+BGC0000256,Actinomadura hibisca,68565,PKS/Unknown,KS,PKS_KS,nrpspksdomains_pdmA_PKS_KS.1,pdmA,11,396,Iterative-KS,asdomain_translation,PKS,385,KS0040_BGC0000256
+BGC0000260,Hahella chejuensis KCTC 2396,349521,PKS/Unknown,KS,PKS_KS,nrpspksdomains_hapJ_PKS_KS.1,hapJ,35,475,Hybrid-KS,asdomain_translation,PKS,440,KS0041_BGC0000260
+BGC0000261,Streptomyces sp. R1128,140437,PKS/Unknown,KS,PKS_KS,nrpspksdomains_zhuB_PKS_KS.1,zhuB,1,391,Iterative-KS,asdomain_translation,PKS,390,KS0042_BGC0000261
+BGC0000262,Streptomyces sp. PGA64,161235,PKS/Type II; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_AAK57525.1_PKS_KS.1,AAK57525.1,4,396,Iterative-KS,asdomain_translation,PKS,392,KS0043_BGC0000262
+BGC0000263,Streptomyces ravidus,691266,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ravA_PKS_KS.1,ravA,5,416,Iterative-KS,asdomain_translation,PKS,411,KS0044_BGC0000263
+BGC0000263,Streptomyces ravidus,691266,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ravB_PKS_KS.1,ravB,3,400,Iterative-KS,asdomain_translation,PKS,397,KS0045_BGC0000263
+BGC0000266,Streptomyces collinus,42684,PKS/Unknown,KS,PKS_KS,nrpspksdomains_rubB_PKS_KS.1,rubB,83,382,Iterative-KS,asdomain_translation,PKS,299,KS0046_BGC0000266
+BGC0000269,Streptomyces sp. SF2575,746675,PKS/Type II; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_ssfB_PKS_KS.1,ssfB,12,408,Iterative-KS,asdomain_translation,PKS,396,KS0047_BGC0000269
+BGC0000275,Streptomyces glaucescens,1907,PKS/Type II,KS,PKS_KS,nrpspksdomains_tcmL_PKS_KS.1,tcmL,9,406,Iterative-KS,asdomain_translation,PKS,397,KS0048_BGC0000275
+BGC0000335,Cystobacter fuscus,43,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_ctmA_PKS_KS.1,ctmA,683,1106,Hybrid-KS,asdomain_translation,Hybrid,423,KS0049_BGC0000335
+BGC0000365,Mycolicibacterium smegmatis MC2 155,246196,NRPS/Type I,KS,PKS_KS,nrpspksdomains_pks_PKS_KS.2,pks,1561,1986,Modular-KS,asdomain_translation,NRPS,425,KS0050_BGC0000365
+BGC0000459,Streptomyces griseoviridis,45398,NRPS/Type I; PKS/Trans-AT type I,KS,PKS_KS,nrpspksdomains_AGN74892.1_PKS_KS.2,AGN74892.1,1776,2203,Trans-AT-KS,asdomain_translation,Hybrid,427,KS0051_BGC0000459
+BGC0000467,Yersinia enterocolitica,630,NRPS/Type I,KS,PKS_KS,nrpspksdomains_irp1_PKS_KS.1,irp1,28,450,Hybrid-KS,asdomain_translation,NRPS,422,KS0052_BGC0000467
+BGC0000609,Nocardia sp. ATCC 202099,930400,ribosomal/RiPP,KS,PKS_KS,nrpspksdomains_noc-11_PKS_KS.1,noc-11,32,444,Modular-KS,asdomain_translation,Other,412,KS0053_BGC0000609
+BGC0000836,Escherichia coli CFT073,199310,other/other,KS,PKS_KS,nrpspksdomains_c1186_PKS_KS.1,c1186,83,408,Iterative-KS,asdomain_translation,Other,325,KS0054_BGC0000836
+BGC0000862,Shewanella pneumatophori,314092,other/other,KS,PKS_KS,nrpspksdomains_AAB81123.1_PKS_KS.1,AAB81123.1,32,486,Trans-AT-KS,asdomain_translation,Other,454,KS0055_BGC0000862
+BGC0000961,Burkholderia thailandensis E264,271848,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_BTH_II1235_PKS_KS.1,BTH_II1235,42,473,Hybrid-KS,asdomain_translation,Hybrid,431,KS0056_BGC0000961
+BGC0000963,Streptomyces verticillus,29309,NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_blmVIII_PKS_KS.1,blmVIII,21,448,Hybrid-KS,asdomain_translation,Hybrid,427,KS0057_BGC0000963
+BGC0000968,Penicillium expansum,27334,NRPS/Type I; PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_cheA_PKS_KS.1,cheA,8,440,Iterative-KS,asdomain_translation,Hybrid,432,KS0058_BGC0000968
+BGC0000983,Aspergillus clavatus NRRL 1,344612,NRPS/Type I; PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_ACLA_078660_PKS_KS.1,ACLA_078660,10,447,Iterative-KS,asdomain_translation,Hybrid,437,KS0059_BGC0000983
+BGC0000993,Chromobacterium violaceum,536,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_depC_PKS_KS.1,depC,34,453,Hybrid-KS,asdomain_translation,Hybrid,419,KS0060_BGC0000993
+BGC0000995,Pseudomonas sp. 2663,764483,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_fr9G_PKS_KS.1,fr9G,949,1382,Trans-AT-KS,asdomain_translation,Hybrid,433,KS0061_BGC0000995
+BGC0001006,Salinispora tropica CNB-440,369723,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Strop_3056_PKS_KS.1,Strop_3056,646,1070,Modular-KS,asdomain_translation,Hybrid,424,KS0062_BGC0001006
+BGC0001010,Melittangium lichenicola,45,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_melF_PKS_KS.1,melF,40,466,Hybrid-KS,asdomain_translation,Hybrid,426,KS0063_BGC0001010
+BGC0001015,Planktothrix agardhii NIVA-CYA 126/8,388467,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_mcyE_PKS_KS.1,mcyE,35,458,Hybrid-KS,asdomain_translation,Hybrid,423,KS0064_BGC0001015
+BGC0001024,Stigmatella aurantiaca DW4/3-1,378806,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_mtaB_PKS_KS.1,mtaB,109,532,Hybrid-KS,asdomain_translation,Hybrid,423,KS0065_BGC0001024
+BGC0001028,Nostoc sp. GSV224,76334,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_nosB_PKS_KS.1,nosB,14,441,Hybrid-KS,asdomain_translation,Hybrid,427,KS0066_BGC0001028
+BGC0001048,Streptoalloteichus hindustanus,2017,NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring,KS,PKS_KS,nrpspksdomains_tlmVIII_PKS_KS.1,tlmVIII,8,434,Hybrid-KS,asdomain_translation,Hybrid,426,KS0067_BGC0001048
+BGC0001057,Fusarium graminearum,5518,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_PKS13_PKS_KS.1,PKS13,366,793,Iterative-KS,asdomain_translation,Hybrid,427,KS0068_BGC0001057
+BGC0001059,Bacillus cereus,1396,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_zmaA_PKS_KS.1,zmaA,12,438,Hybrid-KS,asdomain_translation,Hybrid,426,KS0069_BGC0001059
+BGC0001070,Streptomyces collinus Tu 365,1214242,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_kirAVI_PKS_KS.2,kirAVI,1707,2129,Modular-KS,asdomain_translation,Hybrid,422,KS0070_BGC0001070
+BGC0001088,Xanthomonas albilineans,29447,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_albI_PKS_KS.1,albI,733,1168,Trans-AT-KS,asdomain_translation,Hybrid,435,KS0071_BGC0001088
+BGC0001101,Streptomyces atroolivaceus,66869,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_LnmJ_PKS_KS.4,LnmJ,5390,5818,Trans-AT-KS,asdomain_translation,Hybrid,428,KS0072_BGC0001101
+BGC0001106,Streptomyces albus,1888,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_ozmH_PKS_KS.5,ozmH,6553,6969,Trans-AT-KS,asdomain_translation,Hybrid,416,KS0073_BGC0001106
+BGC0001130,Xenorhabdus budapestensis,290110,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Xbud_02635_PKS_KS.1,Xbud_02635,3,451,Hybrid-KS,asdomain_translation,Hybrid,448,KS0074_BGC0001130
+BGC0001141,Penicillium brefeldianum,1131482,PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_AIA58899.1_PKS_KS.1,AIA58899.1,21,447,Iterative-KS,asdomain_translation,PKS,426,KS0075_BGC0001141
+BGC0001159,Streptomyces sp. CNQ-418,467194,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_mpy7_PKS_KS.1,mpy7,11,435,Hybrid-KS,asdomain_translation,Hybrid,424,KS0076_BGC0001159
+BGC0001162,Moorea producens JHB,1454205,PKS/Type I,KS,PKS_KS,nrpspksdomains_AHH34189.1_PKS_KS.1,AHH34189.1,39,500,Trans-AT-KS,asdomain_translation,PKS,461,KS0077_BGC0001162
+BGC0001172,Streptomyces sp. CNH-287,1288082,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_clz11_PKS_KS.1,clz11,72,417,Iterative-KS,asdomain_translation,Hybrid,345,KS0078_BGC0001172
+BGC0001195,Nocardiopsis sp. CMB-M0232,1231934,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_AJW65407.1_PKS_KS.2,AJW65407.1,1024,1443,Modular-KS,asdomain_translation,Hybrid,419,KS0079_BGC0001195
+BGC0001237,Salinispora pacifica DSM 45543 = CNS-863,999542,PKS/Unknown,KS,PKS_KS,nrpspksdomains_tlmG_PKS_KS.1,tlmG,13,424,Hybrid-KS,asdomain_translation,PKS,411,KS0080_BGC0001237
+BGC0001245,Lasiodiplodia theobromae,45133,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lasS1_PKS_KS.1,lasS1,11,436,Iterative-KS,asdomain_translation,PKS,425,KS0081_BGC0001245
+BGC0001264,Phoma betae,1979465,PKS/Unknown,KS,PKS_KS,nrpspksdomains_bet1_PKS_KS.1,bet1,10,442,Iterative-KS,asdomain_translation,PKS,432,KS0082_BGC0001264
+BGC0001281,Ustilago maydis 521,237631,PKS/Unknown,KS,PKS_KS,nrpspksdomains_UMAG_06414_PKS_KS.1,UMAG_06414,502,934,Iterative-KS,asdomain_translation,PKS,432,KS0083_BGC0001281
+BGC0001293,Streptomyces sp. NCIB 11649,1756463,PKS/Unknown,KS,PKS_KS,nrpspksdomains_cycB_PKS_KS.1,cycB,36,459,Modular-KS,asdomain_translation,PKS,423,KS0084_BGC0001293
+BGC0001298,Streptomyces calvus,67282,PKS/Type I,KS,PKS_KS,nrpspksdomains_AGY30676.1_PKS_KS.4,AGY30676.1,4435,4858,Modular-KS,asdomain_translation,PKS,423,KS0085_BGC0001298
+BGC0001300,Streptomyces sp. CNH365,1714301,PKS/Unknown,KS,PKS_KS,nrpspksdomains_atcD_PKS_KS.4,atcD,5534,5958,Trans-AT-KS,asdomain_translation,PKS,424,KS0086_BGC0001300
+BGC0001303,Micromonospora sp. RL09-050-HVF-A,1703433,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lobA_PKS_KS.1,lobA,35,459,Modular-KS,asdomain_translation,PKS,424,KS0087_BGC0001303
+BGC0001303,Micromonospora sp. RL09-050-HVF-A,1703433,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lobR_PKS_KS.4,lobR,5291,5717,Modular-KS,asdomain_translation,PKS,426,KS0088_BGC0001303
+BGC0001305,Fusarium fujikuroi IMI 58289,1279085,PKS/Unknown,KS,PKS_KS,nrpspksdomains_FFUJ_12239_PKS_KS.1,FFUJ_12239,14,463,Iterative-KS,asdomain_translation,PKS,449,KS0089_BGC0001305
+BGC0001331,Salinispora arenicola CNR107,1169167,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_F583_RS01000000127215_PKS_KS.1,F583_RS01000000127215,687,1103,Hybrid-KS,asdomain_translation,Hybrid,416,KS0090_BGC0001331
+BGC0001332,Streptomyces sp. MspMP-M5,1155718,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_B073_RS0123875_PKS_KS.1,B073_RS0123875,18,445,Hybrid-KS,asdomain_translation,Hybrid,427,KS0091_BGC0001332
+BGC0001342,Chondromyces crocatus,52,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_tugD_PKS_KS.1,tugD,18,444,Modular-KS,asdomain_translation,Hybrid,426,KS0092_BGC0001342
+BGC0001344,Cystobacter sp. SBCb004,764904,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_tubF_PKS_KS.1,tubF,6,433,Hybrid-KS,asdomain_translation,Hybrid,427,KS0093_BGC0001344
+BGC0001348,Streptomyces varsoviensis,67373,PKS/Type I,KS,PKS_KS,nrpspksdomains_IF55_RS32365_PKS_KS.2,IF55_RS32365,2641,3066,Modular-KS,asdomain_translation,PKS,425,KS0094_BGC0001348
+BGC0001363,Ralstonia solanacearum GMI1000,267608,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_RSp0641_PKS_KS.1,RSp0641,709,1130,Hybrid-KS,asdomain_translation,Hybrid,421,KS0095_BGC0001363
+BGC0001369,uncultured bacterium,77133,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ANY57968.1_PKS_KS.2,ANY57968.1,470,771,Iterative-KS,asdomain_translation,PKS,301,KS0096_BGC0001369
+BGC0001390,Stachybotrys bisbyi,80385,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_stbA_PKS_KS.1,stbA,381,804,Iterative-KS,asdomain_translation,Hybrid,423,KS0097_BGC0001390
+BGC0001396,Streptomyces sp. A1(2016),1846204,PKS/Unknown,KS,PKS_KS,nrpspksdomains_almHI_PKS_KS.1,almHI,12,421,Hybrid-KS,asdomain_translation,PKS,409,KS0098_BGC0001396
+BGC0001409,Streptomyces minoensis,67329,PKS/Unknown,KS,PKS_KS,nrpspksdomains_dutB_PKS_KS.1,dutB,5,367,Iterative-KS,asdomain_translation,PKS,362,KS0099_BGC0001409
+BGC0001432,Stigmatella erecta,83460,NRPS/Type I; PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_APZ78852.1_PKS_KS.1,APZ78852.1,8,468,Enediyne-KS,asdomain_translation,Hybrid,460,KS0100_BGC0001432
+BGC0001452,Streptomyces sp. CS149,2109332,PKS/Unknown,KS,PKS_KS,nrpspksdomains_sipP1_PKS_KS.1,sipP1,172,599,Modular-KS,asdomain_translation,PKS,427,KS0101_BGC0001452
+BGC0001500,Actinoallomurus sp. ID145698,1820605,PKS/Unknown,KS,PKS_KS,nrpspksdomains_NAI698_09172_PKS_KS.1,NAI698_09172,6,396,Iterative-KS,asdomain_translation,PKS,390,KS0102_BGC0001500
+BGC0001500,Actinoallomurus sp. ID145698,1820605,PKS/Unknown,KS,PKS_KS,nrpspksdomains_NAI698_09173_PKS_KS.1,NAI698_09173,72,405,Iterative-KS,asdomain_translation,PKS,333,KS0103_BGC0001500
+BGC0001520,Bacillus subtilis,1423,PKS/Unknown,KS,PKS_KS,nrpspksdomains_BG616_04390_PKS_KS.1,BG616_04390,78,402,Enediyne-KS,asdomain_translation,PKS,324,KS0104_BGC0001520
+BGC0001533,Streptomyces rochei,1928,PKS/Unknown,KS,PKS_KS,nrpspksdomains_bor2A3_PKS_KS.1,bor2A3,35,462,Modular-KS,asdomain_translation,PKS,427,KS0105_BGC0001533
+BGC0001542,Cercospora zeina,348901,PKS/Unknown,KS,PKS_KS,nrpspksdomains_CTB1_PKS_KS.1,CTB1,383,818,Iterative-KS,asdomain_translation,PKS,435,KS0106_BGC0001542
+BGC0001558,Streptomyces sp. CNT302,1169155,PKS/Unknown,KS,PKS_KS,nrpspksdomains_D329_RS0122395_PKS_KS.1,D329_RS0122395,4,396,Iterative-KS,asdomain_translation,PKS,392,KS0107_BGC0001558
+BGC0001578,Talaromyces stipitatus ATCC 10500,441959,PKS/Unknown,KS,PKS_KS,nrpspksdomains_TSTA_083310_PKS_KS.1,TSTA_083310,392,823,Iterative-KS,asdomain_translation,PKS,431,KS0108_BGC0001578
+BGC0001597,Actinomadura fulva subsp. indica,1752060,PKS/Unknown,KS,PKS_KS,nrpspksdomains_flvP2_PKS_KS.2,flvP2,2140,2566,Modular-KS,asdomain_translation,PKS,426,KS0109_BGC0001597
+BGC0001600,Fusarium graminearum,5518,PKS/Unknown,KS,PKS_KS,nrpspksdomains_FGRAMPH1_01T08165_PKS_KS.1,FGRAMPH1_01T08165,8,451,Iterative-KS,asdomain_translation,PKS,443,KS0110_BGC0001600
+BGC0001623,Streptomyces sp. MSC090213JE08,1670457,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_iga11_PKS_KS.1,iga11,84,405,Iterative-KS,asdomain_translation,Hybrid,321,KS0111_BGC0001623
+BGC0001625,Streptomyces sp. CB01883,1703943,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ifqO_PKS_KS.1,ifqO,5,367,Iterative-KS,asdomain_translation,PKS,362,KS0112_BGC0001625
+BGC0001648,Streptomyces sp.,1931,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ANR02557.1_PKS_KS.1,ANR02557.1,36,462,Modular-KS,asdomain_translation,PKS,426,KS0113_BGC0001648
+BGC0001663,Nostoc sp. UIC 10110,1929948,PKS/Unknown,KS,PKS_KS,nrpspksdomains_merC_PKS_KS.1,merC,3,427,Hybrid-KS,asdomain_translation,PKS,424,KS0114_BGC0001663
+BGC0001663,Nostoc sp. UIC 10110,1929948,PKS/Unknown,KS,PKS_KS,nrpspksdomains_merD_PKS_KS.1,merD,38,463,Hybrid-KS,asdomain_translation,PKS,425,KS0115_BGC0001663
+BGC0001665,Mycobacterium marinum M,216594,PKS/Unknown,KS,PKS_KS,nrpspksdomains_MMAR_2473_PKS_KS.1,MMAR_2473,21,416,Modular-KS,asdomain_translation,PKS,395,KS0116_BGC0001665
+BGC0001666,Micromonospora sp. HK160111,1245497,PKS/Unknown,KS,PKS_KS,nrpspksdomains_mas11_PKS_KS.1,mas11,36,462,Modular-KS,asdomain_translation,PKS,426,KS0117_BGC0001666
+BGC0001702,Saccharothrix syringae,103733,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_ARS01475.1_PKS_KS.1,ARS01475.1,35,460,Modular-KS,asdomain_translation,Hybrid,425,KS0118_BGC0001702
+BGC0001724,Penicillium oxalicum 114-2,933388,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_PDE_04017_PKS_KS.1,PDE_04017,10,443,Iterative-KS,asdomain_translation,Hybrid,433,KS0119_BGC0001724
+BGC0001737,Corallococcus coralloides,184914,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_phaG_PKS_KS.1,phaG,12,425,Hybrid-KS,asdomain_translation,Hybrid,413,KS0120_BGC0001737
+BGC0001797,Streptomyces anulatus,1892,ribosomal/RiPP,KS,PKS_KS,nrpspksdomains_tlsI_PKS_KS.1,tlsI,84,408,Iterative-KS,asdomain_translation,Other,324,KS0121_BGC0001797
+BGC0001812,Micromonospora chalcea subsp. izumensis,2008351,PKS/Unknown,KS,PKS_KS,nrpspksdomains_juvEIII_PKS_KS.2,juvEIII,1583,2009,Modular-KS,asdomain_translation,PKS,426,KS0122_BGC0001812
+BGC0001812,Micromonospora chalcea subsp. izumensis,2008351,PKS/Unknown,KS,PKS_KS,nrpspksdomains_juvEV_PKS_KS.1,juvEV,36,462,Modular-KS,asdomain_translation,PKS,426,KS0123_BGC0001812
+BGC0001823,Streptomyces sp. CB02120-2,2020327,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_wsmR_PKS_KS.1,wsmR,906,1322,Trans-AT-KS,asdomain_translation,Hybrid,416,KS0124_BGC0001823
+BGC0001828,Streptomyces griseus,1911,PKS/Unknown,KS,PKS_KS,nrpspksdomains_zinD_PKS_KS.2,zinD,1573,1999,Modular-KS,asdomain_translation,PKS,426,KS0125_BGC0001828
+BGC0001830,Salinispora pacifica,351187,PKS/Unknown,KS,PKS_KS,nrpspksdomains_spr7_PKS_KS.1,spr7,6,412,Hybrid-KS,asdomain_translation,PKS,406,KS0126_BGC0001830
+BGC0001851,Streptomyces erythrochromogenes,285574,PKS/Type II aromatic,KS,PKS_KS,nrpspksdomains_IO28_RS0104815_PKS_KS.1,IO28_RS0104815,47,370,Iterative-KS,asdomain_translation,PKS,323,KS0127_BGC0001851
+BGC0001854,Trichoderma harzianum,5544,PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_THAR02_06935_PKS_KS.1,THAR02_06935,10,433,Iterative-KS,asdomain_translation,PKS,423,KS0128_BGC0001854
+BGC0001854,Trichoderma harzianum,5544,PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_THAR02_06938_PKS_KS.1,THAR02_06938,370,801,Iterative-KS,asdomain_translation,PKS,431,KS0129_BGC0001854
+BGC0001878,Streptomyces sp. NRRL B-1347,1476877,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_detG_PKS_KS.1,detG,1663,2070,Hybrid-KS,asdomain_translation,Hybrid,407,KS0130_BGC0001878
+BGC0001897,Burkholderia ambifaria IOP40-10,396596,PKS/Unknown,KS,PKS_KS,nrpspksdomains_BamIOP4010DRAFT_0378_PKS_KS.1,BamIOP4010DRAFT_0378,60,421,Iterative-KS,asdomain_translation,PKS,361,KS0131_BGC0001897
+BGC0001904,Micromonospora rosaria,47874,PKS/Type II aromatic,KS,PKS_KS,nrpspksdomains_ALJ99855.1_PKS_KS.1,ALJ99855.1,5,396,Iterative-KS,asdomain_translation,PKS,391,KS0132_BGC0001904
+BGC0001907,Daldinia eschscholzii IFB-TL01,1169046,PKS/Unknown,KS,PKS_KS,nrpspksdomains_gene4_PKS_KS.1,gene4,11,428,Iterative-KS,asdomain_translation,PKS,417,KS0133_BGC0001907
+BGC0001926,Talaromyces verruculosus,198730,PKS/Unknown,KS,PKS_KS,nrpspksdomains_cdmE_PKS_KS.1,cdmE,35,456,Iterative-KS,asdomain_translation,PKS,421,KS0134_BGC0001926
+BGC0001942,Streptomyces rimosus subsp. paromomycinus,92743,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_mloJ_PKS_KS.1,mloJ,14,430,Trans-AT-KS,asdomain_translation,Hybrid,416,KS0135_BGC0001942
+BGC0001953,Anabaena sp. UHCC-0399,2303154,NRPS/Type I,KS,PKS_KS,nrpspksdomains_puwB_PKS_KS.1,puwB,5,425,Hybrid-KS,asdomain_translation,NRPS,420,KS0136_BGC0001953
+BGC0001970,Okeania hirsuta,1458930,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_AZH23802.1_PKS_KS.1,AZH23802.1,80,406,Trans-AT-KS,asdomain_translation,Hybrid,326,KS0137_BGC0001970
+BGC0001991,Methylorubrum extorquens AM1,272630,PKS/Unknown,KS,PKS_KS,nrpspksdomains_MEXAM1_RS25395_PKS_KS.1,MEXAM1_RS25395,161,589,Trans-AT-KS,asdomain_translation,PKS,428,KS0138_BGC0001991
+BGC0001991,Methylorubrum extorquens AM1,272630,PKS/Unknown,KS,PKS_KS,nrpspksdomains_MEXAM1_RS25410_PKS_KS.1,MEXAM1_RS25410,14,441,Trans-AT-KS,asdomain_translation,PKS,427,KS0139_BGC0001991
+BGC0002001,Azotobacter chroococcum NCIMB 8003,1328314,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Achr_RS19585_PKS_KS.1,Achr_RS19585,13,441,Hybrid-KS,asdomain_translation,Hybrid,428,KS0140_BGC0002001
+BGC0002011,Amycolatopsis alba DSM 44262,1125972,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AMYAL_RS50235_PKS_KS.1,AMYAL_RS50235,916,1326,Modular-KS,asdomain_translation,PKS,410,KS0141_BGC0002011
+BGC0002014,Actinobacteria bacterium OK006,1592326,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_OK006_RS36490_PKS_KS.1,OK006_RS36490,86,408,Iterative-KS,asdomain_translation,Hybrid,322,KS0142_BGC0002014
+BGC0002022,Streptomyces armeniacus,83291,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ams6_PKS_KS.1,ams6,8,437,Hybrid-KS,asdomain_translation,PKS,429,KS0143_BGC0002022
+BGC0002022,Streptomyces armeniacus,83291,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ams6_PKS_KS.2,ams6,1134,1545,Hybrid-KS,asdomain_translation,PKS,411,KS0144_BGC0002022
+BGC0002035,Neonectria sp. DH2,1735992,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_iliA_PKS_KS.1,iliA,9,440,Iterative-KS,asdomain_translation,Hybrid,431,KS0145_BGC0002035
+BGC0002056,sponge metagenome,1163772,NRPS/Type I; PKS/Trans-AT type I,KS,PKS_KS,nrpspksdomains_pelD_PKS_KS.7,pelD,7323,7751,Trans-AT-KS,asdomain_translation,Hybrid,428,KS0146_BGC0002056
+BGC0002062,Paecilomyces divaricatus,644132,PKS/Unknown,KS,PKS_KS,nrpspksdomains_Agnpks1_PKS_KS.1,Agnpks1,413,845,Iterative-KS,asdomain_translation,PKS,432,KS0147_BGC0002062
+BGC0002066,Trichoderma harzianum,5544,NRPS/Type I; PKS/Iterative type I,KS,PKS_KS,nrpspksdomains_THAR02_03289_PKS_KS.1,THAR02_03289,4,436,Iterative-KS,asdomain_translation,Hybrid,432,KS0148_BGC0002066
+BGC0002082,Stappia indica,538381,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_GH266_20535_PKS_KS.3,GH266_20535,2474,2899,Trans-AT-KS,asdomain_translation,Hybrid,425,KS0149_BGC0002082
+BGC0002082,Stappia indica,538381,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_GH266_20535_PKS_KS.5,GH266_20535,4654,5069,Trans-AT-KS,asdomain_translation,Hybrid,415,KS0150_BGC0002082
+BGC0002086,Micromonospora carbonacea,47853,PKS/Unknown,KS,PKS_KS,nrpspksdomains_HXZ27_06120_PKS_KS.1,HXZ27_06120,43,449,Hybrid-KS,asdomain_translation,PKS,406,KS0151_BGC0002086
+BGC0002087,Burkholderia gladioli 238,28095,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_ELY54_RS14405_PKS_KS.7,ELY54_RS14405,9117,9549,Trans-AT-KS,asdomain_translation,Hybrid,432,KS0152_BGC0002087
+BGC0002093,Talaromyces variabilis,28576,PKS/Unknown; NRPS/Type I,KS,PKS_KS,nrpspksdomains_iccA_PKS_KS.1,iccA,18,446,Iterative-KS,asdomain_translation,Hybrid,428,KS0153_BGC0002093
+BGC0002104,Streptomyces eurocidicus ATCC 27428,66423,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_AF335_RS14745_PKS_KS.1,AF335_RS14745,36,461,Modular-KS,asdomain_translation,Hybrid,425,KS0154_BGC0002104
+BGC0002106,Streptomyces rimosus subsp. rimosus NRRL WC-3558,132474,PKS/Modular type I,KS,PKS_KS,nrpspksdomains_IH19_RS0119115_PKS_KS.6,IH19_RS0119115,7883,8301,Modular-KS,asdomain_translation,PKS,418,KS0155_BGC0002106
+BGC0002107,Agrobacterium fabrum str. C58,176299,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Atu3672_PKS_KS.1,Atu3672,39,467,Hybrid-KS,asdomain_translation,Hybrid,428,KS0156_BGC0002107
+BGC0002123,Pseudovibrio brasiliensis Ab134,1898042,NRPS/Type I; PKS/Trans-AT type I,KS,PKS_KS,nrpspksdomains_KGB56_24755_PKS_KS.1,KGB56_24755,1682,2091,Hybrid-KS,asdomain_translation,Hybrid,409,KS0157_BGC0002123
+BGC0002137,Streptomyces sp. NRRL F-3213,1463846,PKS/Unknown,KS,PKS_KS,nrpspksdomains_IF70_RS33765_PKS_KS.1,IF70_RS33765,14,402,Iterative-KS,asdomain_translation,PKS,388,KS0158_BGC0002137
+BGC0002143,Streptomyces sp. CA-256286,2801033,PKS/Unknown,KS,PKS_KS,nrpspksdomains_JHY03_07200_PKS_KS.1,JHY03_07200,6,396,Iterative-KS,asdomain_translation,PKS,390,KS0159_BGC0002143
+BGC0002185,Penicillium sp.,5081,PKS/Unknown,KS,PKS_KS,nrpspksdomains_grgA_PKS_KS.1,grgA,17,446,Iterative-KS,asdomain_translation,PKS,429,KS0160_BGC0002185
+BGC0002187,Pochonia chlamydosporia 170,1380566,PKS/Unknown,KS,PKS_KS,nrpspksdomains_VFPPC_08964_PKS_KS.1,VFPPC_08964,377,808,Iterative-KS,asdomain_translation,PKS,431,KS0161_BGC0002187
+BGC0002190,Acremonium chrysogenum ATCC 11550,857340,PKS/Unknown,KS,PKS_KS,nrpspksdomains_ACRE_048180_PKS_KS.1,ACRE_048180,16,436,Iterative-KS,asdomain_translation,PKS,420,KS0162_BGC0002190
+BGC0002194,Epicoccum nigrum,105696,PKS/Unknown,KS,PKS_KS,nrpspksdomains_B5807_07929_PKS_KS.1,B5807_07929,16,441,Iterative-KS,asdomain_translation,PKS,425,KS0163_BGC0002194
+BGC0002212,Moniliophthora roreri MCA 2997,1381753,PKS/Unknown,KS,PKS_KS,nrpspksdomains_Moror_6833_PKS_KS.1,Moror_6833,399,826,Iterative-KS,asdomain_translation,PKS,427,KS0164_BGC0002212
+BGC0002227,Aspergillus luchuensis IFO 4308,1033177,NRPS/Type I,KS,PKS_KS,nrpspksdomains_AKAW_03689_PKS_KS.1,AKAW_03689,40,467,Iterative-KS,asdomain_translation,NRPS,427,KS0165_BGC0002227
+BGC0002234,Aspergillus ruber CBS 135680,1388766,PKS/Unknown,KS,PKS_KS,nrpspksdomains_EURHEDRAFT_499888_PKS_KS.1,EURHEDRAFT_499888,7,429,Iterative-KS,asdomain_translation,PKS,422,KS0166_BGC0002234
+BGC0002261,Fusarium sp.,29916,PKS/Unknown,KS,PKS_KS,nrpspksdomains_luc5_PKS_KS.1,luc5,10,440,Iterative-KS,asdomain_translation,PKS,430,KS0167_BGC0002261
+BGC0002266,Aspergillus calidoustus,454130,terpene/Unknown; PKS/Unknown,KS,PKS_KS,nrpspksdomains_ASPCAL02977_PKS_KS.1,ASPCAL02977,19,445,Iterative-KS,asdomain_translation,PKS,426,KS0168_BGC0002266
+BGC0002296,Moorena producens ASI16Jul14-2,2546228,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_QCP68967.1_PKS_KS.1,QCP68967.1,15,441,Hybrid-KS,asdomain_translation,Hybrid,426,KS0169_BGC0002296
+BGC0002296,Moorena producens ASI16Jul14-2,2546228,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_QCP68972.1_PKS_KS.1,QCP68972.1,14,437,Hybrid-KS,asdomain_translation,Hybrid,423,KS0170_BGC0002296
+BGC0002357,Streptomyces sp. RK95-74,1934390,PKS/Unknown; other/other,KS,PKS_KS,nrpspksdomains_nmd1_PKS_KS.4,nmd1,5001,5427,Modular-KS,asdomain_translation,PKS,426,KS0171_BGC0002357
+BGC0002369,Actinomadura rubteroloni,1926885,PKS/Unknown,KS,PKS_KS,nrpspksdomains_BTM25_23840_PKS_KS.1,BTM25_23840,4,393,Iterative-KS,asdomain_translation,PKS,389,KS0172_BGC0002369
+BGC0002377,Streptomyces sp. SNM55,1571707,NRPS/Type I,KS,PKS_KS,nrpspksdomains_QBA57748.1_PKS_KS.1,QBA57748.1,91,413,Iterative-KS,asdomain_translation,NRPS,322,KS0173_BGC0002377
+BGC0002377,Streptomyces sp. SNM55,1571707,NRPS/Type I,KS,PKS_KS,nrpspksdomains_QBA57763.1_PKS_KS.1,QBA57763.1,68,378,Iterative-KS,asdomain_translation,NRPS,310,KS0174_BGC0002377
+BGC0002411,Rivularia sp. PCC 7116,373994,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Riv7116_6171_PKS_KS.1,Riv7116_6171,31,454,Hybrid-KS,asdomain_translation,Hybrid,423,KS0175_BGC0002411
+BGC0002419,Acidovorax citrulli AAC00-1,397945,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_Aave_3732_PKS_KS.1,Aave_3732,15,445,Hybrid-KS,asdomain_translation,Hybrid,430,KS0176_BGC0002419
+BGC0002452,Streptomyces kitasatoensis,97405,PKS/Unknown,KS,PKS_KS,nrpspksdomains_lcmA4_PKS_KS.1,lcmA4,35,464,Modular-KS,asdomain_translation,PKS,429,KS0177_BGC0002452
+BGC0002461,Streptomyces aureus,193461,PKS/Unknown,KS,PKS_KS,nrpspksdomains_AYU66234.1_PKS_KS.1,AYU66234.1,81,423,Iterative-KS,asdomain_translation,PKS,342,KS0178_BGC0002461
+BGC0002533,Photobacterium damselae subsp. piscicida DI21,1200302,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_irp1_PKS_KS.1,irp1,12,434,Hybrid-KS,asdomain_translation,Hybrid,422,KS0179_BGC0002533
+BGC0002572,Nostoc sp. UHCC 0702,2814655,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_JYQ62_16315_PKS_KS.1,JYQ62_16315,5,429,Hybrid-KS,asdomain_translation,Hybrid,424,KS0180_BGC0002572
+BGC0002614,Penicillium shearii,904690,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_esdpA_PKS_KS.1,esdpA,383,798,Iterative-KS,asdomain_translation,Hybrid,415,KS0181_BGC0002614
+BGC0002625,Desmonostoc muscorum LEGE 12446,1828758,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_IQ276_029095_PKS_KS.1,IQ276_029095,759,1195,Trans-AT-KS,asdomain_translation,Hybrid,436,KS0182_BGC0002625
+BGC0002649,Amycolatopsis sp. EV170708-02-1,2919322,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_MJQ72_01065_PKS_KS.1,MJQ72_01065,36,460,Modular-KS,asdomain_translation,Hybrid,424,KS0183_BGC0002649
+BGC0002673,Streptomyces griseus subsp. griseus NBRC 13350,455632,PKS/Unknown; other/other,KS,PKS_KS,nrpspksdomains_SGR_6373_PKS_KS.2,SGR_6373,992,1416,Modular-KS,asdomain_translation,PKS,424,KS0184_BGC0002673
+BGC0002677,Nostoc punctiforme PCC 73102,63737,other/other,KS,PKS_KS,nrpspksdomains_Npun_R2079_PKS_KS.1,Npun_R2079,38,463,Hybrid-KS,asdomain_translation,Other,425,KS0185_BGC0002677
+BGC0002697,Streptomyces cattleya NRRL 8057 = DSM 46488,1003195,NRPS/Type I; PKS/Unknown,KS,PKS_KS,nrpspksdomains_SCATT_32680_PKS_KS.1,SCATT_32680,18,438,Hybrid-KS,asdomain_translation,Hybrid,420,KS0186_BGC0002697
+BGC0002709,Fusarium graminearum PH-1,229533,PKS/Unknown,KS,PKS_KS,nrpspksdomains_FGSG_02324_PKS_KS.1,FGSG_02324,375,810,Iterative-KS,asdomain_translation,PKS,435,KS0187_BGC0002709
+BGC0002712,Streptomyces yanglinensis,310779,PKS/Unknown,KS,PKS_KS,nrpspksdomains_SAMN05216223_11897_PKS_KS.1,SAMN05216223_11897,63,402,Iterative-KS,asdomain_translation,PKS,339,KS0188_BGC0002712
+BGC0002726,Bipolaris sorokiniana,45130,PKS/Unknown,KS,PKS_KS,nrpspksdomains_QCF41201.1_PKS_KS.1,QCF41201.1,415,848,Iterative-KS,asdomain_translation,PKS,433,KS0189_BGC0002726
+BGC0002808,Streptomyces scabiei 87.22,680198,PKS/Type I,KS,PKS_KS,nrpspksdomains_SCAB_79651_PKS_KS.1,SCAB_79651,574,999,Modular-KS,asdomain_translation,PKS,425,KS0190_BGC0002808
+BGC0002812,Colletotrichum higginsianum IMI 349063,759273,PKS/Type I; terpene/Monoterpene,KS,PKS_KS,nrpspksdomains_CH63R_05469_PKS_KS.1,CH63R_05469,388,809,Iterative-KS,asdomain_translation,PKS,421,KS0191_BGC0002812
+BGC0002929,Dictyostelium discoideum AX4,352472,PKS/Type I,KS,PKS_KS,nrpspksdomains_DDB_G0271520_PKS_KS.1,DDB_G0271520,19,448,Iterative-KS,asdomain_translation,PKS,429,KS0192_BGC0002929
+BGC0002955,Staphylococcus epidermidis IVK83,1282,NRPS/Type I,KS,PKS_KS,nrpspksdomains_LQF30_11920_PKS_KS.1,LQF30_11920,35,466,Trans-AT-KS,asdomain_translation,NRPS,431,KS0193_BGC0002955
+BGC0002988,Streptomyces sp. FXY-T5,3064901,PKS/Type I,KS,PKS_KS,nrpspksdomains_Q7C01_07070_PKS_KS.2,Q7C01_07070,2122,2539,Modular-KS,asdomain_translation,PKS,417,KS0194_BGC0002988
+BGC0003006,Cephalotrichum gorgonifer NG_p51,2041049,PKS/Type I,KS,PKS_KS,nrpspksdomains_DNG_02782_PKS_KS.1,DNG_02782,18,437,Iterative-KS,asdomain_translation,PKS,419,KS0195_BGC0003006
+BGC0003042,Streptomyces ginsengnesis G7,2971798,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_NUT86_05975_PKS_KS.4,NUT86_05975,5236,5662,Modular-KS,asdomain_translation,Hybrid,426,KS0196_BGC0003042
+BGC0003114,Streptomyces sp. W2061,1883,PKS/Type II aromatic,KS,PKS_KS,nrpspksdomains_WAS29241.1_PKS_KS.1,WAS29241.1,4,358,Modular-KS,asdomain_translation,PKS,354,KS0197_BGC0003114
+BGC0003117,Myxococcus fulvus Mx f50,33,NRPS/Type I; PKS/Type I,KS,PKS_KS,nrpspksdomains_mxnI_PKS_KS.1,mxnI,532,963,Trans-AT-KS,asdomain_translation,Hybrid,431,KS0198_BGC0003117
+BGC0003150,Ascochyta  viciae-villosae ONG-16-641 (aka. AV22),487627,PKS/Type I,KS,PKS_KS,nrpspksdomains_AV22_024660_PKS_KS.1,AV22_024660,21,415,Iterative-KS,asdomain_translation,PKS,394,KS0199_BGC0003150
+BGC0003160,Streptomyces sp. TP-A0584,314563,PKS/Type I; ribosomal/RiPP,KS,PKS_KS,nrpspksdomains_gdvFB_PKS_KS.1,gdvFB,76,479,Iterative-KS,asdomain_translation,PKS,403,KS0200_BGC0003160

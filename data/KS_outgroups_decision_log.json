@@ -1,0 +1,238 @@
+{
+  "seed": 42,
+  "run_date": "2026-12-16",
+  "sources": [
+    {
+      "role": "FabF_KASII",
+      "tsv": "results/phylogeny_sequences/uniprot_fabF_candidates.tsv",
+      "query": "(ec:2.3.1.179) AND (reviewed:true) AND (taxonomy_id:2) AND (length:[350 TO 480])",
+      "date": "2026-12-16",
+      "n_results_on_website": 17,
+      "name_pattern": "fabf|synthase 2|kas ?ii",
+      "require_reviewed": true,
+      "group_rank": "phylum",
+      "n_groups": 5,
+      "groups_manual": null,
+      "rows_in_tsv": 17,
+      "rows_after_filters": 17,
+      "filter_steps": [
+        [
+          "rows in TSV",
+          17
+        ],
+        [
+          "reviewed only",
+          17
+        ],
+        [
+          "length 350-480",
+          17
+        ],
+        [
+          "gene/protein name matches pattern",
+          17
+        ],
+        [
+          "has a phylum in the lineage",
+          17
+        ]
+      ],
+      "groups_chosen": [
+        "Bacillota",
+        "Pseudomonadota",
+        "Cyanobacteriota"
+      ],
+      "picks": [
+        {
+          "group": "Bacillota",
+          "n_in_group": 8,
+          "accession": "Q5HHA1",
+          "organism": "Staphylococcus aureus (strain COL)",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179) (3-oxoacyl-[acyl-carrier-protein] synthase II) (Beta-ketoacyl-ACP synthase II) (KAS II)",
+          "length": 414
+        },
+        {
+          "group": "Pseudomonadota",
+          "n_in_group": 8,
+          "accession": "P0AAI5",
+          "organism": "Escherichia coli (strain K12)",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179) (3-oxoacyl-[acyl-carrier-protein] synthase II) (Beta-ketoacyl-ACP synthase II) (KAS II)",
+          "length": 413
+        },
+        {
+          "group": "Cyanobacteriota",
+          "n_in_group": 1,
+          "accession": "P73283",
+          "organism": "Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179) (3-oxoacyl-[acyl-carrier-protein] synthase II) (Beta-ketoacyl-ACP synthase II) (KAS II)",
+          "length": 416
+        }
+      ],
+      "tsv_sha256": "a1fd15beb05ccb61566a6ecb755c066ec4bd692627af0e0b598419f03a6b5ff1"
+    },
+    {
+      "role": "FabF_Actino_unrev",
+      "tsv": "results/phylogeny_sequences/uniprot_fabF_actino.tsv",
+      "query": "NOT RECORDED (exact query lost). Approximately: gene:fabF, taxonomy_id:201174, reviewed:false, EC 2.3.1.179, length 390-440, plus one extra filter not recalled. The file itself is the record: 1031 entries, SHA-256 in the log.",
+      "date": "2026-12-16",
+      "n_results_on_website": 1031,
+      "name_pattern": "fabf|synthase 2|kas ?ii",
+      "require_reviewed": false,
+      "length_window": [
+        390,
+        440
+      ],
+      "allowed_existence": [
+        "Inferred from homology"
+      ],
+      "min_annotation_score": 2,
+      "require_active_site": true,
+      "group_rank": "order",
+      "group_selection": "random",
+      "n_groups": 5,
+      "groups_manual": null,
+      "rows_in_tsv": 1031,
+      "rows_after_filters": 935,
+      "filter_steps": [
+        [
+          "rows in TSV",
+          1031
+        ],
+        [
+          "length 390-440",
+          1031
+        ],
+        [
+          "gene/protein name matches pattern",
+          1031
+        ],
+        [
+          "protein existence in ['Inferred from homology']",
+          1004
+        ],
+        [
+          "annotation score >= 2",
+          971
+        ],
+        [
+          "has an annotated active site",
+          935
+        ],
+        [
+          "has a order in the lineage",
+          935
+        ]
+      ],
+      "groups_chosen": [
+        "Streptosporangiales",
+        "Coriobacteriales",
+        "Acidimicrobiales",
+        "Kineosporiales",
+        "Jiangellales"
+      ],
+      "picks": [
+        {
+          "group": "Streptosporangiales",
+          "n_in_group": 93,
+          "accession": "A0A940WSD5",
+          "organism": "Microbispora oryzae",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)",
+          "length": 410
+        },
+        {
+          "group": "Coriobacteriales",
+          "n_in_group": 13,
+          "accession": "A0A4T9TEH8",
+          "organism": "Parvibacter caecicola",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)",
+          "length": 427
+        },
+        {
+          "group": "Acidimicrobiales",
+          "n_in_group": 1,
+          "accession": "A0ABW9QUT2",
+          "organism": "Acidiferrimicrobium australe",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)",
+          "length": 412
+        },
+        {
+          "group": "Kineosporiales",
+          "n_in_group": 3,
+          "accession": "A0ABW1JI40",
+          "organism": "Angustibacter luteus",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)",
+          "length": 417
+        },
+        {
+          "group": "Jiangellales",
+          "n_in_group": 6,
+          "accession": "A0A4R5DHK5",
+          "organism": "Jiangella asiatica",
+          "protein": "3-oxoacyl-[acyl-carrier-protein] synthase 2 (EC 2.3.1.179)",
+          "length": 419
+        }
+      ],
+      "tsv_sha256": "b344de16fb1a2abd56fdab71c9bbdb576eb94a9c752b06eadd17759f419faa83",
+      "methods_text": "Unreviewed UniProtKB entries annotated as FabF (gene fabF, EC 2.3.1.179) from Actinomycetota, 1031 entries, downloaded 2026-12-16 (exact query not recorded; file checksum stored)."
+    }
+  ],
+  "redraws": [],
+  "final_outgroups": [
+    {
+      "label": "FabF_KASII_Staphylococcus_aureus_Q5HHA1",
+      "accession": "Q5HHA1",
+      "group": "Bacillota",
+      "organism": "Staphylococcus aureus (strain COL)",
+      "require_reviewed": true
+    },
+    {
+      "label": "FabF_KASII_Escherichia_coli_P0AAI5",
+      "accession": "P0AAI5",
+      "group": "Pseudomonadota",
+      "organism": "Escherichia coli (strain K12)",
+      "require_reviewed": true
+    },
+    {
+      "label": "FabF_KASII_Synechocystis_sp_P73283",
+      "accession": "P73283",
+      "group": "Cyanobacteriota",
+      "organism": "Synechocystis sp. (strain ATCC 27184 / PCC 6803 / Kazusa)",
+      "require_reviewed": true
+    },
+    {
+      "label": "FabF_Actino_unrev_Microbispora_oryzae_A0A940WSD5",
+      "accession": "A0A940WSD5",
+      "group": "Streptosporangiales",
+      "organism": "Microbispora oryzae",
+      "require_reviewed": false
+    },
+    {
+      "label": "FabF_Actino_unrev_Parvibacter_caecicola_A0A4T9TEH8",
+      "accession": "A0A4T9TEH8",
+      "group": "Coriobacteriales",
+      "organism": "Parvibacter caecicola",
+      "require_reviewed": false
+    },
+    {
+      "label": "FabF_Actino_unrev_Acidiferrimicrobium_australe_A0ABW9QUT2",
+      "accession": "A0ABW9QUT2",
+      "group": "Acidimicrobiales",
+      "organism": "Acidiferrimicrobium australe",
+      "require_reviewed": false
+    },
+    {
+      "label": "FabF_Actino_unrev_Angustibacter_luteus_A0ABW1JI40",
+      "accession": "A0ABW1JI40",
+      "group": "Kineosporiales",
+      "organism": "Angustibacter luteus",
+      "require_reviewed": false
+    },
+    {
+      "label": "FabF_Actino_unrev_Jiangella_asiatica_A0A4R5DHK5",
+      "accession": "A0A4R5DHK5",
+      "group": "Jiangellales",
+      "organism": "Jiangella asiatica",
+      "require_reviewed": false
+    }
+  ]
+}

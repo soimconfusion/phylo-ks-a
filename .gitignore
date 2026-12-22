@@ -1,0 +1,6 @@
+*.ckp.gz
+*.ufboot
+*.mldist
+*.bionj
+delta_null/
+.ipynb_checkpoints/

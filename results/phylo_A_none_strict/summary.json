@@ -1,0 +1,81 @@
+{
+  "domain": "A",
+  "outgroup_set": "none",
+  "subset": "strict",
+  "n_ingroup": 172,
+  "n_outgroup": 0,
+  "model": "LG+F+R8",
+  "gamma_alpha": 1.1304,
+  "alignment": [
+    {
+      "stage": "MAFFT alignment",
+      "sequences": 172,
+      "columns": 669,
+      "gap_fraction": 0.406
+    },
+    {
+      "stage": "after trimAl",
+      "sequences": 172,
+      "columns": 210,
+      "gap_fraction": 0.027
+    }
+  ],
+  "RF_normalised_ML_vs_NJ": 0.621,
+  "support": {
+    "internal_nodes_with_support": 169,
+    "frac_UFBoot_ge_95": 0.183,
+    "frac_SHaLRT_ge_80": 0.598,
+    "median_UFBoot": 62.0
+  },
+  "outgroup_check": {},
+  "splitstree": {
+    "delta_P": 0.398,
+    "delta_WAG": 0.424,
+    "delta_WAG_gamma": 0.4397,
+    "phi_p_value": 0.998,
+    "software": "SplitsTree App v6.11.1"
+  },
+  "delta_null": {
+    "observed": 0.458,
+    "null_mean": 0.39,
+    "null_min": 0.369,
+    "null_max": 0.413,
+    "n_sim": 20,
+    "p": 0.048
+  },
+  "nearest_neighbour_test": [
+    {
+      "grouping": "genus",
+      "version": "all neighbours",
+      "tips": 172,
+      "obs_nn_same": 0.203,
+      "null_mean": 0.064,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "genus",
+      "version": "other BGC only",
+      "tips": 172,
+      "obs_nn_same": 0.192,
+      "null_mean": 0.064,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "class_group",
+      "version": "all neighbours",
+      "tips": 172,
+      "obs_nn_same": 0.605,
+      "null_mean": 0.484,
+      "perm_p_value": 0.004
+    },
+    {
+      "grouping": "class_group",
+      "version": "other BGC only",
+      "tips": 172,
+      "obs_nn_same": 0.593,
+      "null_mean": 0.485,
+      "perm_p_value": 0.012
+    }
+  ],
+  "seed": 42
+}

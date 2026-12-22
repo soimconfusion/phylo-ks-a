@@ -1,0 +1,99 @@
+{
+  "domain": "KS",
+  "outgroup_set": "plus_actino",
+  "subset": null,
+  "n_ingroup": 200,
+  "n_outgroup": 8,
+  "model": "LG+F+R8",
+  "gamma_alpha": 1.3001,
+  "alignment": [
+    {
+      "stage": "MAFFT alignment",
+      "sequences": 208,
+      "columns": 731,
+      "gap_fraction": 0.437
+    },
+    {
+      "stage": "after trimAl",
+      "sequences": 208,
+      "columns": 302,
+      "gap_fraction": 0.05
+    }
+  ],
+  "RF_normalised_ML_vs_NJ": 0.6,
+  "support": {
+    "internal_nodes_with_support": 205,
+    "frac_UFBoot_ge_95": 0.205,
+    "frac_SHaLRT_ge_80": 0.659,
+    "median_UFBoot": 72.0
+  },
+  "outgroup_check": {
+    "outgroups_clade": false
+  },
+  "splitstree": {
+    "delta_P": null,
+    "delta_WAG": null,
+    "delta_WAG_gamma": null,
+    "phi_p_value": null,
+    "software": "SplitsTree App v6.11.1"
+  },
+  "delta_null": {
+    "observed": 0.35,
+    "null_mean": 0.297,
+    "null_min": 0.283,
+    "null_max": 0.303,
+    "n_sim": 20,
+    "p": 0.048
+  },
+  "nearest_neighbour_test": [
+    {
+      "grouping": "genus",
+      "version": "all neighbours",
+      "tips": 200,
+      "obs_nn_same": 0.255,
+      "null_mean": 0.148,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "genus",
+      "version": "other BGC only",
+      "tips": 200,
+      "obs_nn_same": 0.25,
+      "null_mean": 0.148,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "class_group",
+      "version": "all neighbours",
+      "tips": 200,
+      "obs_nn_same": 0.665,
+      "null_mean": 0.49,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "class_group",
+      "version": "other BGC only",
+      "tips": 200,
+      "obs_nn_same": 0.655,
+      "null_mean": 0.492,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "domain_subtype",
+      "version": "all neighbours",
+      "tips": 200,
+      "obs_nn_same": 0.915,
+      "null_mean": 0.289,
+      "perm_p_value": 0.001
+    },
+    {
+      "grouping": "domain_subtype",
+      "version": "other BGC only",
+      "tips": 200,
+      "obs_nn_same": 0.915,
+      "null_mean": 0.291,
+      "perm_p_value": 0.001
+    }
+  ],
+  "seed": 42
+}

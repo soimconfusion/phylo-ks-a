@@ -1,0 +1,37 @@
+seq_id,organism,decision,code,changed_vs_yours
+A0048_BGC0000832,Streptomyces roseochromogenus subsp. oscitans DS 12.976,exclude,R2,yes
+A0049_BGC0000833,Streptomyces rishiriensis,exclude,R2,yes
+A0050_BGC0000865,Photobacterium profundum SS9,exclude,R2,
+A0051_BGC0000890,Pseudoalteromonas phenolica O-BC30,flag,R3,yes
+A0052_BGC0000913,Enterobacter cloacae,exclude,R2,
+A0054_BGC0000953,Streptomyces vinaceusdrappus,exclude,R2,yes
+A0077_BGC0001154,Catenulispora acidiphila DSM 44928,exclude,R2,yes
+A0083_BGC0001241,Claviceps fusiformis,keep,R1,yes
+A0112_BGC0001573,Claviceps africana,keep,R1,yes
+A0132_BGC0001983,Kitasatospora aureofaciens,flag,R3,yes
+A0146_BGC0002199,Aspergillus nanangensis,flag,R3,yes
+A0001_BGC0000017,[Oscillatoria] sp. PCC 6506,keep,R1,yes
+A0002_BGC0000029,Streptomyces sp. DSM 21069,exclude,R2,yes
+A0003_BGC0000063,Fusarium oxysporum,exclude,R2,
+A0004_BGC0000128,Pseudomonas sp. M18,keep,R1,yes
+A0005_BGC0000142,Salinispora tropica CNB-440,flag,R3,
+A0006_BGC0000172,Brevibacillus laterosporus PE36,exclude,R2,yes
+A0007_BGC0000202,Kibdelosporangium sp. MJ126-NF4,flag,R3,yes
+A0008_BGC0000209,Kitasatospora aureofaciens,flag,R3,yes
+A0009_BGC0000220,Streptomyces maritimus,exclude,R2,yes
+A0010_BGC0000252,Streptomyces griseus subsp. griseus,exclude,R2,yes
+A0011_BGC0000257,Streptomyces griseoviridis,keep,R1,yes
+A0012_BGC0000260,Hahella chejuensis KCTC 2396,keep,R1,yes
+A0053_BGC0000935,Streptomyces antibioticus,flag,R3,yes
+A0075_BGC0001143,Aspergillus niger ATCC 1015,flag,R3,yes
+A0082_BGC0001237,Salinispora pacifica DSM 45543 = CNS-863,flag,R3,yes
+A0087_BGC0001288,Micromonospora sp. GMKU326,exclude,R2,yes
+A0090_BGC0001303,Micromonospora sp. RL09-050-HVF-A,flag,R3,
+A0113_BGC0001597,Actinomadura fulva subsp. indica,flag,R3,
+A0114_BGC0001611,Streptomyces sp. CB01883,keep,R1,yes
+A0130_BGC0001957,Streptomyces novoguineensis,flag,R3,yes
+A0138_BGC0002098,Amycolatopsis keratiniphila,exclude,R2,yes
+A0152_BGC0002356,Streptomyces blastmyceticus,exclude,R2,yes
+A0153_BGC0002358,Streptomyces albidoflavus,keep,R1,yes
+A0182_BGC0002711,Nostoc punctiforme PCC 73102,flag,R3,
+A0192_BGC0002959,Streptomyces albospinus  JCM3399,flag,R3,

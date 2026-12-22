@@ -1,0 +1,201 @@
+accession,organism,taxid,classes,domain,domain_label,domain_id,locus_tag,protein_start,protein_end,domain_subtype,seq_source,class_group,length,seq_id
+BGC0000017,[Oscillatoria] sp. PCC 6506,272129,PKS/Type I; other/other,A,AMP-binding,nrpspksdomains_anaC_AMP-binding.1,anaC,11,433,,asdomain_translation,PKS,422,A0001_BGC0000017
+BGC0000029,Streptomyces sp. DSM 21069,639005,PKS/Type I,A,AMP-binding,nrpspksdomains_becJ_AMP-binding.1,becJ,23,436,,asdomain_translation,PKS,413,A0002_BGC0000029
+BGC0000063,Fusarium oxysporum,5507,PKS/Unknown,A,AMP-binding,nrpspksdomains_fum10_AMP-binding.1,fum10,30,459,,asdomain_translation,PKS,429,A0003_BGC0000063
+BGC0000128,Pseudomonas sp. M18,228095,PKS/Unknown,A,AMP-binding,nrpspksdomains_pltF_AMP-binding.1,pltF,9,403,,asdomain_translation,PKS,394,A0004_BGC0000128
+BGC0000142,Salinispora tropica CNB-440,369723,PKS/Unknown,A,AMP-binding,nrpspksdomains_Strop_2774_AMP-binding.1,Strop_2774,17,421,,asdomain_translation,PKS,404,A0005_BGC0000142
+BGC0000172,Brevibacillus laterosporus PE36,1399144,PKS/Unknown,A,AMP-binding,nrpspksdomains_P615_14910_AMP-binding.1,P615_14910,19,411,,asdomain_translation,PKS,392,A0006_BGC0000172
+BGC0000202,Kibdelosporangium sp. MJ126-NF4,703222,PKS/Unknown,A,AMP-binding,nrpspksdomains_azicM_AMP-binding.1,azicM,8,400,,asdomain_translation,PKS,392,A0007_BGC0000202
+BGC0000209,Kitasatospora aureofaciens,1894,PKS/Unknown,A,AMP-binding,nrpspksdomains_ctcI_AMP-binding.1,ctcI,30,420,,asdomain_translation,PKS,390,A0008_BGC0000209
+BGC0000220,Streptomyces maritimus,115828,PKS/Type II,A,AMP-binding,nrpspksdomains_encH_AMP-binding.1,encH,35,422,,asdomain_translation,PKS,387,A0009_BGC0000220
+BGC0000252,Streptomyces griseus subsp. griseus,67263,PKS/Unknown,A,AMP-binding,nrpspksdomains_nonL_AMP-binding.1,nonL,25,440,,asdomain_translation,PKS,415,A0010_BGC0000252
+BGC0000257,Streptomyces griseoviridis,45398,PKS/Type I,A,AMP-binding,nrpspksdomains_rphM_AMP-binding.1,rphM,18,434,,asdomain_translation,PKS,416,A0011_BGC0000257
+BGC0000260,Hahella chejuensis KCTC 2396,349521,PKS/Unknown,A,AMP-binding,nrpspksdomains_hapI_AMP-binding.1,hapI,17,432,,asdomain_translation,PKS,415,A0012_BGC0000260
+BGC0000297,Planktothrix agardhii NIVA-CYA 126,213624,NRPS/Type I; PKS/Unknown; saccharide/hybrid/tailoring,A,AMP-binding,nrpspksdomains_aerB_AMP-binding.1,aerB,539,943,,asdomain_translation,Hybrid,404,A0013_BGC0000297
+BGC0000300,Streptomyces sp. AA4,591158,NRPS/Type I,A,AMP-binding,nrpspksdomains_SSMG_02538_AMP-binding.1,SSMG_02538,422,786,,asdomain_translation,NRPS,364,A0014_BGC0000300
+BGC0000303,Streptomyces refuineus subsp. thermotolerans,223297,NRPS/Type I,A,AMP-binding,nrpspksdomains_ABW71852.1_AMP-binding.1,ABW71852.1,26,417,,asdomain_translation,NRPS,391,A0015_BGC0000303
+BGC0000316,Saccharothrix mutabilis subsp. capreolus,66854,NRPS/Type I,A,AMP-binding,nrpspksdomains_cmnA_AMP-binding.2,cmnA,1413,1807,,asdomain_translation,NRPS,394,A0016_BGC0000316
+BGC0000322,Amycolatopsis orientalis,31958,NRPS/Type I,A,AMP-binding,nrpspksdomains_CAA11794.1_AMP-binding.1,CAA11794.1,16,403,,asdomain_translation,NRPS,387,A0017_BGC0000322
+BGC0000322,Amycolatopsis orientalis,31958,NRPS/Type I,A,AMP-binding,nrpspksdomains_CAA11796.1_AMP-binding.1,CAA11796.1,470,865,,asdomain_translation,NRPS,395,A0018_BGC0000322
+BGC0000326,Streptomyces lavendulae,1914,NRPS/Type I,A,AMP-binding,nrpspksdomains_AAK81826.1_AMP-binding.2,AAK81826.1,1977,2350,,asdomain_translation,NRPS,373,A0019_BGC0000326
+BGC0000328,Pseudomonas savastanoi pv. glycinea,318,NRPS/Type I,A,AMP-binding,nrpspksdomains_AAQ93484.1_AMP-binding.1,AAQ93484.1,14,409,,asdomain_translation,NRPS,395,A0020_BGC0000328
+BGC0000330,Cupriavidus necator H16,381666,NRPS/Type I,A,AMP-binding,nrpspksdomains_H16_B1687_AMP-binding.2,H16_B1687,1667,2069,,asdomain_translation,NRPS,402,A0021_BGC0000330
+BGC0000333,Salinispora arenicola CNS-205,391037,NRPS/Type I,A,AMP-binding,nrpspksdomains_Sare_4562_AMP-binding.3,Sare_4562,2465,2856,,asdomain_translation,NRPS,391,A0022_BGC0000333
+BGC0000334,Tolypocladium inflatum NRRL 8044,29910,NRPS/Type I,A,AMP-binding,nrpspksdomains_simA_AMP-binding.7,simA,8611,9014,,asdomain_translation,NRPS,403,A0023_BGC0000334
+BGC0000343,Pseudomonas sp. J465,674034,NRPS/Type I,A,AMP-binding,nrpspksdomains_ACY02015.1_AMP-binding.1,ACY02015.1,457,843,,asdomain_translation,NRPS,386,A0024_BGC0000343
+BGC0000344,Pseudomonas entomophila L48,384676,NRPS/Type I,A,AMP-binding,nrpspksdomains_PSEEN3044_AMP-binding.3,PSEEN3044,2636,3032,,asdomain_translation,NRPS,396,A0025_BGC0000344
+BGC0000352,Acinetobacter sp. ADP1,62977,NRPS/Type I,A,AMP-binding,nrpspksdomains_ACIAD2772_AMP-binding.1,ACIAD2772,459,859,,asdomain_translation,NRPS,400,A0026_BGC0000352
+BGC0000354,Actinoplanes friuliensis,196914,NRPS/Type I,A,AMP-binding,nrpspksdomains_pstC_AMP-binding.5,pstC,4565,4944,,asdomain_translation,NRPS,379,A0027_BGC0000354
+BGC0000364,Mycobacteroides abscessus,36809,NRPS/Type I,A,AMP-binding,nrpspksdomains_mps1_AMP-binding.1,mps1,466,857,,asdomain_translation,NRPS,391,A0028_BGC0000364
+BGC0000369,Anabaena sp. Syke748,1497395,NRPS/Type I; saccharide/hybrid/tailoring,A,AMP-binding,nrpspksdomains_hasV_AMP-binding.2,hasV,1532,1936,,asdomain_translation,NRPS,404,A0029_BGC0000369
+BGC0000371,Rhodococcus erythropolis PR4,234621,NRPS/Type I,A,AMP-binding,nrpspksdomains_RER_27010_AMP-binding.2,RER_27010,2350,2739,,asdomain_translation,NRPS,389,A0030_BGC0000371
+BGC0000376,Streptomyces sp. Sp080513GE-23,630397,NRPS/Type I,A,AMP-binding,nrpspksdomains_fmoA3_AMP-binding.1,fmoA3,498,898,,asdomain_translation,NRPS,400,A0031_BGC0000376
+BGC0000377,Bacillus sp. NK2003,1010692,NRPS/Type I,A,AMP-binding,nrpspksdomains_korA_AMP-binding.2,korA,1070,1461,,asdomain_translation,NRPS,391,A0032_BGC0000377
+BGC0000377,Bacillus sp. NK2003,1010692,NRPS/Type I,A,AMP-binding,nrpspksdomains_korB_AMP-binding.1,korB,557,944,,asdomain_translation,NRPS,387,A0033_BGC0000377
+BGC0000380,Sorangium cellulosum,56,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_leuE_AMP-binding.1,leuE,535,937,,asdomain_translation,Hybrid,402,A0034_BGC0000380
+BGC0000381,Bacillus licheniformis DSM 13 = ATCC 14580,279010,NRPS/Type I,A,AMP-binding,nrpspksdomains_BLi00403_AMP-binding.1,BLi00403,472,870,,asdomain_translation,NRPS,398,A0035_BGC0000381
+BGC0000401,Paenibacillus elgii B69,1007103,NRPS/Type I,A,AMP-binding,nrpspksdomains_paeF_AMP-binding.2,paeF,1497,1913,,asdomain_translation,NRPS,416,A0036_BGC0000401
+BGC0000402,Paenibacillus larvae subsp. larvae DSM 25430,697284,NRPS/Type I,A,AMP-binding,nrpspksdomains_ERIC2_c18760_AMP-binding.1,ERIC2_c18760,267,661,,asdomain_translation,NRPS,394,A0037_BGC0000402
+BGC0000403,Paenibacillus elgii,189691,NRPS/Type I,A,AMP-binding,nrpspksdomains_plpD_AMP-binding.1,plpD,468,877,,asdomain_translation,NRPS,409,A0038_BGC0000403
+BGC0000417,Rhodococcus jostii RHA1,101510,NRPS/Type I,A,AMP-binding,nrpspksdomains_RHA1_ro02319_AMP-binding.2,RHA1_ro02319,1499,1906,,asdomain_translation,NRPS,407,A0039_BGC0000417
+BGC0000419,Amycolatopsis japonica,208439,NRPS/Type I; saccharide,A,AMP-binding,nrpspksdomains_AJAP_32135_AMP-binding.2,AJAP_32135,1917,2304,,asdomain_translation,NRPS,387,A0040_BGC0000419
+BGC0000420,Penicillium rubens Wisconsin 54-1255,500485,NRPS/Type I,A,AMP-binding,nrpspksdomains_PCH_Pc21g15480_AMP-binding.1,PCH_Pc21g15480,216,610,,asdomain_translation,NRPS,394,A0041_BGC0000420
+BGC0000439,Saccharomonospora sp. CNQ490,687388,NRPS/Type I,A,AMP-binding,nrpspksdomains_AHH53506.1_AMP-binding.1,AHH53506.1,462,856,,asdomain_translation,NRPS,394,A0042_BGC0000439
+BGC0000440,Actinoplanes teichomyceticus,1867,NRPS/Type I,A,AMP-binding,nrpspksdomains_tcp11_AMP-binding.3,tcp11,3467,3853,,asdomain_translation,NRPS,386,A0043_BGC0000440
+BGC0000445,Micromonospora sp. ML1,349725,NRPS/Type I,A,AMP-binding,nrpspksdomains_tioY_AMP-binding.2,tioY,1210,1599,,asdomain_translation,NRPS,389,A0044_BGC0000445
+BGC0000446,Klebsiella oxytoca,571,NRPS/Type I,A,AMP-binding,nrpspksdomains_npsB_AMP-binding.1,npsB,483,883,,asdomain_translation,NRPS,400,A0045_BGC0000446
+BGC0000459,Streptomyces griseoviridis,45398,NRPS/Type I; PKS/Trans-AT type I,A,AMP-binding,nrpspksdomains_AGN74892.1_AMP-binding.1,AGN74892.1,3832,4237,,asdomain_translation,Hybrid,405,A0046_BGC0000459
+BGC0000461,Lysobacter enzymogenes,69,NRPS/Type I,A,AMP-binding,nrpspksdomains_AEP18655.1_AMP-binding.4,AEP18655.1,4602,5010,,asdomain_translation,NRPS,408,A0047_BGC0000461
+BGC0000832,Streptomyces roseochromogenus subsp. oscitans DS 12.976,1352936,saccharide/hybrid/tailoring; other/aminocoumarin,A,AMP-binding,nrpspksdomains_cloL_AMP-binding.1,cloL,18,419,,asdomain_translation,Other,401,A0048_BGC0000832
+BGC0000833,Streptomyces rishiriensis,68264,saccharide/hybrid/tailoring; other/aminocoumarin,A,AMP-binding,nrpspksdomains_couN4_AMP-binding.1,couN4,12,401,,asdomain_translation,Other,389,A0049_BGC0000833
+BGC0000865,Photobacterium profundum SS9,298386,other/other,A,AMP-binding,nrpspksdomains_AAL01056.1_AMP-binding.1,AAL01056.1,19,466,,asdomain_translation,Other,447,A0050_BGC0000865
+BGC0000890,Pseudoalteromonas phenolica O-BC30,1315281,other/aminocoumarin,A,AMP-binding,nrpspksdomains_bmp4_AMP-binding.1,bmp4,16,410,,asdomain_translation,Other,394,A0051_BGC0000890
+BGC0000913,Enterobacter cloacae,550,other/other,A,AMP-binding,nrpspksdomains_menE_AMP-binding.1,menE,8,353,,asdomain_translation,Other,345,A0052_BGC0000913
+BGC0000935,Streptomyces antibioticus,1890,other/aminocoumarin; PKS/Unknown,A,AMP-binding,nrpspksdomains_esmD2_AMP-binding.1,esmD2,31,446,,asdomain_translation,PKS,415,A0053_BGC0000935
+BGC0000953,Streptomyces vinaceusdrappus,67376,saccharide/aminoglycoside,A,AMP-binding,nrpspksdomains_amiL_AMP-binding.1,amiL,16,392,,asdomain_translation,Other,376,A0054_BGC0000953
+BGC0000958,Streptomyces sp. S4,889487,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_STREPS4_RS11240_AMP-binding.1,STREPS4_RS11240,7,402,,asdomain_translation,Hybrid,395,A0055_BGC0000958
+BGC0000960,Streptomyces sahachiroi,285525,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_azi25_AMP-binding.1,azi25,527,936,,asdomain_translation,Hybrid,409,A0056_BGC0000960
+BGC0000969,Chondromyces crocatus,52,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_cmdD_AMP-binding.1,cmdD,485,887,,asdomain_translation,Hybrid,402,A0057_BGC0000969
+BGC0000972,Escherichia coli,562,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_clbB_AMP-binding.1,clbB,502,890,,asdomain_translation,Hybrid,388,A0058_BGC0000972
+BGC0000984,Delftia acidovorans SPH-1,398578,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_Daci_4753_AMP-binding.3,Daci_4753,2706,3103,,asdomain_translation,Hybrid,397,A0059_BGC0000984
+BGC0000985,Tistrella mobilis KA081020-065,1110502,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_TMO_c0602_AMP-binding.1,TMO_c0602,466,852,,asdomain_translation,Hybrid,386,A0060_BGC0000985
+BGC0000992,Fusarium heterosporum,42747,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_fsdS_AMP-binding.1,fsdS,3042,3459,,asdomain_translation,Hybrid,417,A0061_BGC0000992
+BGC0001017,Microcystis aeruginosa PCC 7806,267872,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_mcyA_AMP-binding.2,mcyA,1736,2129,,asdomain_translation,Hybrid,393,A0062_BGC0001017
+BGC0001030,Penicillium nordicum,229535,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_AUS29494.1_AMP-binding.2,AUS29494.1,1270,1663,,asdomain_translation,Hybrid,393,A0063_BGC0001030
+BGC0001043,Streptomyces griseus subsp. griseus NBRC 13350,455632,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_SGR_814_AMP-binding.1,SGR_814,2331,2743,,asdomain_translation,Hybrid,412,A0064_BGC0001043
+BGC0001045,Pseudomonas sp. Q71576,1231908,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_spiA_AMP-binding.1,spiA,1088,1471,,asdomain_translation,Hybrid,383,A0065_BGC0001045
+BGC0001045,Pseudomonas sp. Q71576,1231908,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_spiDE1_AMP-binding.3,spiDE1,3489,3876,,asdomain_translation,Hybrid,387,A0066_BGC0001045
+BGC0001053,Archangium disciforme,38,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_tubB_AMP-binding.1,tubB,534,939,,asdomain_translation,Hybrid,405,A0067_BGC0001053
+BGC0001057,Fusarium graminearum,5518,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_NPS_AMP-binding.1,NPS,221,620,,asdomain_translation,Hybrid,399,A0068_BGC0001057
+BGC0001058,Streptomyces flavoviridis,28893,NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring,A,AMP-binding,nrpspksdomains_zbmIV_AMP-binding.2,zbmIV,1589,1994,,asdomain_translation,Hybrid,405,A0069_BGC0001058
+BGC0001071,Nostoc sp. 'Peltigera membranacea cyanobiont',414689,PKS/Type I; NRPS/Type I,A,AMP-binding,nrpspksdomains_ADA69239.2_AMP-binding.2,ADA69239.2,7625,8036,,asdomain_translation,Hybrid,411,A0070_BGC0001071
+BGC0001088,Xanthomonas albilineans,29447,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_albIX_AMP-binding.2,albIX,1087,1485,,asdomain_translation,Hybrid,398,A0071_BGC0001088
+BGC0001112,Paraburkholderia rhizoxinica,412963,NRPS/Type I; PKS/Trans-AT type I,A,AMP-binding,nrpspksdomains_rhiB_AMP-binding.1,rhiB,0,348,,asdomain_translation,Hybrid,348,A0072_BGC0001112
+BGC0001125,Cylindrospermum alatosporum CCALA 988,1382618,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_puwG_AMP-binding.2,puwG,1355,1785,,asdomain_translation,Hybrid,430,A0073_BGC0001125
+BGC0001128,Photorhabdus laumondii subsp. laumondii TTO1,243265,NRPS/Type I,A,AMP-binding,nrpspksdomains_plu3263_AMP-binding.5,plu3263,4357,4752,,asdomain_translation,NRPS,395,A0074_BGC0001128
+BGC0001143,Aspergillus niger ATCC 1015,380704,PKS/Unknown,A,AMP-binding,nrpspksdomains_ASPNIDRAFT_188806_AMP-binding.1,ASPNIDRAFT_188806,21,441,,asdomain_translation,PKS,420,A0075_BGC0001143
+BGC0001147,Streptomyces netropsis,55404,NRPS/Type I,A,AMP-binding,nrpspksdomains_dst18_AMP-binding.1,dst18,25,436,,asdomain_translation,NRPS,411,A0076_BGC0001147
+BGC0001154,Catenulispora acidiphila DSM 44928,479433,other/other,A,AMP-binding,nrpspksdomains_Caci_2717_AMP-binding.1,Caci_2717,15,429,,asdomain_translation,Other,414,A0077_BGC0001154
+BGC0001166,Alternaria jesenskae,378183,NRPS/Type I,A,AMP-binding,nrpspksdomains_HTS1_AMP-binding.2,HTS1,1826,2232,,asdomain_translation,NRPS,406,A0078_BGC0001166
+BGC0001168,Streptomyces lividans 1326,1200984,NRPS/Type V,A,AMP-binding,nrpspksdomains_SLI_0883_AMP-binding.1,SLI_0883,3,391,,asdomain_translation,NRPS,388,A0079_BGC0001168
+BGC0001193,Saccharothrix algeriensis,173560,NRPS/Type I,A,AMP-binding,nrpspksdomains_dtpB_AMP-binding.1,dtpB,455,855,,asdomain_translation,NRPS,400,A0080_BGC0001193
+BGC0001214,Streptomyces drozdowiczii,202862,NRPS/Type I,A,AMP-binding,nrpspksdomains_AJV88383.1_AMP-binding.1,AJV88383.1,31,428,,asdomain_translation,NRPS,397,A0081_BGC0001214
+BGC0001237,Salinispora pacifica DSM 45543 = CNS-863,999542,PKS/Unknown,A,AMP-binding,nrpspksdomains_tlmI_AMP-binding.1,tlmI,44,447,,asdomain_translation,PKS,403,A0082_BGC0001237
+BGC0001241,Claviceps fusiformis,40602,terpene/Unknown,A,AMP-binding,nrpspksdomains_lpsA2_AMP-binding.1,lpsA2,309,706,,asdomain_translation,Other,397,A0083_BGC0001241
+BGC0001250,Epichloe festucae,35717,NRPS/Type I,A,AMP-binding,nrpspksdomains_sidN_AMP-binding.2,sidN,1348,1760,,asdomain_translation,NRPS,412,A0084_BGC0001250
+BGC0001251,Epichloe festucae,35717,NRPS/Type I,A,AMP-binding,nrpspksdomains_sidN_AMP-binding.3,sidN,2462,2869,,asdomain_translation,NRPS,407,A0085_BGC0001251
+BGC0001268,Fusarium fujikuroi,5127,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_fusA_AMP-binding.1,fusA,2794,3208,,asdomain_translation,Hybrid,414,A0086_BGC0001268
+BGC0001288,Micromonospora sp. GMKU326,718015,PKS/Unknown,A,AMP-binding,nrpspksdomains_makD1_AMP-binding.1,makD1,10,370,,asdomain_translation,PKS,360,A0087_BGC0001288
+BGC0001297,Streptomyces calvus,67282,NRPS/Type I,A,AMP-binding,nrpspksdomains_cal17_AMP-binding.2,cal17,1558,1958,,asdomain_translation,NRPS,400,A0088_BGC0001297
+BGC0001297,Streptomyces calvus,67282,NRPS/Type I,A,AMP-binding,nrpspksdomains_cal23_AMP-binding.1,cal23,21,419,,asdomain_translation,NRPS,398,A0089_BGC0001297
+BGC0001303,Micromonospora sp. RL09-050-HVF-A,1703433,PKS/Unknown,A,AMP-binding,nrpspksdomains_lobL_AMP-binding.1,lobL,11,419,,asdomain_translation,PKS,408,A0090_BGC0001303
+BGC0001329,Streptomyces lilacinus,68228,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_ctg1_orf18_AMP-binding.1,ctg1_orf18,28,307,,asdomain_translation,Hybrid,279,A0091_BGC0001329
+BGC0001330,Micromonospora sp. RV43,1661387,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_ABD52_RS02405_AMP-binding.1,ABD52_RS02405,485,874,,asdomain_translation,Hybrid,389,A0092_BGC0001330
+BGC0001332,Streptomyces sp. MspMP-M5,1155718,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_B073_RS0123900_AMP-binding.1,B073_RS0123900,501,893,,asdomain_translation,Hybrid,392,A0093_BGC0001332
+BGC0001363,Ralstonia solanacearum GMI1000,267608,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_RSp0641_AMP-binding.3,RSp0641,5259,5657,,asdomain_translation,Hybrid,398,A0094_BGC0001363
+BGC0001371,Aspergillus nidulans NRRL 8112,1160106,NRPS/Type I,A,AMP-binding,nrpspksdomains_aniA_AMP-binding.3,aniA,2781,3175,,asdomain_translation,NRPS,394,A0095_BGC0001371
+BGC0001389,Pseudomonas cichorii,36746,NRPS/Type I,A,AMP-binding,nrpspksdomains_AHZ34243.1_AMP-binding.3,AHZ34243.1,2788,3176,,asdomain_translation,NRPS,388,A0096_BGC0001389
+BGC0001394,Myxococcus stipitatus DSM 14675,1278073,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_MYSTI_04320_AMP-binding.1,MYSTI_04320,538,928,,asdomain_translation,Hybrid,390,A0097_BGC0001394
+BGC0001413,Cystobacter sp. Cbv34,1679164,NRPS/Type I,A,AMP-binding,nrpspksdomains_cysG_AMP-binding.2,cysG,1100,1500,,asdomain_translation,NRPS,400,A0098_BGC0001413
+BGC0001414,Streptomyces muensis,1077944,NRPS/Type I,A,AMP-binding,nrpspksdomains_griC_AMP-binding.1,griC,463,865,,asdomain_translation,NRPS,402,A0099_BGC0001414
+BGC0001416,Pseudomonas sp. In5,2961896,NRPS/Type I,A,AMP-binding,nrpspksdomains_AL066_08505_AMP-binding.4,AL066_08505,3705,4090,,asdomain_translation,NRPS,385,A0100_BGC0001416
+BGC0001418,Hyalangium minutum,394096,NRPS/Type I; PKS/Iterative type I,A,AMP-binding,nrpspksdomains_mchC_AMP-binding.3,mchC,2553,2943,,asdomain_translation,Hybrid,390,A0101_BGC0001418
+BGC0001422,Myxococcus fulvus HW-1,483219,NRPS/Type I; PKS/Iterative type I,A,AMP-binding,nrpspksdomains_mchC_AMP-binding.1,mchC,467,853,,asdomain_translation,Hybrid,386,A0102_BGC0001422
+BGC0001431,Stigmatella aurantiaca,41,NRPS/Type I; PKS/Iterative type I,A,AMP-binding,nrpspksdomains_mchC_AMP-binding.4,mchC,3600,3991,,asdomain_translation,Hybrid,391,A0103_BGC0001431
+BGC0001443,Actinomadura atramentaria DSM 43919,1120936,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_G339_RS37205_AMP-binding.1,G339_RS37205,11,399,,asdomain_translation,Hybrid,388,A0104_BGC0001443
+BGC0001451,Candidatus Burkholderia crenata,1074049,NRPS/Type I,A,AMP-binding,nrpspksdomains_BCRE_RS14170_AMP-binding.1,BCRE_RS14170,464,860,,asdomain_translation,NRPS,396,A0105_BGC0001451
+BGC0001451,Candidatus Burkholderia crenata,1074049,NRPS/Type I,A,AMP-binding,nrpspksdomains_BCRE_RS14195_AMP-binding.1,BCRE_RS14195,448,835,,asdomain_translation,NRPS,387,A0106_BGC0001451
+BGC0001461,Amycolatopsis keratiniphila subsp. nogabecina,208442,NRPS/Type I,A,AMP-binding,nrpspksdomains_BS330_28390_AMP-binding.1,BS330_28390,457,852,,asdomain_translation,NRPS,395,A0107_BGC0001461
+BGC0001461,Amycolatopsis keratiniphila subsp. nogabecina,208442,NRPS/Type I,A,AMP-binding,nrpspksdomains_BS330_28390_AMP-binding.3,BS330_28390,3462,3849,,asdomain_translation,NRPS,387,A0108_BGC0001461
+BGC0001467,Fischerella sp. PCC 9431,1173023,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_FIS9431_RS32925_AMP-binding.1,FIS9431_RS32925,473,865,,asdomain_translation,Hybrid,392,A0109_BGC0001467
+BGC0001519,Streptomyces aurantiacus JA 4570,1286094,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_STRAU_0336_AMP-binding.2,STRAU_0336,1998,2386,,asdomain_translation,Hybrid,388,A0110_BGC0001519
+BGC0001565,Beauveria felina,37994,NRPS/Type I,A,AMP-binding,nrpspksdomains_cycC_AMP-binding.1,cycC,490,894,,asdomain_translation,NRPS,404,A0111_BGC0001565
+BGC0001573,Claviceps africana,83212,other/other,A,AMP-binding,nrpspksdomains_lpsA_AMP-binding.2,lpsA,1392,1788,,asdomain_translation,Other,396,A0112_BGC0001573
+BGC0001597,Actinomadura fulva subsp. indica,1752060,PKS/Unknown,A,AMP-binding,nrpspksdomains_flvM_AMP-binding.1,flvM,16,408,,asdomain_translation,PKS,392,A0113_BGC0001597
+BGC0001611,Streptomyces sp. CB01883,1703943,PKS/Type I,A,AMP-binding,nrpspksdomains_gnmB_AMP-binding.1,gnmB,999,1406,,asdomain_translation,PKS,407,A0114_BGC0001611
+BGC0001657,Lysobacter sp. RH2180-5,1809648,NRPS/Type I,A,AMP-binding,nrpspksdomains_lesB_AMP-binding.1,lesB,462,864,,asdomain_translation,NRPS,402,A0115_BGC0001657
+BGC0001705,Nostoc sp. CENA543,1869241,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_ndaA_AMP-binding.2,ndaA,2024,2450,,asdomain_translation,Hybrid,426,A0116_BGC0001705
+BGC0001705,Nostoc sp. CENA543,1869241,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_ndaF_AMP-binding.1,ndaF,2444,2839,,asdomain_translation,Hybrid,395,A0117_BGC0001705
+BGC0001715,Bacillus circulans,1397,NRPS/Type I,A,AMP-binding,nrpspksdomains_octB_AMP-binding.3,octB,2801,3212,,asdomain_translation,NRPS,411,A0118_BGC0001715
+BGC0001737,Corallococcus coralloides,184914,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_phaA_AMP-binding.1,phaA,541,931,,asdomain_translation,Hybrid,390,A0119_BGC0001737
+BGC0001792,Streptomyces albidoflavus,1886,NRPS/Type I,A,AMP-binding,nrpspksdomains_XNR_3447_AMP-binding.1,XNR_3447,525,926,,asdomain_translation,NRPS,401,A0120_BGC0001792
+BGC0001793,Chaetothyriaceae sp.,1963369,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_swnK_AMP-binding.1,swnK,38,428,,asdomain_translation,Hybrid,390,A0121_BGC0001793
+BGC0001820,Gliocladium sp.,1955101,NRPS/Type I,A,AMP-binding,nrpspksdomains_verP_AMP-binding.1,verP,10,405,,asdomain_translation,NRPS,395,A0122_BGC0001820
+BGC0001820,Gliocladium sp.,1955101,NRPS/Type I,A,AMP-binding,nrpspksdomains_verP_AMP-binding.2,verP,1087,1469,,asdomain_translation,NRPS,382,A0123_BGC0001820
+BGC0001824,Xenorhabdus beddingii,40578,NRPS/Type I,A,AMP-binding,nrpspksdomains_Xbed_01550_AMP-binding.3,Xbed_01550,3032,3430,,asdomain_translation,NRPS,398,A0124_BGC0001824
+BGC0001825,Xenorhabdus nematophila AN6/1,1437823,NRPS/Type I,A,AMP-binding,nrpspksdomains_XNC2_2611_AMP-binding.4,XNC2_2611,4096,4513,,asdomain_translation,NRPS,417,A0125_BGC0001825
+BGC0001838,Pseudomonas putida,303,NRPS/Type I,A,AMP-binding,nrpspksdomains_wlpC_AMP-binding.3,wlpC,2656,3051,,asdomain_translation,NRPS,395,A0126_BGC0001838
+BGC0001841,Amycolatopsis jejuensis,330084,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_detG_AMP-binding.1,detG,9,384,,asdomain_translation,Hybrid,375,A0127_BGC0001841
+BGC0001919,Streptomyces orinoci,67339,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_natI_AMP-binding.1,natI,8,402,,asdomain_translation,Hybrid,394,A0128_BGC0001919
+BGC0001950,Cylindrospermum moravicum CCALA 993,1382638,NRPS/Type I,A,AMP-binding,nrpspksdomains_puwE_AMP-binding.1,puwE,2523,2921,,asdomain_translation,NRPS,398,A0129_BGC0001950
+BGC0001957,Streptomyces novoguineensis,2586640,PKS/Unknown,A,AMP-binding,nrpspksdomains_amcH_AMP-binding.1,amcH,41,378,,asdomain_translation,PKS,337,A0130_BGC0001957
+BGC0001967,Streptomyces hawaiiensis,67305,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_adeH_AMP-binding.2,adeH,1528,1937,,asdomain_translation,Hybrid,409,A0131_BGC0001967
+BGC0001983,Kitasatospora aureofaciens,1894,other/other,A,AMP-binding,nrpspksdomains_QCT05762.1_AMP-binding.1,QCT05762.1,18,400,,asdomain_translation,Other,382,A0132_BGC0001983
+BGC0001999,Paraburkholderia graminis C4D1M,396598,NRPS/Type I,A,AMP-binding,nrpspksdomains_BGRAMDRAFT_RS22645_AMP-binding.2 ,BGRAMDRAFT_RS22645,1218,1623,,asdomain_translation,NRPS,405,A0133_BGC0001999
+BGC0002001,Azotobacter chroococcum NCIMB 8003,1328314,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_Achr_RS19580_AMP-binding.1,Achr_RS19580,513,909,,asdomain_translation,Hybrid,396,A0134_BGC0002001
+BGC0002014,Actinobacteria bacterium OK006,1592326,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_OK006_RS36605_AMP-binding.3,OK006_RS36605,2975,3370,,asdomain_translation,Hybrid,395,A0135_BGC0002014
+BGC0002044,Massilia sp. YMA4,1593482,NRPS/Type I,A,AMP-binding,nrpspksdomains_DPH57_09150_AMP-binding.2,DPH57_09150,1553,1952,,asdomain_translation,NRPS,399,A0136_BGC0002044
+BGC0002058,Streptococcus mutans B04Sm5,1225197,PKS/Unknown; NRPS/Type I,A,AMP-binding,nrpspksdomains_B900_RS0101635_AMP-binding.1,B900_RS0101635,444,834,,asdomain_translation,Hybrid,390,A0137_BGC0002058
+BGC0002098,Amycolatopsis keratiniphila,129921,PKS/Unknown,A,AMP-binding,nrpspksdomains_AORI_2943_AMP-binding.1,AORI_2943,10,410,,asdomain_translation,PKS,400,A0138_BGC0002098
+BGC0002109,Kitasatospora sp.,1871188,NRPS/Type I,A,AMP-binding,nrpspksdomains_QDJ74293.1_AMP-binding.1,QDJ74293.1,26,430,,asdomain_translation,NRPS,404,A0139_BGC0002109
+BGC0002146,Cladobotryum sp.,2040732,NRPS/Type I,A,AMP-binding,nrpspksdomains_QQO98485.1_AMP-binding.1,QQO98485.1,27,425,,asdomain_translation,NRPS,398,A0140_BGC0002146
+BGC0002147,Streptomyces sp. CB02009,1703938,NRPS/Type I,A,AMP-binding,nrpspksdomains_AMK27_13910_AMP-binding.1,AMK27_13910,459,868,,asdomain_translation,NRPS,409,A0141_BGC0002147
+BGC0002147,Streptomyces sp. CB02009,1703938,NRPS/Type I,A,AMP-binding,nrpspksdomains_AMK27_13910_AMP-binding.2,AMK27_13910,1529,1931,,asdomain_translation,NRPS,402,A0142_BGC0002147
+BGC0002149,Aspergillus alliaceus ATCC 20738,209559,NRPS/Type I; terpene/Diterpene,A,AMP-binding,nrpspksdomains_aceN_AMP-binding.1,aceN,234,626,,asdomain_translation,NRPS,392,A0143_BGC0002149
+BGC0002157,Aspergillus flavus,5059,NRPS/Type I; other/other,A,AMP-binding,nrpspksdomains_F9C07_2283794_AMP-binding.1,F9C07_2283794,446,844,,asdomain_translation,NRPS,398,A0144_BGC0002157
+BGC0002158,Pyricularia oryzae 70-15,242507,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_MGG_07803_AMP-binding.1,MGG_07803,608,1002,,asdomain_translation,Hybrid,394,A0145_BGC0002158
+BGC0002199,Aspergillus nanangensis,2582783,other/other,A,AMP-binding,nrpspksdomains_FE257_001452_AMP-binding.2,FE257_001452,1338,1735,,asdomain_translation,Other,397,A0146_BGC0002199
+BGC0002226,Aspergillus aculeatus ATCC 16872,690307,NRPS/Type I,A,AMP-binding,nrpspksdomains_ASPACDRAFT_46595_AMP-binding.1,ASPACDRAFT_46595,18,400,,asdomain_translation,NRPS,382,A0147_BGC0002226
+BGC0002268,Penicillium sp.,5081,PKS/Unknown; NRPS/Type I,A,AMP-binding,nrpspksdomains_QNH68024.1_AMP-binding.1,QNH68024.1,3063,3475,,asdomain_translation,Hybrid,412,A0148_BGC0002268
+BGC0002300,Streptomyces sp. ATCC 700974,668825,NRPS/Type I,A,AMP-binding,nrpspksdomains_AFJ20782.1_AMP-binding.1,AFJ20782.1,28,422,,asdomain_translation,NRPS,394,A0149_BGC0002300
+BGC0002336,Burkholderia gladioli,28095,NRPS/Type I,A,AMP-binding,nrpspksdomains_H9D14_RS10900_AMP-binding.4,H9D14_RS10900,3676,4101,,asdomain_translation,NRPS,425,A0150_BGC0002336
+BGC0002350,Streptomyces mobaraensis NBRC 13819 = DSM 40847,1223523,NRPS/Type I; PKS/Unknown; saccharide,A,AMP-binding,nrpspksdomains_J7W19_00410_AMP-binding.2,J7W19_00410,2163,2549,,asdomain_translation,Hybrid,386,A0151_BGC0002350
+BGC0002356,Streptomyces blastmyceticus,68180,PKS/Unknown; other/other,A,AMP-binding,nrpspksdomains_medE_AMP-binding.1,medE,9,371,,asdomain_translation,PKS,362,A0152_BGC0002356
+BGC0002358,Streptomyces albidoflavus,1886,PKS/Unknown,A,AMP-binding,nrpspksdomains_XNR_0985_AMP-binding.3,XNR_0985,3113,3525,,asdomain_translation,PKS,412,A0153_BGC0002358
+BGC0002377,Streptomyces sp. SNM55,1571707,NRPS/Type I,A,AMP-binding,nrpspksdomains_QBA57740.1_AMP-binding.1,QBA57740.1,502,899,,asdomain_translation,NRPS,397,A0154_BGC0002377
+BGC0002411,Rivularia sp. PCC 7116,373994,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_Riv7116_6168_AMP-binding.1,Riv7116_6168,463,862,,asdomain_translation,Hybrid,399,A0155_BGC0002411
+BGC0002415,Vibrio campbellii,680,NRPS/Type I,A,AMP-binding,nrpspksdomains_DSB67_23665_AMP-binding.2,DSB67_23665,1975,2380,,asdomain_translation,NRPS,405,A0156_BGC0002415
+BGC0002424,Saccharothrix sp.,1873460,NRPS/Type I,A,AMP-binding,nrpspksdomains_sacE_AMP-binding.2,sacE,1423,1798,,asdomain_translation,NRPS,375,A0157_BGC0002424
+BGC0002432,Brevibacillus laterosporus LMG 15441,1042163,NRPS/Type I,A,AMP-binding,nrpspksdomains_BRLA_c025640_AMP-binding.2,BRLA_c025640,1304,1698,,asdomain_translation,NRPS,394,A0158_BGC0002432
+BGC0002432,Brevibacillus laterosporus LMG 15441,1042163,NRPS/Type I,A,AMP-binding,nrpspksdomains_BRLA_c025640_AMP-binding.3,BRLA_c025640,2341,2740,,asdomain_translation,NRPS,399,A0159_BGC0002432
+BGC0002433,Azotobacter vinelandii DJ,322710,NRPS/Type I,A,AMP-binding,nrpspksdomains_Avin_25570_AMP-binding.2,Avin_25570,2007,2409,,asdomain_translation,NRPS,402,A0160_BGC0002433
+BGC0002441,Streptomyces sp. SANK 60404,1213862,PKS/Unknown; NRPS/Type I,A,AMP-binding,nrpspksdomains_orf3_AMP-binding.1,orf3,21,422,,asdomain_translation,Hybrid,401,A0161_BGC0002441
+BGC0002466,Streptomyces peucetius subsp. caesius ATCC 27952,316280,NRPS/Type I,A,AMP-binding,nrpspksdomains_CGZ69_03795_AMP-binding.1,CGZ69_03795,463,860,,asdomain_translation,NRPS,397,A0162_BGC0002466
+BGC0002466,Streptomyces peucetius subsp. caesius ATCC 27952,316280,NRPS/Type I,A,AMP-binding,nrpspksdomains_CGZ69_03795_AMP-binding.4,CGZ69_03795,4152,4552,,asdomain_translation,NRPS,400,A0163_BGC0002466
+BGC0002467,Thermocrispum agreste DSM 44070,1111738,NRPS/Type I,A,AMP-binding,nrpspksdomains_YWY_RS21605_AMP-binding.3,YWY_RS21605,3367,3775,,asdomain_translation,NRPS,408,A0164_BGC0002467
+BGC0002474,Agrobacterium tumefaciens,358,NRPS/Type I,A,AMP-binding,nrpspksdomains_agbE_AMP-binding.1,agbE,31,439,,asdomain_translation,NRPS,408,A0165_BGC0002474
+BGC0002484,Scytonema hofmannii PCC 7110,128403,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_WA1_15540_AMP-binding.2,WA1_15540,1561,1965,,asdomain_translation,Hybrid,404,A0166_BGC0002484
+BGC0002518,Pseudomonas sp. SZ57,2662259,NRPS/Type I,A,AMP-binding,nrpspksdomains_GE543_00950_AMP-binding.1,GE543_00950,471,860,,asdomain_translation,NRPS,389,A0167_BGC0002518
+BGC0002518,Pseudomonas sp. SZ57,2662259,NRPS/Type I,A,AMP-binding,nrpspksdomains_GE543_00950_AMP-binding.2,GE543_00950,1535,1922,,asdomain_translation,NRPS,387,A0168_BGC0002518
+BGC0002533,Photobacterium damselae subsp. piscicida DI21,1200302,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_irp1_AMP-binding.1,irp1,3125,3517,,asdomain_translation,Hybrid,392,A0169_BGC0002533
+BGC0002543,Phialomyces arenicola,168477,NRPS/Type I,A,AMP-binding,nrpspksdomains_ligase_AMP-binding.1,ligase,38,470,,asdomain_translation,NRPS,432,A0170_BGC0002543
+BGC0002555,Acremonium sp.,2046025,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_emeB_AMP-binding.7,emeB,8435,8831,,asdomain_translation,Hybrid,396,A0171_BGC0002555
+BGC0002564,Paraburkholderia megapolitana,420953,NRPS/Type I,A,AMP-binding,nrpspksdomains_FNZ07_17565_AMP-binding.2,FNZ07_17565,1111,1534,,asdomain_translation,NRPS,423,A0172_BGC0002564
+BGC0002606,Aspergillus niger,5061,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_AUS29489.1_AMP-binding.1,AUS29489.1,204,598,,asdomain_translation,Hybrid,394,A0173_BGC0002606
+BGC0002613,Vibrio neptunius,170651,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_JYA62_15760_AMP-binding.1,JYA62_15760,37,434,,asdomain_translation,Hybrid,397,A0174_BGC0002613
+BGC0002638,Streptomyces sp. WAC 00631,2203201,NRPS/Type I,A,AMP-binding,nrpspksdomains_DMH02_027320_AMP-binding.1,DMH02_027320,468,863,,asdomain_translation,NRPS,395,A0175_BGC0002638
+BGC0002666,Streptomyces sp. MA37,1400207,NRPS/Type I; other/other,A,AMP-binding,nrpspksdomains_lgnD_AMP-binding.1,lgnD,1007,1409,,asdomain_translation,NRPS,402,A0176_BGC0002666
+BGC0002678,Burkholderia cepacia ATCC 25416,983594,NRPS/Type I,A,AMP-binding,nrpspksdomains_APZ15_27915_AMP-binding.1,APZ15_27915,523,920,,asdomain_translation,NRPS,397,A0177_BGC0002678
+BGC0002679,Chromobacterium violaceum ATCC 12472,243365,NRPS/Type I,A,AMP-binding,nrpspksdomains_CV_1486_AMP-binding.1,CV_1486,239,635,,asdomain_translation,NRPS,396,A0178_BGC0002679
+BGC0002696,Rhodococcus erythropolis,1833,NRPS/Type I,A,AMP-binding,nrpspksdomains_AWH04_05480_AMP-binding.2,AWH04_05480,2350,2739,,asdomain_translation,NRPS,389,A0179_BGC0002696
+BGC0002697,Streptomyces cattleya NRRL 8057 = DSM 46488,1003195,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_SCATT_32630_AMP-binding.2,SCATT_32630,1498,1900,,asdomain_translation,Hybrid,402,A0180_BGC0002697
+BGC0002702,Streptomyces sp. WAC 06738,2203210,NRPS/Type I,A,AMP-binding,nrpspksdomains_DMB38_33860_AMP-binding.1,DMB38_33860,462,860,,asdomain_translation,NRPS,398,A0181_BGC0002702
+BGC0002711,Nostoc punctiforme PCC 73102,63737,PKS/Unknown,A,AMP-binding,nrpspksdomains_Npun_R2067_AMP-binding.1,Npun_R2067,13,405,,asdomain_translation,PKS,392,A0182_BGC0002711
+BGC0002713,Photorhabdus laumondii subsp. laumondii,141679,NRPS/Type I,A,AMP-binding,nrpspksdomains_PluTT01m_04615_AMP-binding.1,PluTT01m_04615,550,949,,asdomain_translation,NRPS,399,A0183_BGC0002713
+BGC0002760,Corallococcus coralloides 1071,184914,NRPS/Type I,A,AMP-binding,nrpspksdomains_mxvC_AMP-binding.2,mxvC,2045,2444,,asdomain_translation,NRPS,399,A0184_BGC0002760
+BGC0002810,Streptomyces spectabilis CPCC 200148,68270,NRPS/Type I; PKS/Unknown,A,AMP-binding,nrpspksdomains_htm2_AMP-binding.1,htm2,491,891,,asdomain_translation,Hybrid,400,A0185_BGC0002810
+BGC0002880,Hormoscilla sp. GUM007,2480854,NRPS/Type I,A,AMP-binding,nrpspksdomains_dysB_AMP-binding.1,dysB,1814,2207,,asdomain_translation,NRPS,393,A0186_BGC0002880
+BGC0002884,Aspergillus nidulans  FSGC A1145,162425,NRPS/Type I,A,AMP-binding,nrpspksdomains_sidC_AMP-binding.3,sidC,2561,2971,,asdomain_translation,NRPS,410,A0187_BGC0002884
+BGC0002913,Kitasatospora cineracea DSM 44781,88074,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_EDD38_RS25315_AMP-binding.1,EDD38_RS25315,122,531,,asdomain_translation,Hybrid,409,A0188_BGC0002913
+BGC0002915,Streptomyces sp. CA-278952,2980556,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_N7925_31825_AMP-binding.3,N7925_31825,4392,4782,,asdomain_translation,Hybrid,390,A0189_BGC0002915
+BGC0002918,Pseudomonas cow5 ,2981253,NRPS/Type I,A,AMP-binding,nrpspksdomains_OQ248_28190_AMP-binding.2,OQ248_28190,1543,1943,,asdomain_translation,NRPS,400,A0190_BGC0002918
+BGC0002944,Anabaena sp. XSPORK2A,1771346,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_ablD_AMP-binding.1,ablD,505,904,,asdomain_translation,Hybrid,399,A0191_BGC0002944
+BGC0002959,Streptomyces albospinus  JCM3399,285515,PKS/Type II aromatic,A,AMP-binding,nrpspksdomains_IEZ17_RS16005_AMP-binding.1,IEZ17_RS16005,48,433,,asdomain_translation,PKS,385,A0192_BGC0002959
+BGC0002996,Penicillium palitans NRRL 2033,293374,NRPS/Type I,A,AMP-binding,nrpspksdomains_vdoB_AMP-binding.1,vdoB,75,466,,asdomain_translation,NRPS,391,A0193_BGC0002996
+BGC0003005,Luteibacter anthropi DSM 23190,564369,NRPS/Type I,A,AMP-binding,nrpspksdomains_HBF25_04245_AMP-binding.1,HBF25_04245,529,922,,asdomain_translation,NRPS,393,A0194_BGC0003005
+BGC0003042,Streptomyces ginsengnesis G7,2971798,NRPS/Type I; PKS/Type I,A,AMP-binding,nrpspksdomains_NUT86_05760_AMP-binding.1,NUT86_05760,476,871,,asdomain_translation,Hybrid,395,A0195_BGC0003042
+BGC0003048,Tistrella mobilis KA081020-065,1110502,NRPS/Type I,A,AMP-binding,nrpspksdomains_TMO_b0323_AMP-binding.3,TMO_b0323,3603,4004,,asdomain_translation,NRPS,401,A0196_BGC0003048
+BGC0003048,Tistrella mobilis KA081020-065,1110502,NRPS/Type I,A,AMP-binding,nrpspksdomains_TMO_b0325_AMP-binding.2,TMO_b0325,1552,1948,,asdomain_translation,NRPS,396,A0197_BGC0003048
+BGC0003141,Streptomyces albofaciens JCM 4342,1306175,NRPS/Type I,A,AMP-binding,nrpspksdomains_CP973_22560_AMP-binding.2,CP973_22560,1308,1713,,asdomain_translation,NRPS,405,A0198_BGC0003141
+BGC0003161,Periglandula ipomoeae lasaF13,1037530,NRPS/Type III,A,AMP-binding,nrpspksdomains_lpsA_AMP-binding.2,lpsA,1383,1781,,asdomain_translation,NRPS,398,A0199_BGC0003161
+BGC0003170,Paenibacillus polymyxa M1,1052684,NRPS/Type I,A,AMP-binding,nrpspksdomains_pmxA_AMP-binding.2,pmxA,1800,2207,,asdomain_translation,NRPS,407,A0200_BGC0003170
