@@ -1,0 +1,3014 @@
+accession	taxid	organism	classes	n_modules
+BGC0000001	263358	Verrucosispora maris AB-18-032	PKS/Type I	7
+BGC0000002	1449976	Kutzneria albida DSM 43870	PKS/Unknown	0
+BGC0000003	5599	Alternaria alternata	PKS/Unknown	0
+BGC0000004	5062	Aspergillus oryzae	PKS/Unknown	0
+BGC0000005	5067	Aspergillus parasiticus	PKS/Unknown	0
+BGC0000006	5059	Aspergillus flavus	PKS/Unknown	0
+BGC0000007	5059	Aspergillus flavus	PKS/Unknown	0
+BGC0000008	5059	Aspergillus flavus	PKS/Unknown	0
+BGC0000009	41061	Aspergillus nomius	PKS/Unknown	0
+BGC0000010	5059	Aspergillus flavus	PKS/Unknown	0
+BGC0000011	138278	Aspergillus ochraceoroseus	PKS/Unknown	0
+BGC0000012	48100	Alternaria solani	PKS/Unknown	0
+BGC0000013	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0000014	56	Sorangium cellulosum	PKS/Unknown	0
+BGC0000016	40318	Streptomyces nodosus	other/other	0
+BGC0000017	272129	[Oscillatoria] sp. PCC 6506	PKS/Type I; other/other	3
+BGC0000018	42237	Streptomyces eurythermus	PKS/Unknown	0
+BGC0000019	42237	Streptomyces eurythermus	PKS/Unknown	0
+BGC0000020	42198	Actinosynnema pretiosum subsp. auranticum	PKS/Unknown	0
+BGC0000021	2914159	Nocardiopsis sp. FU 40	PKS/Unknown	0
+BGC0000022	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0000023	378806	Stigmatella aurantiaca DW4/3-1	PKS/Type I	8
+BGC0000024	66431	Streptomyces thioluteus	PKS/Type I	4
+BGC0000026	1160705	Streptomyces viridochromogenes Tue57	saccharide/oligosaccharide	0
+BGC0000027	89488	Monascus pilosus	PKS/Iterative type I	0
+BGC0000028	390239	Streptomyces lohii	PKS/Type I	12
+BGC0000029	639005	Streptomyces sp. DSM 21069	PKS/Type I	12
+BGC0000030	1279085	Fusarium fujikuroi IMI 58289	PKS/Unknown	0
+BGC0000031	146923	Streptomyces parvulus	PKS/Type I	7
+BGC0000032	1079985	Streptomyces chartreusis NRRL 3882	PKS/Unknown	0
+BGC0000033	1877	Micromonospora echinospora	PKS/Unknown	0
+BGC0000034	206662	Streptomyces sp. FR-008	NRPS/Type I; PKS/Unknown	1
+BGC0000035	1896	Streptomyces bikiniensis	PKS/Unknown	0
+BGC0000036	1890	Streptomyces antibioticus	PKS/Type I; saccharide/oligosaccharide	12
+BGC0000037	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0000038	100226	Streptomyces coelicolor A3(2)	PKS/Type I	0
+BGC0000039	5077	Penicillium citrinum	PKS/Unknown	0
+BGC0000040	42238	Streptomyces neyagawaensis	PKS/Unknown	0
+BGC0000041	317	Pseudomonas syringae	PKS/Unknown	0
+BGC0000042	1321967	Streptomyces sp. MJ635-86F5	PKS/Unknown	0
+BGC0000043	276768	Moorea producens 19L	PKS/Unknown	0
+BGC0000044	378806	Stigmatella aurantiaca DW4/3-1	PKS/Unknown	0
+BGC0000045	33178	Aspergillus terreus	PKS/Unknown	0
+BGC0000046	29001	Alternaria brassicicola	PKS/Iterative type I	0
+BGC0000047	201500	Streptomyces sp. KCTC 0041BP	PKS/Unknown	0
+BGC0000048	64363	Dothistroma septosporum	PKS/Unknown	0
+BGC0000049	358765	Streptomyces sp. Eco86	PKS/Unknown	0
+BGC0000050	270689	Streptomyces aculeolatus	PKS/Unknown	0
+BGC0000051	67265	Kitasatospora aburaviensis	PKS/Unknown	0
+BGC0000052	255848	Streptomyces aizunensis	PKS/Unknown	0
+BGC0000053	12908	Unknown. Unclassified.	PKS/Unknown	0
+BGC0000054	2041	Aeromicrobium erythreum	PKS/Unknown	0
+BGC0000055	405948	Saccharopolyspora erythraea NRRL 2338	PKS/Type I; saccharide/hybrid/tailoring	7
+BGC0000056	46165	Actinomadura verrucosospora	PKS/Unknown	0
+BGC0000057	227321	Aspergillus nidulans FGSC A4	PKS/Iterative type I	1
+BGC0000058	68212	Streptomyces graminofaciens	PKS/Unknown	0
+BGC0000059	227882	Streptomyces avermitilis MA-4680 = NBRC 14893	PKS/Unknown	0
+BGC0000060	68258	Streptomyces pulveraceus	PKS/Unknown	0
+BGC0000061	206662	Streptomyces sp. FR-008	PKS/Unknown	0
+BGC0000062	117187	Fusarium verticillioides	PKS/Unknown	0
+BGC0000063	5507	Fusarium oxysporum	PKS/Unknown	0
+BGC0000064	117187	Fusarium verticillioides	NRPS/Type I; PKS/Type I	0
+BGC0000065	33898	Streptomyces galbus	PKS/Iterative type I	0
+BGC0000066	1912	Streptomyces hygroscopicus	PKS/Unknown	0
+BGC0000067	285527	Streptomyces hygroscopicus subsp. duamyceticus	PKS/Unknown	0
+BGC0000068	1912	Streptomyces hygroscopicus	PKS/Unknown	0
+BGC0000069	1406225	Archangium violaceum Cb vi76	PKS/Unknown	0
+BGC0000070	36650	Penicillium aethiopicum	PKS/Iterative type I	0
+BGC0000072	394095	Pyxidicoccus fallax	PKS/Type I	7
+BGC0000073	1944	Streptomyces halstedii	PKS/Unknown	0
+BGC0000074	1912	Streptomyces hygroscopicus	PKS/Unknown	0
+BGC0000075	1245024	Streptomyces sp. LZ35	PKS/Unknown	0
+BGC0000076	193393	Hypomyces subiculosus	PKS/Unknown	0
+BGC0000077	193393	Hypomyces subiculosus	PKS/Unknown	0
+BGC0000078	1265536	Streptomyces sp. ML694-90F3	PKS/Unknown	0
+BGC0000079	1890	Streptomyces antibioticus	PKS/Unknown	0
+BGC0000080	56	Sorangium cellulosum	PKS/Unknown	0
+BGC0000081	756733	Streptoalloteichus sp. ATCC 53650	NRPS/Type I; PKS/Iterative type I	1
+BGC0000082	46161	Actinomadura kijaniata	PKS/Unknown	0
+BGC0000083	221586	Streptomyces amphibiosporus	PKS/Type I	11
+BGC0000084	272618	Streptomyces sp. CS684	PKS/Unknown	0
+BGC0000085	1928	Streptomyces rochei	PKS/Unknown	0
+BGC0000086	324833	Streptomyces lasaliensis	PKS/Unknown	0
+BGC0000087	324833	Streptomyces lasaliensis	PKS/Unknown	0
+BGC0000088	33178	Aspergillus terreus	PKS/Unknown	0
+BGC0000089	33178	Aspergillus terreus	PKS/Unknown	0
+BGC0000090	103721	Actinosynnema pretiosum subsp. pretiosum	PKS/Unknown	0
+BGC0000091	483421	Streptomyces sp. CNQ-617	PKS/Unknown	0
+BGC0000092	136926	Micromonospora megalomicea subsp. nigra	PKS/Unknown	0
+BGC0000093	204925	Streptomyces nanchangensis	PKS/Type I	0
+BGC0000094	54571	Streptomyces venezuelae	PKS/Type I; saccharide/hybrid/tailoring	7
+BGC0000095	1308947	Micromonospora sp. CMS I2-32	PKS/Unknown	0
+BGC0000096	1949	Streptomyces mycarofaciens	PKS/Unknown	0
+BGC0000097	639006	Streptomyces sp. MP39-85	PKS/Type I	13
+BGC0000098	89488	Monascus pilosus	PKS/Unknown	0
+BGC0000099	37727	Talaromyces marneffei	PKS/Unknown	0
+BGC0000100	1961	Streptomyces cinnamonensis	PKS/Unknown	0
+BGC0000101	227321	Aspergillus nidulans FGSC A4	PKS/Iterative type I	1
+BGC0000102	28040	Micromonospora griseorubida	PKS/Unknown	0
+BGC0000103	362242	Mycobacterium ulcerans Agy99	PKS/Unknown	0
+BGC0000104	5074	Penicillium brevicompactum	PKS/Type I	0
+BGC0000105	204925	Streptomyces nanchangensis	PKS/Unknown	0
+BGC0000106	876169	Streptomyces sp. CS	PKS/Unknown	0
+BGC0000107	227321	Aspergillus nidulans FGSC A4	PKS/Type I	0
+BGC0000109	477245	Streptomyces cyaneogriseus subsp. noncyanogenus	PKS/Unknown	0
+BGC0000110	67339	Streptomyces orinoci	PKS/Type I	6
+BGC0000111	1897	Streptomyces carzinostaticus	PKS/Unknown	0
+BGC0000112	167636	Streptomyces carzinostaticus subsp. neocarzinostaticus	PKS/Iterative type I	2
+BGC0000113	36816	Streptomyces caelestis	PKS/Unknown	0
+BGC0000114	68280	Streptomyces violaceusniger	PKS/Type I	0
+BGC0000115	316284	Streptomyces noursei ATCC 11455	PKS/Type I; saccharide/hybrid/tailoring	19
+BGC0000116	2074	Pseudonocardia autotrophica	PKS/Unknown	0
+BGC0000117	33903	Streptomyces avermitilis	PKS/Unknown	0
+BGC0000118	68249	Streptomyces pactum	PKS/Unknown	0
+BGC0000119	68249	Streptomyces pactum	PKS/Iterative type I; saccharide/hybrid/tailoring	0
+BGC0000120	27334	Penicillium expansum	PKS/Iterative type I	1
+BGC0000121	393283	Pestalotiopsis fici	PKS/Type I	0
+BGC0000122	889268	Nannocystis pusilla	PKS/Type I	5
+BGC0000123	244967	Streptomyces sp. HK803	PKS/Unknown	0
+BGC0000124	285508	Streptomyces piomogenus	PKS/Unknown	0
+BGC0000125	68242	Streptomyces natalensis	PKS/Unknown	0
+BGC0000126	58346	Streptomyces platensis	PKS/Unknown	0
+BGC0000127	220664	Pseudomonas protegens Pf-5	PKS/Unknown	0
+BGC0000128	228095	Pseudomonas sp. M18	PKS/Unknown	0
+BGC0000129	330879	Aspergillus fumigatus Af293	PKS/Unknown	0
+BGC0000130	76728	Streptomyces vitaminophilus	PKS/Unknown	0
+BGC0000131	428401	Streptomyces sp. UC 11065	PKS/Unknown	0
+BGC0000132	428401	Streptomyces sp. UC 11065	PKS/Unknown	0
+BGC0000133	31958	Amycolatopsis orientalis	PKS/Unknown	0
+BGC0000134	280754	Pochonia chlamydosporia	PKS/Unknown	0
+BGC0000135	659352	Streptomyces sp. SN-593	PKS/Unknown	0
+BGC0000136	713604	Amycolatopsis mediterranei S699	PKS/Unknown	0
+BGC0000137	391037	Salinispora arenicola CNS-205	PKS/Unknown	0
+BGC0000138	1956	Streptomyces diastaticus	PKS/Unknown	0
+BGC0000140	697274	Streptomyces sp. 88-682	PKS/Unknown	0
+BGC0000141	285531	Streptomyces achromogenes subsp. rubradiris	PKS/Unknown	0
+BGC0000142	369723	Salinispora tropica CNB-440	PKS/Unknown	0
+BGC0000143	1888	Streptomyces albus	PKS/Unknown	0
+BGC0000144	1888	Streptomyces albus	PKS/Type I	16
+BGC0000145	168695	Salinispora tropica	NRPS/Type I; PKS/Unknown	1
+BGC0000146	48100	Alternaria solani	PKS/Unknown	0
+BGC0000147	56	Sorangium cellulosum	PKS/Type I	8
+BGC0000148	60894	Saccharopolyspora spinosa	PKS/Type I	0
+BGC0000149	56	Sorangium cellulosum	PKS/Type I	15
+BGC0000150	369723	Salinispora tropica CNB-440	NRPS/Type I; PKS/Enediyne type I	1
+BGC0000151	278992	Streptomyces ambofaciens ATCC 23877	PKS/Type I; saccharide/hybrid/tailoring	25
+BGC0000152	162425	Aspergillus nidulans	PKS/Unknown	0
+BGC0000153	675526	Stigmatella aurantiaca Sg a15	NRPS/Type I; PKS/Type I	9
+BGC0000154	441959	Talaromyces stipitatus ATCC 10500	PKS/Iterative type I	0
+BGC0000155	5016	Bipolaris maydis	PKS/Unknown	0
+BGC0000156	5061	Aspergillus niger	PKS/Iterative type I	0
+BGC0000157	404220	Streptomyces sp. CK4412	PKS/Unknown	0
+BGC0000158	68214	Streptomyces griseochromogenes	PKS/Type I	10
+BGC0000159	67366	Streptomyces spiroverticillatus	PKS/Type I	13
+BGC0000160	341663	Aspergillus terreus NIH2624	PKS/Unknown	0
+BGC0000161	341663	Aspergillus terreus NIH2624	PKS/Iterative type I	0
+BGC0000162	1874	Micromonospora chalcea	PKS/Unknown	0
+BGC0000163	28044	Streptomyces longisporoflavus	PKS/Unknown	0
+BGC0000164	299254	Streptomyces sp. NRRL 11266	PKS/Unknown	0
+BGC0000165	703577	Dactylosporangium aurantiacum subsp. hamdenensis	PKS/Type I	0
+BGC0000166	1906	Streptomyces fradiae	PKS/Unknown	0
+BGC0000167	1944	Streptomyces halstedii	PKS/Unknown	0
+BGC0000168	36650	Penicillium aethiopicum	PKS/Iterative type I	0
+BGC0000170	380704	Aspergillus niger ATCC 1015	PKS/Unknown	0
+BGC0000171	457427	Streptomyces himastatinicus ATCC 53653	PKS/Type I	0
+BGC0000172	1399144	Brevibacillus laterosporus PE36	PKS/Unknown	0
+BGC0000173	28095	Burkholderia gladioli	PKS/Type I	12
+BGC0000174	62101	Candidatus Endobugula sertula	PKS/Unknown	0
+BGC0000175	1211968	Streptomyces sp. YIM 56141	PKS/Trans-AT type I	0
+BGC0000176	326423	Bacillus velezensis FZB42	PKS/Unknown	13
+BGC0000177	684832	Streptomyces platensis subsp. rosaceus	PKS/Type I	11
+BGC0000178	1004	Chitinophaga sancti	PKS/Trans-AT type I	15
+BGC0000179	448385	Sorangium cellulosum So ce56	PKS/Trans-AT type I	20
+BGC0000180	45071	Legionella parisiensis	PKS/Trans-AT type I	6
+BGC0000181	326423	Bacillus velezensis FZB42	PKS/Unknown	12
+BGC0000182	294	Pseudomonas fluorescens	PKS/Iterative type I	8
+BGC0000183	657164	Paenibacillus sp. F6-B70	PKS/Unknown	0
+BGC0000184	56	Sorangium cellulosum	PKS/Trans-AT type I	23
+BGC0000185	377629	Teredinibacter turnerae T7901	PKS/Type I	0
+BGC0000186	271848	Burkholderia thailandensis E264	NRPS/Type I; PKS/Type I	14
+BGC0000187	222892	Streptomyces nodosus subsp. asukaensis	PKS/Type II	0
+BGC0000188	398006	Cylindrospermopsis raciborskii T3	other/other	0
+BGC0000189	406818	Xenorhabdus bovienii SS-2004	PKS/Type III	0
+BGC0000190	764784	Streptomyces sp. SANK 61196	PKS/Unknown	0
+BGC0000191	33899	Streptomyces galilaeus	PKS/Unknown	0
+BGC0000192	33899	Streptomyces galilaeus	PKS/Unknown	0
+BGC0000193	33899	Streptomyces galilaeus	PKS/Unknown	0
+BGC0000194	100226	Streptomyces coelicolor A3(2)	PKS/Type II aromatic	0
+BGC0000195	569580	Streptomyces sp. CM020	PKS/Type II	0
+BGC0000196	243265	Photorhabdus laumondii subsp. laumondii TTO1	PKS/Type II	0
+BGC0000197	67293	Streptomyces echinatus	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000198	1137250	Salinispora arenicola CNB527	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000199	77133	uncultured bacterium	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000200	77133	uncultured bacterium	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000201	1894	Streptomyces aureofaciens	PKS/Unknown; saccharide/hybrid/tailoring	0
+BGC0000202	703222	Kibdelosporangium sp. MJ126-NF4	PKS/Unknown	0
+BGC0000203	797057	Amycolatopsis orientalis subsp. vinearia	PKS/Unknown	0
+BGC0000204	431672	Streptomyces sp. A2991200	PKS/Type II	0
+BGC0000205	62101	Candidatus Endobugula sertula	PKS/Unknown	0
+BGC0000206	1969	Streptomyces chartreusis	PKS/Type II	0
+BGC0000207	1969	Streptomyces chartreusis	PKS/Unknown	0
+BGC0000208	76022	Amycolatopsis sulphurea	PKS/Unknown	0
+BGC0000209	1894	Kitasatospora aureofaciens	PKS/Unknown	0
+BGC0000210	67263	Streptomyces griseus subsp. griseus	PKS/Type II; saccharide/oligosaccharide	0
+BGC0000211	68172	Streptomyces albaduncus	PKS/Unknown	0
+BGC0000212	465543	Streptomyces sp. SPB074	PKS/Type II	0
+BGC0000213	193461	Streptomyces aureus	PKS/Type II	0
+BGC0000214	358823	Streptomyces olindensis	PKS/Unknown	0
+BGC0000215	1904	Streptomyces cyaneus	PKS/Unknown	0
+BGC0000216	1239282	Dactylosporangium sp. SC14051	PKS/Unknown	0
+BGC0000217	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0000218	1950	Streptomyces peucetius	PKS/Unknown	0
+BGC0000219	47716	Streptomyces olivaceus	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000220	115828	Streptomyces maritimus	PKS/Type II	0
+BGC0000221	684592	uncultured soil bacterium V167	PKS/Unknown	0
+BGC0000222	573242	Streptomyces sp. TA-0256	PKS/Unknown	0
+BGC0000223	1037453	uncultured bacterium BAC AB649/1850	PKS/Type II	0
+BGC0000224	1911	Streptomyces griseus	PKS/Type II	0
+BGC0000225	33902	Streptomyces roseofulvus	PKS/Unknown	0
+BGC0000226	35619	Streptomyces griseoflavus	PKS/Unknown	0
+BGC0000227	1935	Streptomyces violaceoruber	PKS/Type II	0
+BGC0000228	1935	Streptomyces violaceoruber	PKS/Unknown	0
+BGC0000229	68232	Streptomyces lusitanus	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000231	1911	Streptomyces griseus	PKS/Unknown	0
+BGC0000232	681626	Streptomyces sp. 2238-SVT4	PKS/Unknown	0
+BGC0000233	1943	Streptomyces griseoruber	PKS/Unknown	0
+BGC0000234	953739	Streptomyces venezuelae ATCC 10712	PKS/Unknown	0
+BGC0000235	1055352	Streptomyces sp. W007	PKS/Unknown	0
+BGC0000236	224537	Streptomyces murayamaensis	PKS/Unknown	0
+BGC0000237	193460	Streptomyces sanglieri	PKS/Unknown	0
+BGC0000238	68264	Streptomyces rishiriensis	PKS/Unknown	0
+BGC0000239	80860	Streptomyces cyanogenus	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000240	351187	Salinispora pacifica	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000241	369723	Salinispora tropica CNB-440	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000242	1932	Streptomyces tendae	PKS/Unknown	0
+BGC0000243	67263	Streptomyces griseus subsp. griseus	PKS/Unknown	0
+BGC0000244	67263	Streptomyces griseus subsp. griseus	PKS/Unknown	0
+BGC0000245	221710	Streptomyces sp. AM-7161	PKS/Unknown	0
+BGC0000246	41951	Streptomyces argillaceus	PKS/Unknown	0
+BGC0000247	41951	Streptomyces argillaceus	PKS/Type II; saccharide/oligosaccharide	0
+BGC0000248	29301	Streptomyces arenae DSM 40737	PKS/Unknown	0
+BGC0000249	38314	Streptomyces nogalater	PKS/Unknown	0
+BGC0000250	38314	Streptomyces nogalater	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000251	12908	unidentified unclassified sequences.	PKS/Unknown	0
+BGC0000252	67263	Streptomyces griseus subsp. griseus	PKS/Unknown	0
+BGC0000253	1890	Streptomyces antibioticus	PKS/Type II	0
+BGC0000254	1927	Streptomyces rimosus	PKS/Unknown	0
+BGC0000255	77133	Uncultured bacterium	PKS/Unknown	0
+BGC0000256	68565	Actinomadura hibisca	PKS/Unknown	0
+BGC0000257	45398	Streptomyces griseoviridis	PKS/Type I	0
+BGC0000258	616	Serratia sp.	PKS/Unknown	0
+BGC0000259	615	Serratia marcescens	PKS/Unknown	0
+BGC0000260	349521	Hahella chejuensis KCTC 2396	PKS/Unknown	0
+BGC0000261	140437	Streptomyces sp. R1128	PKS/Unknown	0
+BGC0000262	161235	Streptomyces sp. PGA64	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000263	691266	Streptomyces ravidus	PKS/Unknown	0
+BGC0000264	67356	Streptomyces resistomycificus	PKS/Type II	0
+BGC0000265	1924	Streptomyces purpurascens	PKS/Unknown	0
+BGC0000266	42684	Streptomyces collinus	PKS/Unknown	0
+BGC0000267	428986	Micromonospora sp. Tu 6368	PKS/Type II; saccharide/oligosaccharide	0
+BGC0000268	264024	Streptomyces sp. SCC 2136	PKS/Unknown	0
+BGC0000269	746675	Streptomyces sp. SF2575	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000270	1890	Streptomyces antibioticus	PKS/Unknown	0
+BGC0000271	33903	Streptomyces avermitilis	PKS/Unknown	0
+BGC0000272	42684	Streptomyces collinus	PKS/Unknown	0
+BGC0000273	68271	Streptomyces steffisburgensis	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000274	77133	uncultured bacterium	PKS/Type II	0
+BGC0000275	1907	Streptomyces glaucescens	PKS/Type II	0
+BGC0000276	1906	Streptomyces fradiae	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0000277	1906	Streptomyces fradiae	PKS/Unknown	0
+BGC0000278	1906	Streptomyces fradiae	PKS/Unknown	0
+BGC0000279	67299	Streptomyces flavogriseus	PKS/Unknown	0
+BGC0000280	294	Pseudomonas fluorescens	PKS/Unknown	0
+BGC0000281	294	Pseudomonas fluorescens	PKS/Unknown	0
+BGC0000282	455632	Streptomyces griseus subsp. griseus NBRC 13350	PKS/Type III	0
+BGC0000283	416175	Actinomyces sp. Lu 9419	other/cyclitol	0
+BGC0000285	1836	Saccharopolyspora erythraea	PKS/Type III; saccharide/oligosaccharide	0
+BGC0000286	285219	Streptomyces sp. KO-3988	PKS/Unknown	0
+BGC0000287	208964	Pseudomonas aeruginosa PAO1	NRPS/Type I	0
+BGC0000288	701528	Streptomyces sp. SANK 62799	NRPS/Type I	0
+BGC0000289	93944	Nonomuraea gerenzanensis	NRPS/Type I; saccharide/hybrid/tailoring	7
+BGC0000290	55952	Streptomyces toyocaensis	NRPS/Type I	7
+BGC0000291	1906	Streptomyces fradiae	NRPS/Type I	13
+BGC0000292	341663	Aspergillus terreus NIH2624	NRPS/Type I	1
+BGC0000293	331117	Aspergillus fischeri NRRL 181	NRPS/Type I	0
+BGC0000294	470	Acinetobacter baumannii	NRPS/Type I	0
+BGC0000295	29430	Acinetobacter haemolyticus	NRPS/Type I	0
+BGC0000296	1892	Streptomyces anulatus	NRPS/Type I	5
+BGC0000297	213624	Planktothrix agardhii NIVA-CYA 126	NRPS/Type I; PKS/Unknown; saccharide/hybrid/tailoring	2
+BGC0000298	267869	Microcystis aeruginosa NIES-98	NRPS/Type I	2
+BGC0000299	1279016	Pseudoalteromonas piscicida JCM 20779	NRPS/Type I	7
+BGC0000300	591158	Streptomyces sp. AA4	NRPS/Type I	7
+BGC0000301	388467	Planktothrix agardhii NIVA-CYA 126/8	NRPS/Type I	6
+BGC0000302	46234	Anabaena sp. 90	NRPS/Type I	8
+BGC0000303	223297	Streptomyces refuineus subsp. thermotolerans	NRPS/Type I	0
+BGC0000304	298378	Fusarium incarnatum	NRPS/Type I	4
+BGC0000305	91465	Pseudomonas sp. MIS38	NRPS/Type I	11
+BGC0000306	457430	Streptomyces filamentosus NRRL 11379	NRPS/Type I	5
+BGC0000307	5580	Aureobasidium pullulans	NRPS/Type I	9
+BGC0000308	546342	Staphylococcus aureus subsp. aureus str. JKD6008	NRPS/Type I	2
+BGC0000309	224308	Bacillus subtilis subsp. subtilis str. 168	NRPS/Type I	3
+BGC0000310	1402	Bacillus licheniformis	NRPS/Type I	12
+BGC0000311	1081091	Amycolatopsis balhimycina DSM 5908	saccharide; NRPS/Type I	8
+BGC0000312	176275	Beauveria bassiana	NRPS/Type I	2
+BGC0000313	176275	Beauveria bassiana	NRPS/Type I	2
+BGC0000315	100226	Streptomyces coelicolor A3(2)	NRPS/Type I	11
+BGC0000316	66854	Saccharothrix mutabilis subsp. capreolus	NRPS/Type I	5
+BGC0000317	857340	Acremonium chrysogenum ATCC 11550	NRPS/Type I	3
+BGC0000318	857340	Acremonium chrysogenum ATCC 11550	NRPS/Type I	0
+BGC0000319	1901	Streptomyces clavuligerus ATCC 27064	NRPS/Type I	3
+BGC0000320	1396	Bacillus cereus	NRPS/Type I	4
+BGC0000321	1934374	Collariella virescens	NRPS/Type I	1
+BGC0000322	31958	Amycolatopsis orientalis	NRPS/Type I	0
+BGC0000323	36746	Pseudomonas cichorii	NRPS/Type I	8
+BGC0000324	100226	Streptomyces coelicolor A3(2)	NRPS/Type I	3
+BGC0000325	100226	Streptomyces coelicolor A3(2)	NRPS/Type I	3
+BGC0000326	1914	Streptomyces lavendulae	NRPS/Type I	7
+BGC0000327	278992	Streptomyces ambofaciens ATCC 23877	NRPS/Type I	2
+BGC0000328	318	Pseudomonas savastanoi pv. glycinea	NRPS/Type I	1
+BGC0000329	47879	Pseudomonas corrugata	NRPS/Type I	2
+BGC0000330	381666	Cupriavidus necator H16	NRPS/Type I	5
+BGC0000331	329558	Planktothrix agardhii NIVA-CYA 116	NRPS/Type I	7
+BGC0000332	59625	Microcystis sp. NIVA-CYA 172/5	NRPS/Type I	7
+BGC0000333	391037	Salinispora arenicola CNS-205	NRPS/Type I	7
+BGC0000334	29910	Tolypocladium inflatum NRRL 8044	NRPS/Type I	11
+BGC0000335	43	Cystobacter fuscus	NRPS/Type I; PKS/Unknown	4
+BGC0000336	457430	Streptomyces filamentosus NRRL 11379	NRPS/Type I	13
+BGC0000337	655844	Metarhizium robertsii ARSEF 23	NRPS/Type I	6
+BGC0000338	41736	Aspergillus rugulosus	NRPS/Type I	6
+BGC0000339	324833	Streptomyces lasaliensis	NRPS/Type I	6
+BGC0000340	1245024	Streptomyces sp. LZ35	NRPS/Type I	1
+BGC0000341	68203	Streptomyces fungicidicus	NRPS/Type I	17
+BGC0000342	61235	Fusarium equiseti	NRPS/Type I	2
+BGC0000343	674034	Pseudomonas sp. J465	NRPS/Type I	0
+BGC0000344	384676	Pseudomonas entomophila L48	NRPS/Type I	12
+BGC0000345	1912	Streptomyces hygroscopicus	NRPS/Type I; PKS/Type I	4
+BGC0000346	334858	Goodfellowiella coeruleoviolacea	NRPS/Type I; PKS/Type I	5
+BGC0000347	148942	Streptococcus equi subsp. equi	NRPS/Type I	2
+BGC0000348	73839	Epichloe festucae var. lolii	NRPS/Type I	0
+BGC0000349	405948	Saccharopolyspora erythraea NRRL 2338	NRPS/Type I	4
+BGC0000350	155900	uncultured organism	NRPS/Type I	4
+BGC0000351	246196	Mycolicibacterium smegmatis MC2 155	NRPS/Type I	0
+BGC0000352	62977	Acinetobacter sp. ADP1	NRPS/Type I	2
+BGC0000353	82632	Streptomyces sp. MA6548	NRPS/Type I	1
+BGC0000354	196914	Actinoplanes friuliensis	NRPS/Type I	11
+BGC0000355	330879	Aspergillus fumigatus Af293	NRPS/Type I	3
+BGC0000357	500485	Penicillium rubens Wisconsin 54-1255	NRPS/Type I	4
+BGC0000358	886882	Paenibacillus polymyxa SC2	NRPS/Type I	0
+BGC0000359	269800	Thermobifida fusca YX	NRPS/Type I	6
+BGC0000360	762837	Streptomyces sp. L-49973	NRPS/Type I	6
+BGC0000361	330879	Aspergillus fumigatus Af293	NRPS/Type I	2
+BGC0000362	1764	Mycobacterium avium	NRPS/Type I	4
+BGC0000363	1774	Mycobacteroides chelonae	NRPS/Type I	4
+BGC0000364	36809	Mycobacteroides abscessus	NRPS/Type I	4
+BGC0000365	246196	Mycolicibacterium smegmatis MC2 155	NRPS/Type I	4
+BGC0000366	1286194	Streptomyces sp. NRRL F-4415	NRPS/Type I	6
+BGC0000367	358681	Brevibacillus brevis NBRC 100599	NRPS/Type I	0
+BGC0000368	668825	Streptomyces sp. ATCC 700974	NRPS/Type I	3
+BGC0000369	1497395	Anabaena sp. Syke748	NRPS/Type I; saccharide/hybrid/tailoring	10
+BGC0000370	5017	Bipolaris zeicola	NRPS/Type I	3
+BGC0000371	234621	Rhodococcus erythropolis PR4	NRPS/Type I	4
+BGC0000372	330879	Aspergillus fumigatus Af293	NRPS/Type I	2
+BGC0000373	1901	Streptomyces clavuligerus ATCC 27064	NRPS/Type I	0
+BGC0000374	35619	Streptomyces griseoflavus	NRPS/Type I	7
+BGC0000375	42881	Streptomyces chromofuscus	NRPS/Type I	0
+BGC0000376	630397	Streptomyces sp. Sp080513GE-23	NRPS/Type I	5
+BGC0000377	1010692	Bacillus sp. NK2003	NRPS/Type I	5
+BGC0000378	345341	Kutzneria sp. 744	NRPS/Type I	7
+BGC0000379	1938	Streptomyces viridochromogenes	NRPS/Type I	11
+BGC0000380	56	Sorangium cellulosum	NRPS/Type I; PKS/Type I	6
+BGC0000381	279010	Bacillus licheniformis DSM 13 = ATCC 14580	NRPS/Type I	6
+BGC0000382	67369	Streptomyces toxytricini	NRPS/Type I	1
+BGC0000383	243265	Photorhabdus laumondii subsp. laumondii TTO1	NRPS/Type I; PKS/Type I	4
+BGC0000384	158786	Lyngbya majuscula	NRPS/Type I	2
+BGC0000385	324869	Lysobacter sp. ATCC 53042	NRPS/Type I	11
+BGC0000386	271848	Burkholderia thailandensis E264	NRPS/Type I	4
+BGC0000387	321	Pseudomonas syringae pv. syringae	NRPS/Type I	0
+BGC0000388	1912	Streptomyces hygroscopicus	NRPS/Type I	5
+BGC0000389	1038924	Pseudomonas fluorescens SS101	NRPS/Type I	9
+BGC0000391	531310	Marinactinospora thermotolerans	NRPS/Type I	2
+BGC0000392	446462	Actinosynnema mirum DSM 43827	NRPS/Type I	3
+BGC0000393	246197	Myxococcus xanthus DK 1622	NRPS/Type I; PKS/Type I	10
+BGC0000394	68232	Streptomyces lusitanus	NRPS/Type I	4
+BGC0000395	96045	Nocardia uniformis subsp. tsuyamanensis	NRPS/Type I	5
+BGC0000396	707671	Nostoc sp. 73.1	NRPS/Type I	0
+BGC0000397	76335	Nostoc sp. ATCC 53789	NRPS/Type I	7
+BGC0000398	658629	Pseudomonas sp. CMR12a	NRPS/Type I	10
+BGC0000399	220664	Pseudomonas protegens Pf-5	NRPS/Type I	10
+BGC0000400	1196323	Paenibacillus sp. OSY-SE	NRPS/Type I	13
+BGC0000401	1007103	Paenibacillus elgii B69	NRPS/Type I	2
+BGC0000402	697284	Paenibacillus larvae subsp. larvae DSM 25430	NRPS/Type I	7
+BGC0000403	189691	Paenibacillus elgii	NRPS/Type I	9
+BGC0000404	5076	Penicillium chrysogenum	NRPS/Type I	3
+BGC0000405	5076	Penicillium chrysogenum	NRPS/Type I	3
+BGC0000406	1938	Streptomyces viridochromogenes	NRPS/other	0
+BGC0000407	135461	Bacillus subtilis subsp. subtilis	NRPS/Type I	0
+BGC0000408	1406	Paenibacillus polymyxa	NRPS/Type I	10
+BGC0000409	67257	Streptomyces albus subsp. albus	NRPS/Type I	2
+BGC0000410	294	Pseudomonas fluorescens	NRPS/Type I	1
+BGC0000411	303	Pseudomonas putida	NRPS/Type I	12
+BGC0000412	208964	Pseudomonas aeruginosa PAO1	NRPS/Type I	2
+BGC0000413	220664	Pseudomonas protegens Pf-5	NRPS/Type I	11
+BGC0000414	1182637	Streptomyces melanovinaceus	NRPS/Type I	4
+BGC0000415	284637	Streptomyces griseovariabilis subsp. bandungensis	NRPS/Type I	6
+BGC0000416	406817	Xenorhabdus nematophila ATCC 19061	NRPS/Type I	3
+BGC0000417	101510	Rhodococcus jostii RHA1	NRPS/Type I	2
+BGC0000418	31959	Amycolatopsis lurida	NRPS/Type I	8
+BGC0000419	208439	Amycolatopsis japonica	NRPS/Type I; saccharide	7
+BGC0000420	500485	Penicillium rubens Wisconsin 54-1255	NRPS/Type I	2
+BGC0000421	294	Pseudomonas fluorescens	NRPS/Type I	3
+BGC0000422	1914	Streptomyces lavendulae	NRPS/Type I	3
+BGC0000423	680198	Streptomyces scabiei 87.22	NRPS/Type I	5
+BGC0000424	757424	Herbaspirillum seropedicae SmR1	NRPS/Type I	6
+BGC0000425	658629	Pseudomonas sp. CMR12a	NRPS/Type I	18
+BGC0000426	1464	Paenibacillus larvae	NRPS/Type I	3
+BGC0000427	240292	Trichormus variabilis ATCC 29413	NRPS/Type I	1
+BGC0000428	457432	Streptosporangium sibiricum	NRPS/Type I	0
+BGC0000429	1001349	Streptomyces sp. Acta 2897	NRPS/Type I; PKS/Unknown	15
+BGC0000430	313624	Nodularia spumigena CCY9414	NRPS/Type I; PKS/Type I	4
+BGC0000431	457431	Streptomyces filamentosus NRRL 15998	NRPS/Type I	9
+BGC0000432	1928	Streptomyces rochei NBRC 12908	NRPS/Type I	2
+BGC0000433	326423	Bacillus velezensis FZB42	NRPS/Type I	7
+BGC0000434	497689	Streptomyces sp. SNA15896	NRPS/Type I	6
+BGC0000435	223283	Pseudomonas syringae pv. tomato str. DC3000	NRPS/Type I	8
+BGC0000436	1144306	Rhizobium sp. AP16	NRPS/Type I	1
+BGC0000437	205918	Pseudomonas syringae pv. syringae B728a	NRPS/Type I	9
+BGC0000438	321	Pseudomonas syringae pv. syringae	NRPS/Type I	20
+BGC0000439	687388	Saccharomonospora sp. CNQ490	NRPS/Type I	13
+BGC0000440	1867	Actinoplanes teichomyceticus	NRPS/Type I	7
+BGC0000441	1867	Actinoplanes teichomyceticus	NRPS/Type I	7
+BGC0000442	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	1
+BGC0000443	984195	Pseudomonas sp. SHC52	NRPS/Type I	9
+BGC0000444	698760	Streptomyces turgidiscabies Car8	NRPS/Type I	0
+BGC0000445	349725	Micromonospora sp. ML1	NRPS/Type I	4
+BGC0000446	571	Klebsiella oxytoca	NRPS/Type I	2
+BGC0000447	168469	Pseudomonas costantinii	NRPS/Type I	18
+BGC0000448	67255	Streptomyces achromogenes	NRPS/Type I	0
+BGC0000449	159743	Paenibacillus terrae	NRPS/Type I	13
+BGC0000450	45399	Streptomyces triostinicus	NRPS/Type I	6
+BGC0000451	377629	Teredinibacter turnerae T7901	NRPS/Type I	0
+BGC0000452	358681	Brevibacillus brevis NBRC 100599	NRPS/Type I	16
+BGC0000453	285482	Streptomyces tsusimaensis	NRPS/Type I	3
+BGC0000454	989499	Vibrio anguillarum RV22	NRPS/Type I	3
+BGC0000455	1156913	Amycolatopsis orientalis HCCB10007 (ATCC43491)	saccharide; NRPS/Type I	8
+BGC0000456	1411983	Lecanicillium sp. HF627	NRPS/Type I	0
+BGC0000457	347834	Rhizobium etli CFN 42	NRPS/Type I	0
+BGC0000459	45398	Streptomyces griseoviridis	NRPS/Type I; PKS/Trans-AT type I	18
+BGC0000460	216895	Vibrio vulnificus CMCP6	NRPS/Type I	2
+BGC0000461	69	Lysobacter enzymogenes	NRPS/Type I	12
+BGC0000462	303	Pseudomonas putida	NRPS/Type I	9
+BGC0000463	303	Pseudomonas putida	NRPS/Type I	14
+BGC0000464	351671	Xenorhabdus doucetiae	NRPS/Type I	0
+BGC0000465	406817	Xenorhabdus nematophila ATCC 19061	NRPS/Type I	0
+BGC0000466	991125	Streptomyces sp. TP-A2060	NRPS/Type I	0
+BGC0000467	630	Yersinia enterocolitica	NRPS/Type I	0
+BGC0000468	42235	Streptomyces bottropensis DSM40262	ribosomal/RiPP	0
+BGC0000469	1109705	Streptomyces sp. BC16019	ribosomal/RiPP	0
+BGC0000470	1234059	Streptomyces sp. WMMB272	ribosomal/RiPP	0
+BGC0000471	179408	Oscillatoria nigro-viridis PCC 7112	ribosomal/RiPP	0
+BGC0000472	46234	Anabaena sp. 90	ribosomal/RiPP	0
+BGC0000473	449468	Microcystis aeruginosa NIES-298	ribosomal/RiPP	0
+BGC0000474	267872	Microcystis aeruginosa PCC 7806	ribosomal/RiPP	0
+BGC0000475	1216	Prochloron didemni	ribosomal/RiPP	0
+BGC0000476	259942	uncultured Prochloron sp.	ribosomal/RiPP	0
+BGC0000477	503010	uncultured Prochloron sp. 06037A	ribosomal/RiPP	0
+BGC0000478	259942	uncultured Prochloron sp.	ribosomal/RiPP	0
+BGC0000479	443922	Planktothrix agardhii NIES-596	ribosomal/RiPP	0
+BGC0000480	503013	Nostoc spongiaeforme var. tenue str. Carmeli	ribosomal/RiPP	0
+BGC0000482	259942	uncultured Prochloron sp.	ribosomal/RiPP	0
+BGC0000483	1160280	Microcystis aeruginosa PCC 9432	ribosomal/RiPP	0
+BGC0000484	1590	Lactobacillus plantarum	ribosomal/unmodified	0
+BGC0000485	1579	Lactobacillus acidophilus	ribosomal/unmodified	0
+BGC0000486	831	Butyrivibrio fibrisolvens	ribosomal/unmodified	0
+BGC0000487	2751	Carnobacterium maltaromaticum	ribosomal/unmodified	0
+BGC0000488	1520	Clostridium beijerinckii	ribosomal/unmodified	0
+BGC0000489	1351	Enterococcus faecalis	ribosomal/unmodified	0
+BGC0000490	1231377	Lactococcus garvieae DCC43	ribosomal/unmodified	0
+BGC0000491	1596	Lactobacillus gasseri	ribosomal/unmodified	0
+BGC0000492	564837	Lactococcus sp. QU 12	ribosomal/unmodified	0
+BGC0000493	1245	Leuconostoc mesenteroides	ribosomal/unmodified	0
+BGC0000494	1349	Streptococcus uberis	ribosomal/RiPP	0
+BGC0000495	69485	Actinoplanes garbadinensis	ribosomal/RiPP	0
+BGC0000496	455632	Streptomyces griseus subsp. griseus NBRC 13350	ribosomal/RiPP	0
+BGC0000497	1341	Streptococcus ratti	ribosomal/RiPP	0
+BGC0000498	1335	Streptococcus equinus	ribosomal/RiPP	0
+BGC0000499	831	Butyrivibrio fibrisolvens	ribosomal/RiPP	0
+BGC0000500	2751	Carnobacterium maltaromaticum	ribosomal/RiPP	0
+BGC0000501	479433	Catenulispora acidiphila DSM 44928	ribosomal/RiPP	0
+BGC0000502	1396	Bacillus cereus	ribosomal/RiPP	0
+BGC0000503	53446	Streptomyces cinnamoneus	ribosomal/RiPP	0
+BGC0000504	2520	Plasmid pAD1	ribosomal/RiPP	0
+BGC0000505	1351	Enterococcus faecalis	ribosomal/RiPP	0
+BGC0000506	96241	Bacillus subtilis subsp. spizizenii	ribosomal/RiPP	0
+BGC0000507	1282	Staphylococcus epidermidis	ribosomal/RiPP	0
+BGC0000508	1282	Staphylococcus epidermidis	ribosomal/RiPP	0
+BGC0000509	1282	Staphylococcus epidermidis	ribosomal/RiPP	0
+BGC0000510	1282	Staphylococcus epidermidis	ribosomal/RiPP	0
+BGC0000511	1423	Bacillus subtilis	ribosomal/RiPP	0
+BGC0000513	405948	Saccharopolyspora erythraea NRRL 2338	ribosomal/RiPP	0
+BGC0000514	1293	Staphylococcus gallinarum	ribosomal/RiPP	0
+BGC0000515	420246	Geobacillus thermodenitrificans NG80-2	ribosomal/RiPP	0
+BGC0000516	33940	Geobacillus thermodenitrificans	ribosomal/RiPP	0
+BGC0000517	272558	Bacillus halodurans C-125	ribosomal/RiPP	0
+BGC0000518	591159	Streptomyces viridochromogenes DSM 40736	ribosomal/RiPP	0
+BGC0000519	182080	Actinomadura namibiensis	ribosomal/RiPP	0
+BGC0000520	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0000521	1360	Lactococcus lactis subsp. lactis	ribosomal/RiPP	0
+BGC0000522	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0000523	1599	Lactobacillus sakei	ribosomal/RiPP	0
+BGC0000525	1402	Bacillus licheniformis	ribosomal/RiPP	0
+BGC0000526	59310	Streptococcus macedonicus	ribosomal/RiPP	0
+BGC0000527	69002	Bacillus sp. HIL-Y85/54728	ribosomal/RiPP	0
+BGC0000528	443906	Clavibacter michiganensis subsp. michiganensis NCPPB 382	ribosomal/RiPP	0
+BGC0000529	83302	Microbispora corallina	ribosomal/RiPP	0
+BGC0000530	857124	Streptococcus mutans N66	ribosomal/RiPP	0
+BGC0000531	1309	Streptococcus mutans	ribosomal/RiPP	0
+BGC0000532	1309	Streptococcus mutans	ribosomal/RiPP	0
+BGC0000533	1309	Streptococcus mutans	ribosomal/RiPP	0
+BGC0000534	1309	Streptococcus mutans	ribosomal/RiPP	0
+BGC0000535	1360	Lactococcus lactis subsp. lactis	ribosomal/RiPP	0
+BGC0000536	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0000537	1349	Streptococcus uberis	ribosomal/RiPP	0
+BGC0000538	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0000539	1292	Staphylococcus warneri	ribosomal/RiPP	0
+BGC0000540	1156938	Paenibacillus polymyxa OSY-DF	ribosomal/RiPP	0
+BGC0000541	1406	Paenibacillus polymyxa	ribosomal/RiPP	0
+BGC0000542	159743	Paenibacillus terrae	ribosomal/RiPP	0
+BGC0000543	1282	Staphylococcus epidermidis	ribosomal/RiPP	0
+BGC0000544	161354	Planomonospora alba	ribosomal/RiPP	0
+BGC0000545	935582	[Ruminococcus] gnavus E1	ribosomal/RiPP	0
+BGC0000546	1886	Streptomyces albidoflavus	ribosomal/RiPP	0
+BGC0000547	1304	Streptococcus salivarius	ribosomal/RiPP	0
+BGC0000548	1304	Streptococcus salivarius	ribosomal/RiPP	0
+BGC0000549	1304	Streptococcus salivarius	ribosomal/RiPP	0
+BGC0000550	1304	Streptococcus salivarius	ribosomal/RiPP	0
+BGC0000551	100226	Streptomyces coelicolor A3(2)	ribosomal/RiPP	0
+BGC0000552	1309	Streptococcus mutans	ribosomal/RiPP	0
+BGC0000553	457431	Streptomyces filamentosus NRRL 15998	ribosomal/RiPP	0
+BGC0000554	457431	Streptomyces filamentosus NRRL 15998	ribosomal/RiPP	0
+BGC0000555	1280	Staphylococcus aureus	ribosomal/RiPP	0
+BGC0000556	1314	Streptococcus pyogenes	ribosomal/RiPP	0
+BGC0000557	1314	Streptococcus pyogenes	ribosomal/RiPP	0
+BGC0000558	224308	Bacillus subtilis subsp. subtilis str. 168	ribosomal/RiPP	0
+BGC0000559	703612	Bacillus subtilis subsp. spizizenii ATCC 6633	ribosomal/RiPP	0
+BGC0000560	1423	Bacillus subtilis	ribosomal/RiPP	0
+BGC0000561	1308	Streptococcus thermophilus	ribosomal/RiPP	0
+BGC0000562	1272	Kocuria varians	ribosomal/RiPP	0
+BGC0000563	953739	Streptomyces venezuelae ATCC 10712	ribosomal/RiPP	0
+BGC0000564	413999	Clostridium botulinum A str. ATCC 3502	ribosomal/RiPP	0
+BGC0000565	314563	Streptomyces sp. TP-A0584	ribosomal/RiPP	0
+BGC0000566	160490	Streptococcus pyogenes M1 GAS	ribosomal/RiPP	0
+BGC0000567	384	Rhizobium leguminosarum	ribosomal/RiPP	0
+BGC0000568	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000569	326423	Bacillus velezensis FZB42	ribosomal/RiPP	0
+BGC0000570	573065	Asticcacaulis excentricus CB 48	ribosomal/unmodified	0
+BGC0000571	882378	Paraburkholderia rhizoxinica HKI 454	ribosomal/unmodified	0
+BGC0000572	1249662	Burkholderia thailandensis E444	ribosomal/unmodified	0
+BGC0000573	366602	Caulobacter sp. K31	ribosomal/unmodified	0
+BGC0000574	509190	Caulobacter segnis ATCC 21756	ribosomal/unmodified	0
+BGC0000575	132919	Rhodococcus jostii	ribosomal/unmodified	0
+BGC0000576	983917	Rubrivivax gelatinosus IL144	ribosomal/unmodified	0
+BGC0000577	452662	Sphingobium japonicum UT26S	ribosomal/unmodified	0
+BGC0000578	457431	Streptomyces filamentosus NRRL 15998	ribosomal/unmodified	0
+BGC0000579	463191	Streptomyces sviceus ATCC 29083	ribosomal/RiPP	0
+BGC0000580	925777	Xanthomonas gardneri ATCC 19865	ribosomal/RiPP	0
+BGC0000581	562	Escherichia coli AY25	ribosomal/RiPP	0
+BGC0000582	932694	Streptomyces sp. OH-4156	ribosomal/RiPP	0
+BGC0000583	455632	Streptomyces griseus subsp. griseus NBRC 13350	ribosomal/RiPP	0
+BGC0000584	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000585	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000586	1250520	Klebsiella pneumoniae RYC492	ribosomal/RiPP	0
+BGC0000587	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000588	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000589	316435	Escherichia coli Nissle 1917	ribosomal/RiPP	0
+BGC0000590	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000591	29456	Alteromonas sp. B-10-31	ribosomal/RiPP	0
+BGC0000592	449468	Microcystis aeruginosa NIES-298	ribosomal/RiPP	0
+BGC0000593	507735	Microcystis aeruginosa MRC	ribosomal/RiPP	0
+BGC0000594	388467	Planktothrix agardhii NIVA-CYA 126/8	ribosomal/RiPP	0
+BGC0000595	100226	Streptomyces coelicolor A3(2)	ribosomal/unmodified	0
+BGC0000596	457428	Streptomyces lividans TK24	ribosomal/unmodified	0
+BGC0000597	645465	Streptomyces sp. e14	ribosomal/RiPP	0
+BGC0000598	1221190	Candidatus Entotheonella factor	ribosomal/RiPP	0
+BGC0000599	1428	Bacillus thuringiensis	ribosomal/RiPP	0
+BGC0000600	1428	Bacillus thuringiensis	ribosomal/RiPP	0
+BGC0000601	224308	Bacillus subtilis subsp. subtilis str. 168	ribosomal/unmodified	0
+BGC0000602	703612	Bacillus subtilis subsp. spizizenii ATCC 6633	ribosomal/RiPP	0
+BGC0000603	1912	Streptomyces hygroscopicus	ribosomal/RiPP	0
+BGC0000604	653884	Nonomuraea sp. WU8817	ribosomal/RiPP	0
+BGC0000605	1073998	Streptomyces sp. ATCC 55365	ribosomal/RiPP	0
+BGC0000606	1332838	Streptomyces lactacystinaeus	ribosomal/RiPP	0
+BGC0000607	69966	Macrococcus caseolyticus	ribosomal/RiPP	0
+BGC0000608	1816	Actinokineospora fastidiosa	ribosomal/RiPP	0
+BGC0000609	930400	Nocardia sp. ATCC 202099	ribosomal/RiPP	0
+BGC0000610	1885	Streptomyces actuosus	ribosomal/RiPP	0
+BGC0000611	67364	Streptomyces sioyaensis	ribosomal/RiPP	0
+BGC0000612	226900	Bacillus cereus ATCC 14579	ribosomal/RiPP	0
+BGC0000613	653921	Nonomuraea sp. Bp3714-39	ribosomal/RiPP	0
+BGC0000614	39478	Streptomyces laurentii	ribosomal/RiPP	0
+BGC0000615	756929	Nocardiopsis sp. TFS65-07	ribosomal/RiPP	0
+BGC0000616	326423	Bacillus velezensis FZB42	ribosomal/unmodified	0
+BGC0000617	1398	Bacillus coagulans	ribosomal/RiPP	0
+BGC0000618	333849	Enterococcus faecium DO	ribosomal/RiPP	0
+BGC0000619	1596	Lactobacillus gasseri	ribosomal/RiPP	0
+BGC0000620	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0000621	562	Escherichia coli	ribosomal/RiPP	0
+BGC0000622	1404	Bacillus megaterium	ribosomal/RiPP	0
+BGC0000623	1590	Lactobacillus plantarum	ribosomal/RiPP	0
+BGC0000624	1624	Lactobacillus salivarius	ribosomal/RiPP	0
+BGC0000625	67338	Streptomyces olivoviridis	ribosomal/RiPP	0
+BGC0000626	1428	Bacillus thuringiensis	ribosomal/RiPP	0
+BGC0000627	332952	Aspergillus flavus NRRL3357	ribosomal/RiPP	0
+BGC0000628	525326	Lactobacillus paragasseri JV-V03	ribosomal/RiPP	0
+BGC0000629	5059	Aspergillus flavus	terpene/Unknown	0
+BGC0000630	225362	Paracoccus haeundaensis	terpene/Unknown	0
+BGC0000631	332648	Botrytis cinerea B05.10	terpene/Sesquiterpene	0
+BGC0000632	455432	Nocardia terpenica	terpene/Unknown; saccharide	0
+BGC0000633	33903	Streptomyces avermitilis	terpene/Unknown	0
+BGC0000634	1113698	Brevundimonas sp. SD212	terpene/Unknown	0
+BGC0000635	81397	Paracoccus sp. N81106	terpene/Unknown	0
+BGC0000636	1703	Brevibacterium linens	terpene/Unknown	0
+BGC0000637	1718	Corynebacterium glutamicum	terpene/Unknown	0
+BGC0000638	553	Pantoea ananatis	terpene/Unknown	0
+BGC0000639	338904	Enterobacteriaceae bacterium DC260	terpene/Unknown	0
+BGC0000640	338905	Enterobacteriaceae bacterium DC404	terpene/Unknown	0
+BGC0000641	338906	Enterobacteriaceae bacterium DC416	terpene/Unknown	0
+BGC0000642	338907	Enterobacteriaceae bacterium DC413	terpene/Unknown	0
+BGC0000643	41276	Brevundimonas vesicularis	terpene/Unknown	0
+BGC0000644	370437	Dietzia sp. CQ4	terpene/Unknown	0
+BGC0000645	866895	Halobacillus halophilus DSM 2266	terpene/Unknown	0
+BGC0000646	77133	uncultured bacterium	terpene/Hemiterpene	0
+BGC0000647	1063	Rhodobacter sphaeroides	terpene/Unknown	0
+BGC0000648	34	Myxococcus xanthus	terpene/Unknown	0
+BGC0000649	455632	Streptomyces griseus subsp. griseus NBRC 13350	terpene/Unknown	0
+BGC0000650	356796	Algoriphagus sp. KK10202C	terpene/Unknown	0
+BGC0000651	67274	Streptomyces argenteolus	terpene/Unknown	0
+BGC0000652	418855	Streptomyces sp. CNQ525	terpene/Unknown	0
+BGC0000653	29301	Streptomyces arenae	terpene/Unknown	0
+BGC0000654	355249	Streptomyces sp. Tu6071	terpene/Diterpene; saccharide/hybrid/tailoring	0
+BGC0000655	67364	Streptomyces sioyaensis	terpene/Unknown	0
+BGC0000656	78245	Xanthobacter autotrophicus Py2	terpene/Unknown	0
+BGC0000657	1002505	Pseudanabaena sp. dqh15	terpene/Monoterpene	0
+BGC0000658	455632	Streptomyces griseus subsp. griseus NBRC 13350	terpene/Unknown	0
+BGC0000659	405948	Saccharopolyspora erythraea NRRL 2338	terpene/Unknown	0
+BGC0000660	100226	Streptomyces coelicolor A3(2)	terpene/Unknown	0
+BGC0000662	455632	Streptomyces griseus subsp. griseus NBRC 13350	terpene/Unknown	0
+BGC0000663	100226	Streptomyces coelicolor A3(2)	terpene/Unknown	0
+BGC0000664	455632	Streptomyces griseus subsp. griseus NBRC 13350	terpene/Unknown	0
+BGC0000665	995841	Streptomyces sp. HKI0576	terpene/Sesquiterpene; other/other	0
+BGC0000666	1194094	Streptomyces sp. SCSIO 02999	terpene/Sesquiterpene	0
+BGC0000667	1365484	Penicillium roqueforti FM164	terpene/Unknown	0
+BGC0000668	1433842	Hapalosiphon welwitschii UTEX B 1830	terpene/Monoterpene; other/other	0
+BGC0000669	3702	Arabidopsis thaliana	terpene/Triterpene	0
+BGC0000670	3702	Arabidopsis thaliana	terpene/Triterpene	0
+BGC0000671	39947	Oryza sativa Japonica Group	terpene/Unknown	0
+BGC0000672	39947	Oryza sativa Japonica Group	terpene/Unknown	0
+BGC0000673	227321	Aspergillus nidulans FGSC A4	terpene/Unknown	0
+BGC0000674	1901	Streptomyces clavuligerus ATCC 27064	terpene/Unknown	0
+BGC0000675	1901	Streptomyces clavuligerus ATCC 27064	terpene/Unknown	0
+BGC0000676	1979465	Phoma betae	terpene/Diterpene	0
+BGC0000677	67327	Streptomyces melanosporofaciens	terpene/Diterpene	0
+BGC0000678	227882	Streptomyces avermitilis MA-4680 = NBRC 14893	terpene/Unknown	0
+BGC0000679	457406	Micromonospora sp. M42	terpene/Unknown	0
+BGC0000680	227321	Aspergillus nidulans FGSC A4	terpene/Unknown	0
+BGC0000682	341663	Aspergillus terreus NIH2624	terpene/Unknown	0
+BGC0000683	227882	Streptomyces avermitilis MA-4680 = NBRC 14893	terpene/Unknown	0
+BGC0000684	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0000685	622360	Alternaria brassicicola ATCC 96836	terpene/Unknown	0
+BGC0000686	330879	Aspergillus fumigatus Af293	terpene/Unknown	0
+BGC0000687	1214568	Diaporthe amygdali	terpene/Unknown	0
+BGC0000688	1214568	Diaporthe amygdali	terpene/Unknown	0
+BGC0000689	1877	Micromonospora echinospora	saccharide	0
+BGC0000690	1907	Streptomyces glaucescens	saccharide	0
+BGC0000692	2017	Streptoalloteichus hindustanus	saccharide	0
+BGC0000693	1397	Bacillus circulans	saccharide	0
+BGC0000694	1397	Bacillus circulans	saccharide	0
+BGC0000696	1877	Micromonospora echinospora	saccharide	0
+BGC0000697	1877	Micromonospora echinospora	saccharide	0
+BGC0000698	1912	Streptomyces hygroscopicus	saccharide	0
+BGC0000699	68042	Streptomyces hygroscopicus subsp. hygroscopicus	saccharide	0
+BGC0000700	29308	Streptomyces tenjimariensis	saccharide	0
+BGC0000701	228732	Streptomyces hygroscopicus subsp. yingchengensis	saccharide	0
+BGC0000702	1967	Streptomyces kanamyceticus	saccharide	0
+BGC0000703	1967	Streptomyces kanamyceticus	saccharide	0
+BGC0000704	1967	Streptomyces kanamyceticus	saccharide	0
+BGC0000705	1967	Streptomyces kanamyceticus	saccharide	0
+BGC0000706	1967	Streptomyces kanamyceticus	saccharide	0
+BGC0000707	1946	Streptomyces kasugaensis	saccharide	0
+BGC0000708	282216	Streptomyces lividus	saccharide	0
+BGC0000709	1319510	Streptomyces fradiae ATCC 10745 = DSM 40063	saccharide	0
+BGC0000710	1319510	Streptomyces fradiae ATCC 10745 = DSM 40063	saccharide	0
+BGC0000711	1906	Streptomyces fradiae	saccharide	0
+BGC0000712	92743	Streptomyces rimosus subsp. paromomycinus	saccharide	0
+BGC0000713	80859	Streptomyces ribosidificus	saccharide	0
+BGC0000714	47866	Micromonospora inyonensis	saccharide	0
+BGC0000715	68270	Streptomyces spectabilis	saccharide	0
+BGC0000716	55404	Streptomyces netropsis	saccharide	0
+BGC0000717	67263	Streptomyces griseus subsp. griseus	saccharide	0
+BGC0000718	1911	Streptomyces griseus	saccharide	0
+BGC0000719	2017	Streptoalloteichus hindustanus	saccharide	0
+BGC0000720	1933	Streptoalloteichus tenebrarius	saccharide	0
+BGC0000721	1933	Streptoalloteichus tenebrarius	saccharide	0
+BGC0000722	311982	Streptomyces hygroscopicus subsp. jinggangensis	other/cyclitol; saccharide	0
+BGC0000723	264445	Streptomyces hygroscopicus subsp. limoneus	other/cyclitol; saccharide	0
+BGC0000724	455632	Streptomyces griseus subsp. griseus NBRC 13350	saccharide	0
+BGC0000725	208964	Pseudomonas aeruginosa PAO1	saccharide	0
+BGC0000726	211594	Pseudomonas sp. QDA	saccharide	0
+BGC0000727	1894	Streptomyces aureofaciens	saccharide	0
+BGC0000728	574	Klebsiella pneumoniae subsp. ozaenae	saccharide	0
+BGC0000729	573	Klebsiella pneumoniae	saccharide	0
+BGC0000730	573	Klebsiella pneumoniae	saccharide	0
+BGC0000731	573	Klebsiella pneumoniae	saccharide	0
+BGC0000732	575	Raoultella planticola	saccharide	0
+BGC0000733	573	Klebsiella pneumoniae	saccharide	0
+BGC0000734	747	Pasteurella multocida	saccharide	0
+BGC0000735	747	Pasteurella multocida	saccharide	0
+BGC0000736	75985	Mannheimia haemolytica	saccharide	0
+BGC0000737	747	Pasteurella multocida	saccharide	0
+BGC0000738	747	Pasteurella multocida	saccharide	0
+BGC0000739	747	Pasteurella multocida	saccharide	0
+BGC0000740	1311	Streptococcus agalactiae	saccharide	0
+BGC0000741	1311	Streptococcus agalactiae	saccharide	0
+BGC0000742	1311	Streptococcus agalactiae	saccharide	0
+BGC0000743	1311	Streptococcus agalactiae	saccharide	0
+BGC0000744	1311	Streptococcus agalactiae	saccharide	0
+BGC0000745	1311	Streptococcus agalactiae	saccharide	0
+BGC0000746	1311	Streptococcus agalactiae	saccharide	0
+BGC0000747	1311	Streptococcus agalactiae	saccharide	0
+BGC0000748	1311	Streptococcus agalactiae	saccharide	0
+BGC0000749	562	Escherichia coli	saccharide	0
+BGC0000750	715	Actinobacillus pleuropneumoniae	saccharide	0
+BGC0000751	715	Actinobacillus pleuropneumoniae	saccharide	0
+BGC0000752	754256	Actinobacillus pleuropneumoniae serovar 6 str. Femo	saccharide	0
+BGC0000753	715	Actinobacillus pleuropneumoniae	saccharide	0
+BGC0000754	728	Avibacterium paragallinarum	saccharide	0
+BGC0000755	1278971	Avibacterium paragallinarum 221	saccharide	0
+BGC0000756	728	Avibacterium paragallinarum	saccharide	0
+BGC0000757	728	Avibacterium paragallinarum	saccharide	0
+BGC0000758	1280	Staphylococcus aureus	saccharide/exopolysaccharide	0
+BGC0000759	194870	Sphingomonas sp. ATCC 53159	saccharide	0
+BGC0000760	1191460	Acinetobacter venetianus RAG-1 = CIP 110063	saccharide	0
+BGC0000761	94001	Methylobacillus sp. 12S	saccharide	0
+BGC0000762	387	Rhizobium leguminosarum bv. viciae	saccharide	0
+BGC0000763	660596	Pantoea stewartii subsp. stewartii DC283	saccharide	0
+BGC0000764	1358	Lactococcus lactis	saccharide	0
+BGC0000765	33959	Lactobacillus johnsonii	saccharide	0
+BGC0000766	33959	Lactobacillus johnsonii	saccharide	0
+BGC0000767	33959	Lactobacillus johnsonii	saccharide	0
+BGC0000768	1081640	Sphingomonas elodea ATCC 31461	saccharide	0
+BGC0000769	1160711	Mycobacterium avium subsp. hominissuis A5	saccharide	0
+BGC0000770	197	Campylobacter jejuni	saccharide	0
+BGC0000771	197	Campylobacter jejuni	saccharide	0
+BGC0000772	29459	Brucella melitensis	saccharide	0
+BGC0000773	562	Escherichia coli	saccharide	0
+BGC0000774	340	Xanthomonas campestris pv. campestris	saccharide/lipopolysaccharide	0
+BGC0000775	446	Legionella pneumophila	saccharide	0
+BGC0000776	562	Escherichia coli	saccharide	0
+BGC0000777	562	Escherichia coli	saccharide	0
+BGC0000778	600645	Aeromonas piscicola	saccharide	0
+BGC0000779	600645	Aeromonas piscicola	saccharide	0
+BGC0000780	670	Vibrio parahaemolyticus	saccharide	0
+BGC0000781	287	Pseudomonas aeruginosa	saccharide	0
+BGC0000782	884204	Burkholderia pseudomallei 1026b	saccharide	0
+BGC0000783	64187	Xanthomonas oryzae pv. oryzae	saccharide	0
+BGC0000784	287	Pseudomonas aeruginosa	saccharide	0
+BGC0000785	13373	Burkholderia mallei	saccharide	0
+BGC0000786	634503	Edwardsiella ictaluri 93-146	saccharide	0
+BGC0000787	562	Escherichia coli	saccharide	0
+BGC0000788	297361	Salmonella enterica subsp. salamae serovar Greenside	saccharide	0
+BGC0000789	562	Escherichia coli	saccharide	0
+BGC0000790	562	Escherichia coli	saccharide	0
+BGC0000791	28141	Cronobacter sakazakii	saccharide	0
+BGC0000792	474186	Enterococcus faecalis OG1RF	saccharide	0
+BGC0000793	59203	Salmonella enterica subsp. arizonae	saccharide	0
+BGC0000794	1422	Geobacillus stearothermophilus	saccharide	0
+BGC0000795	143495	Aneurinibacillus thermoaerophilus	saccharide	0
+BGC0000796	44250	Paenibacillus alvei	saccharide	0
+BGC0000797	46624	Sphingomonas sp. S88	saccharide	0
+BGC0000798	4558	Sorghum bicolor	saccharide	0
+BGC0000799	562	Escherichia coli	saccharide	0
+BGC0000800	339	Xanthomonas campestris	saccharide	0
+BGC0000801	382	Sinorhizobium meliloti	saccharide	0
+BGC0000802	382	Sinorhizobium meliloti	saccharide	0
+BGC0000803	568703	Lactobacillus rhamnosus GG	saccharide	0
+BGC0000804	1120227	Streptomyces coelicoflavus ZG0656	saccharide	0
+BGC0000805	566461	Streptomyces ghanaensis ATCC 14672	saccharide	0
+BGC0000806	1463821	Glycomyces sp. NRRL B-16210	saccharide	0
+BGC0000807	446470	Stackebrandtia nassauensis DSM 44728	saccharide	0
+BGC0000809	360723	Actinomadura melliaura	other/other	0
+BGC0000810	4577	Zea mays	other/other	0
+BGC0000811	330879	Aspergillus fumigatus Af293	other/other	0
+BGC0000812	665115	Shiraia sp. slf14	other/other	0
+BGC0000813	83682	Nonomuraea longicatena	other/other	0
+BGC0000814	83682	Nonomuraea longicatena	other/other	0
+BGC0000815	5050	Epichloe uncinata	other/other	0
+BGC0000816	78605	Malbranchea aurantiaca	NRPS/Type I; other/other	2
+BGC0000817	77133	uncultured bacterium	other/other	0
+BGC0000818	46472	Aspergillus versicolor	NRPS/Type I	2
+BGC0000819	70095	Penicillium fellutanum	NRPS/Type I; other/other	2
+BGC0000820	146922	Streptomyces griseofuscus	other/other	0
+BGC0000821	68170	Lechevalieria aerocolonigenes	other/other	0
+BGC0000822	68170	Lechevalieria aerocolonigenes	other/other	0
+BGC0000823	68170	Lechevalieria aerocolonigenes	other/other	0
+BGC0000825	171258	Streptomyces sp. TP-A0274	other/other	0
+BGC0000826	1901	Streptomyces clavuligerus ATCC 27064	other/other	0
+BGC0000827	391037	Salinispora arenicola CNS-205	other/other	0
+BGC0000828	536	Chromobacterium violaceum	other/other	0
+BGC0000829	536	Chromobacterium violaceum	other/other	0
+BGC0000830	77133	uncultured bacterium	other/aminocoumarin	0
+BGC0000831	445969	Duganella sp. B2	other/other	0
+BGC0000832	1352936	Streptomyces roseochromogenus subsp. oscitans DS 12.976	saccharide/hybrid/tailoring; other/aminocoumarin	0
+BGC0000833	68264	Streptomyces rishiriensis	saccharide/hybrid/tailoring; other/aminocoumarin	0
+BGC0000834	193462	Streptomyces niveus	saccharide/hybrid/tailoring; other/aminocoumarin	0
+BGC0000835	1890	Streptomyces antibioticus	PKS/Unknown	0
+BGC0000836	199310	Escherichia coli CFT073	other/other	0
+BGC0000837	312309	Aliivibrio fischeri ES114	other/other	0
+BGC0000838	376686	Flavobacterium johnsoniae UW101	PKS/Unknown	0
+BGC0000840	64187	Xanthomonas oryzae pv. oryzae	other/other	0
+BGC0000841	1901	Streptomyces clavuligerus ATCC 27064	other/non-nrp beta-lactam	0
+BGC0000842	67274	Streptomyces argenteolus	other/non-nrp beta-lactam	0
+BGC0000843	1901	Streptomyces clavuligerus ATCC 27064	other/non-nrp beta-lactam	0
+BGC0000844	1901	Streptomyces clavuligerus	other/other	0
+BGC0000845	1901	Streptomyces clavuligerus ATCC 27064	other/non-nrp beta-lactam	0
+BGC0000846	317	Pseudomonas syringae	other/other	0
+BGC0000847	29303	Streptomyces cattleya	other/non-nrp beta-lactam	0
+BGC0000848	455632	Streptomyces griseus subsp. griseus NBRC 13350	other/other	0
+BGC0000849	100226	Streptomyces coelicolor A3(2)	other/butyrolactone	0
+BGC0000850	42234	Streptomyces acidiscabies	other/other	0
+BGC0000851	316284	Streptomyces noursei ATCC 11455	other/other	0
+BGC0000852	1474	Sporosarcina pasteurii	other/other	0
+BGC0000853	1892	Streptomyces anulatus	other/other	0
+BGC0000854	1091494	Methylomicrobium alcaliphilum 20Z	other/other	0
+BGC0000855	269709	Methylomicrobium kenyense	other/other	0
+BGC0000856	40223	Methylophaga thalassica	other/other	0
+BGC0000857	182774	Methylophaga alcalica	other/other	0
+BGC0000858	34058	Methylobacter marinus	other/other	0
+BGC0000859	271065	Methylomicrobium alcaliphilum	other/other	0
+BGC0000860	72022	Methylarcula marina	other/other	0
+BGC0000861	563072	Shewanella sp. BR-2	other/other	0
+BGC0000862	314092	Shewanella pneumatophori	other/other	0
+BGC0000863	375285	Pseudoalteromonas sp. DS-12	other/other	0
+BGC0000864	1202962	Moritella marina ATCC 15381	other/other	0
+BGC0000865	298386	Photobacterium profundum SS9	other/other	0
+BGC0000866	111590	Burkholderia sp. DSM 9242	other/other	0
+BGC0000867	1054	Ectothiorhodospira shaposhnikovii	other/other	0
+BGC0000868	224308	Bacillus subtilis subsp. subtilis str. 168	other/other	0
+BGC0000869	414689	Nostoc sp. 'Peltigera membranacea cyanobiont'	other/other	0
+BGC0000870	83332	Mycobacterium tuberculosis H37Rv	other/other	0
+BGC0000871	246197	Myxococcus xanthus DK 1622	other/nucleoside	0
+BGC0000872	689687	Streptomyces sp. SANK 60405	other/other	0
+BGC0000873	66854	Saccharothrix mutabilis subsp. capreolus	other/other	0
+BGC0000874	68214	Streptomyces griseochromogenes	other/other	0
+BGC0000875	643403	Streptomyces sp. MK730-62F2	other/nucleoside; saccharide/hybrid/tailoring	0
+BGC0000876	1932	Streptomyces tendae	other/other	0
+BGC0000877	249586	Streptomyces cacaoi subsp. asoensis	other/other	0
+BGC0000878	132473	Streptomyces alboniger	other/other	0
+BGC0000879	1927	Streptomyces rimosus	other/other	0
+BGC0000880	1079985	Streptomyces chartreusis NRRL 3882	other/nucleoside	0
+BGC0000881	387850	Streptomyces ahygroscopicus subsp. wuzhouensis	other/other	0
+BGC0000882	504097	Streptomyces rimofaciens	other/other	0
+BGC0000883	1295550	Streptomyces arginensis	other/other	0
+BGC0000884	321	Pseudomonas syringae pv. syringae	other/other	0
+BGC0000885	224537	Streptomyces murayamaensis	other/other	0
+BGC0000886	83656	Streptomyces tsukubensis	other/other	0
+BGC0000888	679622	Bacillus sp. CS93	other/other	0
+BGC0000889	1134541	Streptomyces sp. WK-5344	other/other	0
+BGC0000890	1315281	Pseudoalteromonas phenolica O-BC30	other/aminocoumarin	0
+BGC0000891	1353533	Pseudoalteromonas luteoviolacea 2ta16	other/aminocoumarin	0
+BGC0000892	999541	Burkholderia gladioli BSR3	other/other	0
+BGC0000893	953739	Streptomyces venezuelae ATCC 10712	NRPS/Type I	0
+BGC0000894	225353	Monascus aurantiacus	other/other	0
+BGC0000895	337330	Lactobacillus plantarum subsp. plantarum	other/other	0
+BGC0000896	58340	Streptomyces lavendulae subsp. lavendulae	other/other	0
+BGC0000897	67320	Streptomyces luridus	other/other	0
+BGC0000898	54571	Streptomyces venezuelae	saccharide/hybrid/tailoring	0
+BGC0000899	67333	Streptomyces narbonensis	saccharide	0
+BGC0000900	5062	Aspergillus oryzae	other/other	0
+BGC0000901	5061	Aspergillus niger	other/other	0
+BGC0000902	405948	Saccharopolyspora erythraea NRRL 2338	PKS/Unknown	0
+BGC0000903	29303	Streptomyces cattleya	other/other	0
+BGC0000904	359131	Streptomyces rubellomurinus	other/other	0
+BGC0000905	28064	Heliobacillus mobilis	other/other	0
+BGC0000906	35700	Heliophilum fasciatum	other/other	0
+BGC0000907	1915	Streptomyces lincolnensis	other/other	0
+BGC0000908	33903	Streptomyces avermitilis	other/other	0
+BGC0000909	33903	Streptomyces avermitilis	other/other	0
+BGC0000910	100226	Streptomyces coelicolor A3(2)	other/other	0
+BGC0000911	455632	Streptomyces griseus subsp. griseus NBRC 13350	other/other	0
+BGC0000912	455632	Streptomyces griseus subsp. griseus NBRC 13350	other/other	0
+BGC0000913	550	Enterobacter cloacae	other/other	0
+BGC0000914	100226	Streptomyces coelicolor A3(2)	other/other	0
+BGC0000915	1914	Streptomyces lavendulae	other/aminocoumarin	0
+BGC0000916	1281	Staphylococcus carnosus	other/other	0
+BGC0000917	1061	Rhodobacter capsulatus	other/other	0
+BGC0000918	33903	Streptomyces avermitilis	other/other	0
+BGC0000919	317	Pseudomonas syringae	other/other	0
+BGC0000920	1396	Bacillus cereus	other/other	0
+BGC0000921	303	Pseudomonas putida	other/shikimate-derived; PKS/Unknown; NRPS/Type I	2
+BGC0000922	208964	Pseudomonas aeruginosa PAO1	PKS/Type III	0
+BGC0000923	208964	Pseudomonas aeruginosa PAO1	other/other	0
+BGC0000924	587753	Pseudomonas chlororaphis	other/other	0
+BGC0000925	294	Pseudomonas fluorescens	other/other	0
+BGC0000926	703612	Bacillus subtilis subsp. spizizenii ATCC 6633	other/other	0
+BGC0000927	1214101	Streptomyces davaonensis JCM 4913	other/flavin	0
+BGC0000928	398006	Cylindrospermopsis raciborskii T3	other/other	0
+BGC0000929	337	Burkholderia glumae	other/other	0
+BGC0000930	5518	Fusarium graminearum	terpene/Unknown	0
+BGC0000931	5518	Fusarium graminearum	other/other	0
+BGC0000932	391619	Phaeobacter inhibens DSM 17395	other/other	0
+BGC0000933	408015	Streptomyces xiamenensis	other/other	0
+BGC0000934	1485014	Kitasatospora sp. HKI 714	other/phenazine	0
+BGC0000935	1890	Streptomyces antibioticus	other/aminocoumarin; PKS/Unknown	1
+BGC0000936	208964	Pseudomonas aeruginosa PAO1	other/other	0
+BGC0000937	1415555	Streptomyces sp. WM6372	other/other	0
+BGC0000938	1906	Streptomyces fradiae	other/aminocoumarin	0
+BGC0000939	673	Grimontia hollisae	other/other	0
+BGC0000940	100226	Streptomyces coelicolor A3(2)	other/other	0
+BGC0000941	455632	Streptomyces griseus subsp. griseus NBRC 13350	other/other	0
+BGC0000942	198094	Bacillus anthracis str. Ames	other/other	0
+BGC0000943	93061	Staphylococcus aureus subsp. aureus NCTC 8325	other/other	0
+BGC0000944	93061	Staphylococcus aureus subsp. aureus NCTC 8325	other/non-nrp siderophore	0
+BGC0000945	243277	Vibrio cholerae O1 biovar El Tor str. N16961	other/other	0
+BGC0000946	670	Vibrio parahaemolyticus	other/other	0
+BGC0000947	663	Vibrio alginolyticus	other/other	0
+BGC0000948	272559	Bacteroides fragilis NCTC 9343	other/other	0
+BGC0000949	1911	Streptomyces griseus	NRPS/Type I	0
+BGC0000950	991132	Streptomyces sp. DSM 5940	NRPS/Type I; other/nucleoside	4
+BGC0000951	116188	Streptomyces coeruleorubidus	NRPS/Type I	0
+BGC0000952	38300	Streptomyces pristinaespiralis	NRPS/Type I; PKS/Type I	0
+BGC0000953	67376	Streptomyces vinaceusdrappus	saccharide/aminoglycoside	0
+BGC0000954	52	Chondromyces crocatus	NRPS/Type I; PKS/Type I	13
+BGC0000955	34	Myxococcus xanthus	NRPS/Type I; PKS/Type I	6
+BGC0000956	549	Pantoea agglomerans	NRPS/Type I; PKS/Type II	0
+BGC0000957	1245512	Streptomyces sp. XZQH13	NRPS/Type I; PKS/Unknown	0
+BGC0000958	889487	Streptomyces sp. S4	NRPS/Type I; PKS/Type I	3
+BGC0000959	227321	Aspergillus nidulans FGSC A4	NRPS/Type I; PKS/Iterative type I	1
+BGC0000960	285525	Streptomyces sahachiroi	NRPS/Type I; PKS/Unknown	0
+BGC0000961	271848	Burkholderia thailandensis E264	NRPS/Type I; PKS/Unknown	0
+BGC0000963	29309	Streptomyces verticillus	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	9
+BGC0000964	271848	Burkholderia thailandensis E264	NRPS/Type I; PKS/Trans-AT type I	8
+BGC0000965	1908	Streptomyces globisporus	PKS/Iterative type I	1
+BGC0000966	1074250	Actinoalloteichus sp. WH1-2216-6	NRPS/Type I; PKS/Unknown	0
+BGC0000967	312019	uncultured Candidatus Entotheonella sp.	NRPS/Type I; PKS/Trans-AT type I	34
+BGC0000968	27334	Penicillium expansum	NRPS/Type I; PKS/Iterative type I	1
+BGC0000969	52	Chondromyces crocatus	NRPS/Type I; PKS/Type I	7
+BGC0000970	52	Chondromyces crocatus	NRPS/Type I; PKS/Type I	7
+BGC0000971	319633	Streptomyces cinnabarigriseus	NRPS/Type I; PKS/Type I	2
+BGC0000972	562	Escherichia coli	NRPS/Type I; PKS/Type I	12
+BGC0000973	1068630	Streptomyces sp. CS40	NRPS/Type I; PKS/Type I	4
+BGC0000974	52	Chondromyces crocatus	NRPS/Type I; PKS/Unknown	2
+BGC0000975	76335	Nostoc sp. ATCC 53789	NRPS/Type I; PKS/Unknown	7
+BGC0000976	489825	Moorea producens 3L	NRPS/Type I; PKS/Type I	15
+BGC0000977	5062	Aspergillus oryzae	NRPS/Type I; PKS/Unknown	0
+BGC0000978	478021	Cylindrospermopsis raciborskii AWT205	NRPS/Type I; PKS/Type I; other/other	6
+BGC0000979	459665	Aphanizomenon sp. 10E9	NRPS/Type I; PKS/Unknown	0
+BGC0000980	459668	Aphanizomenon sp. 22D11	NRPS/Type I; PKS/Unknown	0
+BGC0000981	459664	Aphanizomenon sp. 10E6	NRPS/Type I; PKS/Unknown	0
+BGC0000982	43	Cystobacter fuscus	NRPS/Type I; PKS/Unknown	1
+BGC0000983	344612	Aspergillus clavatus NRRL 1	NRPS/Type I; PKS/Iterative type I	2
+BGC0000984	398578	Delftia acidovorans SPH-1	NRPS/Type I; PKS/Unknown	9
+BGC0000985	1110502	Tistrella mobilis KA081020-065	NRPS/Type I; PKS/Unknown	9
+BGC0000986	378806	Stigmatella aurantiaca DW4/3-1	NRPS/Type I; PKS/Unknown	0
+BGC0000988	56	Sorangium cellulosum	NRPS/Type I; PKS/Unknown	0
+BGC0000989	1254432	Sorangium cellulosum So0157-2	NRPS/Type I; PKS/Unknown	0
+BGC0000990	56	Sorangium cellulosum	NRPS/Type I; PKS/Unknown	0
+BGC0000991	56	Sorangium cellulosum	NRPS/Type I; PKS/Unknown	1
+BGC0000992	42747	Fusarium heterosporum	NRPS/Type I; PKS/Unknown	1
+BGC0000993	536	Chromobacterium violaceum	NRPS/Type I; PKS/Type I	4
+BGC0000994	132248	Streptomyces hygroscopicus subsp. ascomyceticus	NRPS/Type I; PKS/Unknown	1
+BGC0000995	764483	Pseudomonas sp. 2663	NRPS/Type I; PKS/Unknown	1
+BGC0000996	591157	Streptomyces sp. SPB78	NRPS/Type I; PKS/Iterative type I	2
+BGC0000997	413882	[Polyangium] brachysporum	NRPS/Type I; PKS/Unknown	0
+BGC0000998	1238679	Streptomyces sp. K01-0509	NRPS/Type I; PKS/Unknown	0
+BGC0000999	69	Lysobacter enzymogenes	NRPS/Type I; PKS/Unknown	0
+BGC0001000	158786	Lyngbya majuscula	NRPS/Type I; PKS/Type I	5
+BGC0001001	158786	Lyngbya majuscula	NRPS/Type I; PKS/Unknown	1
+BGC0001002	66429	Streptomyces roseoverticillatus	NRPS/Type I; PKS/Unknown	0
+BGC0001003	1894	Kitasatospora aureofaciens	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	9
+BGC0001004	1035052	Streptomyces sp. SCSIO 01127	PKS/Type I	12
+BGC0001005	1423	Bacillus subtilis	NRPS/Type I; PKS/Unknown	6
+BGC0001006	369723	Salinispora tropica CNB-440	NRPS/Type I; PKS/Unknown	1
+BGC0001007	391037	Salinispora arenicola CNS-205	PKS/Unknown; NRPS/Type I	1
+BGC0001008	1993	Actinomadura madurae	PKS/Iterative type I	0
+BGC0001009	45	Melittangium lichenicola	NRPS/Type I; PKS/Unknown	2
+BGC0001010	45	Melittangium lichenicola	NRPS/Type I; PKS/Type I	7
+BGC0001011	367779	Streptomyces sp. NRRL 30748	NRPS/Type I; PKS/Unknown	0
+BGC0001012	68280	Streptomyces violaceusniger	NRPS/Type I; PKS/Unknown	0
+BGC0001013	1931	Streptomyces sp.	NRPS/Type I; PKS/Unknown	0
+BGC0001014	267608	Ralstonia solanacearum GMI1000	NRPS/Type I; PKS/Type I	4
+BGC0001015	388467	Planktothrix agardhii NIVA-CYA 126/8	NRPS/Type I; PKS/Unknown	7
+BGC0001016	46234	Anabaena sp. 90	NRPS/Type I; PKS/Unknown	11
+BGC0001017	267872	Microcystis aeruginosa PCC 7806	NRPS/Type I; PKS/Type I	11
+BGC0001018	600778	Microcystis aeruginosa K-139	NRPS/Type I	7
+BGC0001019	56	Sorangium cellulosum	NRPS/Type I; PKS/Type I	12
+BGC0001020	996287	Streptomyces sp. NRRL 30471	NRPS/Type I; PKS/Unknown	0
+BGC0001021	83332	Mycobacterium tuberculosis H37Rv	NRPS/Type I; PKS/Unknown	1
+BGC0001022	41	Stigmatella aurantiaca	NRPS/Type I; PKS/Unknown	1
+BGC0001023	41	Stigmatella aurantiaca	NRPS/Type I; PKS/Type I	6
+BGC0001024	378806	Stigmatella aurantiaca DW4/3-1	NRPS/Type I; PKS/Type I	8
+BGC0001025	246197	Myxococcus xanthus DK 1622	NRPS/Type I; PKS/Trans-AT type I	12
+BGC0001026	5530	Metarhizium anisopliae	NRPS/Type I; PKS/Unknown	0
+BGC0001027	247156	Nocardia farcinica IFM 10152	NRPS/Type I; PKS/Unknown	3
+BGC0001028	76334	Nostoc sp. GSV224	NRPS/Type I; PKS/Unknown	10
+BGC0001029	213632	Nostoc sp. 152	NRPS/Type I; PKS/Unknown	10
+BGC0001030	229535	Penicillium nordicum	NRPS/Type I; PKS/Unknown	0
+BGC0001031	615	Serratia marcescens	NRPS/Type I; PKS/Unknown	0
+BGC0001032	82996	Serratia plymuthica	NRPS/Type I; PKS/Unknown	0
+BGC0001033	697284	Paenibacillus larvae subsp. larvae DSM 25430	NRPS/Type I; PKS/Unknown	9
+BGC0001034	56	Sorangium cellulosum	NRPS/Type I; PKS/Type I	9
+BGC0001035	1116229	Glarea lozoyensis ATCC 20868	PKS/Unknown; NRPS/Type I	7
+BGC0001036	1414447	Streptomyces sp. MK498-98F14	NRPS/Type I; PKS/Unknown	7
+BGC0001037	330879	Aspergillus fumigatus Af293	NRPS/Type I; PKS/Iterative type I	2
+BGC0001038	46182	Nonomuraea spiralis	NRPS/Type I; PKS/Type I	4
+BGC0001039	68260	Streptomyces pyridomyceticus	NRPS/Type I; PKS/Unknown	2
+BGC0001040	1343740	Streptomyces rapamycinicus NRRL 5491	NRPS/Type I; PKS/Unknown	1
+BGC0001041	369723	Salinispora tropica CNB-440	NRPS/Type I; PKS/Unknown	0
+BGC0001042	67297	Streptomyces flaveolus	NRPS/Type I; PKS/Unknown	3
+BGC0001043	455632	Streptomyces griseus subsp. griseus NBRC 13350	NRPS/Type I; PKS/Unknown	0
+BGC0001044	5022	Leptosphaeria maculans	NRPS/Type I	0
+BGC0001045	1231908	Pseudomonas sp. Q71576	NRPS/Type I; PKS/Type I	3
+BGC0001046	47763	Streptomyces lydicus	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	8
+BGC0001047	317	Pseudomonas syringae	NRPS/Type I; PKS/Unknown	3
+BGC0001048	2017	Streptoalloteichus hindustanus	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	9
+BGC0001049	176275	Beauveria bassiana	NRPS/Type I; PKS/Iterative type I	2
+BGC0001050	657419	Tistrella bauzanensis	NRPS/Type I; PKS/Trans-AT type I	4
+BGC0001051	56	Sorangium cellulosum	NRPS/Type I; PKS/Type I	11
+BGC0001052	529089	Streptomyces sp. 307-9	NRPS/Type I; PKS/Type I	9
+BGC0001053	38	Archangium disciforme	NRPS/Type I; PKS/Unknown	1
+BGC0001054	406817	Xenorhabdus nematophila ATCC 19061	NRPS/Type I; PKS/Type I	4
+BGC0001055	562	Escherichia coli	NRPS/Type I; PKS/Unknown	0
+BGC0001056	1006598	Serratia plymuthica RVH1	NRPS/Type I; PKS/Type I	7
+BGC0001057	5518	Fusarium graminearum	NRPS/Type I; PKS/Unknown	0
+BGC0001058	28893	Streptomyces flavoviridis	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	10
+BGC0001059	1396	Bacillus cereus	NRPS/Type I; PKS/Unknown	0
+BGC0001060	47854	Micromonospora chersina	PKS/Unknown	0
+BGC0001061	42236	Streptomyces diastatochromogenes	PKS/Type II aromatic	0
+BGC0001062	704114	Micromonospora echinospora subsp. challisensis	PKS/Unknown	0
+BGC0001063	100226	Streptomyces coelicolor A3(2)	NRPS/Type I; PKS/Unknown	0
+BGC0001064	379530	Cylindrospermum licheniforme UTEX B 2014	PKS/Type I	3
+BGC0001065	42881	Streptomyces chromofuscus	PKS/Unknown	0
+BGC0001066	1935	Streptomyces violaceoruber	PKS/Type I	8
+BGC0001067	330879	Aspergillus fumigatus Af293	PKS/Iterative type I; terpene/Sesquiterpene	1
+BGC0001068	12908	unidentified unclassified sequences.	terpene/Unknown; PKS/Unknown	0
+BGC0001069	56	Sorangium cellulosum	NRPS/Type I; PKS/Trans-AT type I	17
+BGC0001070	1214242	Streptomyces collinus Tu 365	NRPS/Type I; PKS/Type I	17
+BGC0001071	414689	Nostoc sp. 'Peltigera membranacea cyanobiont'	PKS/Type I; NRPS/Type I	12
+BGC0001072	1890	Streptomyces antibioticus	PKS/Type I; saccharide; other/aminocoumarin	5
+BGC0001073	1182970	Micromonospora sp. TP-A0468	NRPS/Type I; PKS/Unknown	0
+BGC0001074	358823	Streptomyces olindensis	saccharide; PKS/Unknown	0
+BGC0001075	1833	Rhodococcus erythropolis	terpene/Unknown; PKS/Unknown	0
+BGC0001076	722721	Streptomyces sp. SN-1061M	other/nucleoside	0
+BGC0001077	512565	Actinoplanes missouriensis 431	PKS/Type III	0
+BGC0001078	285219	Streptomyces sp. KO-3988	terpene/Unknown; PKS/Unknown	0
+BGC0001079	270689	Streptomyces aculeolatus	PKS/Type III; terpene/Monoterpene	1
+BGC0001080	1892	Streptomyces anulatus	other/phenazine	0
+BGC0001081	73839	Epichloe festucae var. lolii	terpene/Unknown; other/other	0
+BGC0001082	70109	Penicillium paxilli	terpene/Hemiterpene	0
+BGC0001083	1136432	Streptomyces sp. CNH189	PKS/Type III; terpene/Sesquiterpene	1
+BGC0001084	877550	Aspergillus sp. MF297-2	NRPS/Type I; terpene/Hemiterpene; other/other	2
+BGC0001086	1355329	Sphingomonas lacus	saccharide; terpene/Unknown	0
+BGC0001087	369723	Salinispora tropica CNB-440	saccharide; terpene/Unknown	0
+BGC0001088	29447	Xanthomonas albilineans	NRPS/Type I; PKS/Unknown	1
+BGC0001089	326423	Bacillus velezensis FZB42	NRPS/Type I; PKS/Type I	0
+BGC0001090	326423	Bacillus velezensis FZB42	NRPS/Type I; PKS/Unknown	9
+BGC0001091	184914	Corallococcus coralloides	NRPS/Type I; PKS/Unknown	0
+BGC0001092	669502	Candidatus Profftella armatura	NRPS/Type I; PKS/Trans-AT type I	14
+BGC0001093	56	Sorangium cellulosum	NRPS/Type I; PKS/Unknown	0
+BGC0001094	339670	Burkholderia ambifaria AMMD	NRPS/Type I; PKS/Unknown	0
+BGC0001095	326423	Bacillus velezensis FZB42	NRPS/Type I	10
+BGC0001096	764483	Pseudomonas sp. 2663	NRPS/Type I; PKS/Unknown	1
+BGC0001098	1423	Bacillus subtilis	NRPS/Type I; PKS/Unknown	7
+BGC0001099	294	Pseudomonas fluorescens	NRPS/Type I; PKS/Type I	12
+BGC0001100	1928	Streptomyces rochei	NRPS/Type I; PKS/Unknown	0
+BGC0001101	66869	Streptomyces atroolivaceus	NRPS/Type I; PKS/Type I	8
+BGC0001102	271848	Burkholderia thailandensis E264; ATCC 700388	NRPS/Type I; PKS/Type I	4
+BGC0001103	703612	Bacillus subtilis subsp. spizizenii ATCC 6633	NRPS/Type I; PKS/Unknown	7
+BGC0001104	246197	Myxococcus xanthus DK 1622	NRPS/Type I; PKS/Unknown	0
+BGC0001105	77133	Uncultured bacterium	NRPS/Type I; PKS/Trans-AT type I	12
+BGC0001106	1888	Streptomyces albus	NRPS/Type I; PKS/Unknown	0
+BGC0001107	1401328	Candidatus Endolissoclinum faulkneri L5	NRPS/Type I; PKS/Unknown	0
+BGC0001108	77133	Uncultured bacterium	NRPS/Type I; PKS/Trans-AT type I	2
+BGC0001109	12908	unidentified unclassified sequences.	NRPS/Type I; PKS/Unknown	0
+BGC0001110	693111	uncultured bacterium psy1	NRPS/Type I; PKS/Trans-AT type I	13
+BGC0001111	675526	Stigmatella aurantiaca Sg a15	NRPS/Type I; PKS/Trans-AT type I	21
+BGC0001112	412963	Paraburkholderia rhizoxinica	NRPS/Type I; PKS/Trans-AT type I	14
+BGC0001113	1494466	Burkholderia sp. FERM BP-3421	NRPS/Type I; PKS/Unknown	1
+BGC0001114	57975	Burkholderia thailandensis	NRPS/Type I; PKS/Unknown	1
+BGC0001115	747457	Pseudoalteromonas sp. SANK 73390	NRPS/Type I; PKS/Unknown	1
+BGC0001116	1961	Streptomyces virginiae	NRPS/Type I; PKS/Unknown	4
+BGC0001117	457427	Streptomyces himastatinicus ATCC 53653	NRPS/Type I	6
+BGC0001118	330879	Aspergillus fumigatus Af293	PKS/Iterative type I	1
+BGC0001119	995841	Streptomyces sp. HKI0576	PKS/Type I	9
+BGC0001120	271848	Burkholderia thailandensis E264	NRPS/Type I; PKS/Type I	4
+BGC0001121	227321	Aspergillus nidulans FGSC A4	PKS/Iterative type I	1
+BGC0001122	341663	Aspergillus terreus NIH2624	NRPS/Type I; PKS/Iterative type I	1
+BGC0001123	510516	Aspergillus oryzae RIB40	NRPS/Type I	1
+BGC0001124	380704	Aspergillus niger ATCC 1015	PKS/Unknown	0
+BGC0001125	1382618	Cylindrospermum alatosporum CCALA 988	NRPS/Type I; PKS/Unknown	9
+BGC0001126	230521	Fischerella ambigua UTEX 1903	terpene/Monoterpene; other/other	0
+BGC0001127	55508	Janthinobacterium agaricidamnosum	NRPS/Type I	8
+BGC0001128	243265	Photorhabdus laumondii subsp. laumondii TTO1	NRPS/Type I	5
+BGC0001129	12908	unidentified unclassified sequences.	NRPS/Type I	6
+BGC0001130	290110	Xenorhabdus budapestensis	NRPS/Type I; PKS/Unknown	6
+BGC0001131	351674	Xenorhabdus miraniensis	NRPS/Type I	6
+BGC0001132	406817	Xenorhabdus nematophila ATCC 19061	NRPS/Type I	4
+BGC0001133	406818	Xenorhabdus bovienii SS-2004	NRPS/Type I	7
+BGC0001134	243265	Photorhabdus laumondii subsp. laumondii TTO1	other/other	0
+BGC0001135	290110	Xenorhabdus budapestensis	NRPS/Type I	5
+BGC0001136	176275	Beauveria bassiana	NRPS/Type I; PKS/Iterative type I	2
+BGC0001137	531310	Marinactinospora thermotolerans	other/other	0
+BGC0001138	531310	Marinactinospora thermotolerans	other/nucleoside	0
+BGC0001140	58346	Streptomyces platensis	terpene/Diterpene	0
+BGC0001141	1131482	Penicillium brefeldianum	PKS/Iterative type I	1
+BGC0001142	36650	Penicillium aethiopicum	NRPS/Type I	4
+BGC0001143	380704	Aspergillus niger ATCC 1015	PKS/Unknown	0
+BGC0001144	647933	Trichophyton tonsurans CBS 112818	PKS/Unknown	0
+BGC0001145	1223523	Streptomyces mobaraensis NBRC 13819 = DSM 40847	ribosomal/RiPP	0
+BGC0001146	1509516	Streptomyces sp. NRRL WC-3908	ribosomal/RiPP	0
+BGC0001147	55404	Streptomyces netropsis	NRPS/Type I	2
+BGC0001148	68187	Streptomyces cirratus	NRPS/Type I; ribosomal/RiPP	0
+BGC0001149	984195	Pseudomonas sp. SHC52	NRPS/Type I; saccharide/hybrid/tailoring	2
+BGC0001150	132473	Streptomyces alboniger	PKS/Type II	0
+BGC0001151	1890	Streptomyces antibioticus	other/non-nrp beta-lactam	0
+BGC0001152	1406	Paenibacillus polymyxa	NRPS/Type I; PKS/Unknown	7
+BGC0001153	1406	Paenibacillus polymyxa	NRPS/Type I	10
+BGC0001154	479433	Catenulispora acidiphila DSM 44928	other/other	0
+BGC0001155	35762	Planobispora rosea	ribosomal/RiPP	0
+BGC0001156	58346	Streptomyces platensis	terpene/Diterpene	0
+BGC0001157	680198	Streptomyces scabiei 87.22	ribosomal/RiPP	0
+BGC0001158	40559	Botrytis cinerea	PKS/Iterative type I	0
+BGC0001159	467194	Streptomyces sp. CNQ-418	NRPS/Type I; PKS/Type I	3
+BGC0001160	32049	Synechococcus sp. PCC 7002	PKS/Type I	1
+BGC0001161	568701	Moorea bouillonii PNG	PKS/Type I	1
+BGC0001162	1454205	Moorea producens JHB	PKS/Type I	1
+BGC0001163	489825	Moorea producens 3L	PKS/Type I	1
+BGC0001164	497965	Cyanothece sp. PCC 7822	PKS/Type I	1
+BGC0001165	158786	Lyngbya majuscula	NRPS/Type I; PKS/Type I	10
+BGC0001166	378183	Alternaria jesenskae	NRPS/Type I	4
+BGC0001167	267870	Microcystis aeruginosa PCC 7005	ribosomal/unmodified	0
+BGC0001168	1200984	Streptomyces lividans 1326	NRPS/Type V	0
+BGC0001169	2878388	Streptomyces sp. SCSIO 03032	PKS/Type I	9
+BGC0001170	471871	Clostridium sporogenes ATCC 15579	ribosomal/RiPP	0
+BGC0001171	265669	Listeria monocytogenes serotype 4b str. F2365	ribosomal/RiPP	0
+BGC0001172	1288082	Streptomyces sp. CNH-287	NRPS/Type I; PKS/Type I	3
+BGC0001173	536229	Bacillus pumilus ATCC 7061	ribosomal/RiPP	0
+BGC0001174	1267754	Corynebacterium urealyticum DSM 7111	ribosomal/RiPP	0
+BGC0001176	183763	Streptomonospora alba	ribosomal/unmodified	0
+BGC0001177	42235	Streptomyces bottropensis	PKS/Type II	0
+BGC0001178	1288362	Actinoplanes sp. ATCC 53533	NRPS/Type I	7
+BGC0001179	42235	Streptomyces bottropensis	PKS/Type II	0
+BGC0001180	243265	Photorhabdus laumondii subsp. laumondii TTO1	other/other	0
+BGC0001181	100226	Streptomyces coelicolor A3(2)	terpene/Sesquiterpene	0
+BGC0001183	579932	Streptomyces sp. FXJ7.023	PKS/Unknown	0
+BGC0001184	326423	Bacillus velezensis FZB42	other/other	0
+BGC0001185	326423	Bacillus velezensis FZB42	NRPS/Type I	3
+BGC0001186	1652106	Candidatus Entotheonella serta	PKS/Unknown	0
+BGC0001187	101852	Glarea lozoyensis	NRPS/Type I; PKS/Iterative type I	2
+BGC0001188	1553907	Streptomyces sp. CT34	ribosomal/RiPP	0
+BGC0001189	977880	Cupriavidus taiwanensis LMG 19424	NRPS/Type I	6
+BGC0001190	334819	Fusarium verticillioides 7600	PKS/Unknown	0
+BGC0001191	1642649	Amycolatopsis sp. SANK 60206	other/other	0
+BGC0001192	44250	Paenibacillus alvei	NRPS/Type I	10
+BGC0001193	173560	Saccharothrix algeriensis	NRPS/Type I	0
+BGC0001194	159449	Streptomyces scabrisporus	PKS/Unknown	0
+BGC0001195	1231934	Nocardiopsis sp. CMB-M0232	NRPS/Type I; PKS/Unknown	0
+BGC0001197	298653	Frankia sp. EAN1pec	PKS/Unknown	0
+BGC0001198	316274	Herpetosiphon aurantiacus DSM 785	terpene/Unknown	0
+BGC0001199	1550035	Streptomyces sp. NBRC 109706	PKS/Unknown	0
+BGC0001200	1550035	Streptomyces sp. NBRC 109706	PKS/Unknown	0
+BGC0001201	448385	Sorangium cellulosum So ce56	terpene/Unknown	0
+BGC0001202	1630013	uncultured bacterium AR_412	NRPS/Type I; PKS/Unknown	3
+BGC0001203	1630014	uncultured bacterium AR_456	NRPS/Type I; PKS/Unknown	4
+BGC0001204	67375	Streptomyces versipellis	PKS/Unknown	0
+BGC0001205	27334	Penicillium expansum	PKS/Unknown	0
+BGC0001206	67263	Streptomyces griseus subsp. griseus	other/other	0
+BGC0001207	1597781	Eleftheria terrae	NRPS/Type I	11
+BGC0001208	1282356	Pseudomonas poae RE*1-1-14	NRPS/Type I	10
+BGC0001209	322159	Streptococcus thermophilus LMD-9	ribosomal/RiPP	0
+BGC0001210	527000	Bacillus pseudomycoides DSM 12442	ribosomal/RiPP	0
+BGC0001211	1125972	Amycolatopsis alba DSM 44262	NRPS/Type I	6
+BGC0001212	1696011	Nannocystis sp. MB1016	NRPS/Type I; PKS/Unknown	0
+BGC0001213	1470557	Streptomyces sp. Tu 6176	PKS/Unknown	0
+BGC0001214	202862	Streptomyces drozdowiczii	NRPS/Type I	7
+BGC0001215	1653203	Streptomyces conglobatus	NRPS/Type I	0
+BGC0001216	1571532	Streptomyces sp. CNQ431	NRPS/Type I; PKS/Unknown	0
+BGC0001217	943816	Streptomyces qinglanensis	other/other	0
+BGC0001218	114497	Cordyceps fumosorosea	NRPS/Type I; PKS/Unknown	0
+BGC0001219	306901	Chaetomium globosum CBS 148.51	PKS/Unknown	0
+BGC0001220	34381	Aspergillus japonicus	NRPS/Type I	6
+BGC0001221	444103	Streptomyces sp. CNQ-509	other/phenazine	0
+BGC0001222	1579	Lactobacillus acidophilus	ribosomal/RiPP	0
+BGC0001223	77133	uncultured bacterium	other/other	0
+BGC0001224	77133	uncultured bacterium	other/other	0
+BGC0001225	36816	Streptomyces caelestis	NRPS/Type I	0
+BGC0001226	1214242	Streptomyces collinus Tu 365	ribosomal/RiPP	0
+BGC0001227	1214242	Streptomyces collinus Tu 365	terpene/Unknown	0
+BGC0001228	1137255	Salinispora arenicola CNT005	NRPS/Type I	4
+BGC0001229	749414	Streptomyces bingchenggensis BCW-1	ribosomal/RiPP	0
+BGC0001230	1169156	Streptomyces sp. CNB091	NRPS/Type I; PKS/Type I	8
+BGC0001231	1434086	Jahnella sp. MSr9139	NRPS/Type I; PKS/Type I	12
+BGC0001232	1444769	Kitasatospora sp. MBT66	PKS/Unknown	0
+BGC0001233	1740725	Streptomyces sp. DSM 11171	NRPS/Type I	13
+BGC0001234	332952	Aspergillus flavus NRRL3357	NRPS/Type I	0
+BGC0001235	889282	Polyangium spumosum	NRPS/Type I; PKS/Unknown	3
+BGC0001237	999542	Salinispora pacifica DSM 45543 = CNS-863	PKS/Unknown	0
+BGC0001238	162425	Aspergillus nidulans	other/other	0
+BGC0001239	162425	Aspergillus nidulans	other/other	0
+BGC0001240	568076	Metarhizium robertsii	NRPS/Type I	7
+BGC0001241	40602	Claviceps fusiformis	terpene/Unknown	0
+BGC0001242	5127	Fusarium fujikuroi	PKS/Unknown	0
+BGC0001243	40559	Botrytis cinerea	PKS/Unknown	0
+BGC0001244	13684	Parastagonospora nodorum	PKS/Unknown	0
+BGC0001245	45133	Lasiodiplodia theobromae	PKS/Unknown	0
+BGC0001246	1036732	Sarocladium zeae	PKS/Unknown	0
+BGC0001247	29003	Cercospora nicotianae	PKS/Unknown	0
+BGC0001248	71945	Hypholoma sublateritium	terpene/Unknown	0
+BGC0001249	5599	Alternaria alternata	NRPS/Type I	0
+BGC0001250	35717	Epichloe festucae	NRPS/Type I	3
+BGC0001251	35717	Epichloe festucae	NRPS/Type I	3
+BGC0001252	5599	Alternaria alternata	PKS/Unknown	0
+BGC0001253	5599	Alternaria alternata	PKS/Unknown	0
+BGC0001254	5599	Alternaria alternata	PKS/Unknown	0
+BGC0001255	42747	Fusarium heterosporum	NRPS/Type I; PKS/Unknown	1
+BGC0001256	80604	Tapinella panuoides	other/other	0
+BGC0001257	96454	Nodulisporium sp. ATCC74245	PKS/Unknown	0
+BGC0001258	101852	Glarea lozoyensis	PKS/Unknown	0
+BGC0001259	40997	Elsinoe fawcettii	PKS/Unknown	0
+BGC0001260	124418	Tolypocladium album	terpene/Unknown	0
+BGC0001261	5599	Alternaria alternata	NRPS/Type I	0
+BGC0001262	5599	Alternaria alternata	PKS/Unknown	0
+BGC0001263	5111	Claviceps purpurea	NRPS/Type I	0
+BGC0001264	1979465	Phoma betae	PKS/Unknown	0
+BGC0001265	101162	Bipolaris oryzae	PKS/Unknown	0
+BGC0001266	27339	Cladonia grayi	PKS/Unknown	0
+BGC0001267	40602	Claviceps fusiformis	terpene/Unknown	0
+BGC0001268	5127	Fusarium fujikuroi	NRPS/Type I; PKS/Unknown	0
+BGC0001269	49223	Sphaceloma manihoticola	PKS/Unknown; terpene/Unknown	0
+BGC0001270	5127	Fusarium fujikuroi	PKS/Unknown; terpene/Unknown	0
+BGC0001271	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0001272	40997	Elsinoe fawcettii	PKS/Unknown	0
+BGC0001273	40380	Aspergillus ochraceus	PKS/Unknown	0
+BGC0001274	75736	Starmerella bombicola	other/other	0
+BGC0001275	101852	Glarea lozoyensis	PKS/Unknown	0
+BGC0001276	33178	Aspergillus terreus	PKS/Unknown	0
+BGC0001277	5518	Fusarium graminearum	terpene/Unknown	0
+BGC0001278	5514	Fusarium sporotrichioides	terpene/Unknown	0
+BGC0001279	1859971	Paramyrothecium roridum	terpene/Unknown	0
+BGC0001280	1979465	Phoma betae	PKS/Unknown	0
+BGC0001281	237631	Ustilago maydis 521	PKS/Unknown	0
+BGC0001282	5047	Epichloe coenophiala	other/other	0
+BGC0001283	1200984	Streptomyces lividans 1326	PKS/Type I	0
+BGC0001284	321614	Parastagonospora nodorum SN15	PKS/Unknown	0
+BGC0001285	303	Pseudomonas putida	other/fatty acid	0
+BGC0001286	5270	Ustilago maydis	other/other	0
+BGC0001287	1437453	Streptomyces leeuwenhoekii	PKS/Unknown	0
+BGC0001288	718015	Micromonospora sp. GMKU326	PKS/Unknown	0
+BGC0001289	79264	Paenibacillus ehimensis	ribosomal/RiPP	0
+BGC0001290	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	5
+BGC0001291	1352	Enterococcus faecium	ribosomal/RiPP	0
+BGC0001292	1715678	Streptomyces sp. NRRL 12068	other/other	0
+BGC0001293	1756463	Streptomyces sp. NCIB 11649	PKS/Unknown	0
+BGC0001294	1488357	Streptomyces sp. MBT28	other/other	0
+BGC0001295	66881	Streptomyces cremeus	other/other	0
+BGC0001296	1670457	Streptomyces sp. MSC090213JE08	PKS/Unknown	0
+BGC0001297	67282	Streptomyces calvus	NRPS/Type I	0
+BGC0001298	67282	Streptomyces calvus	PKS/Type I	0
+BGC0001299	56	Sorangium cellulosum	PKS/Unknown	0
+BGC0001300	1714301	Streptomyces sp. CNH365	PKS/Unknown	0
+BGC0001301	1691390	Streptomyces sp. T676	PKS/Unknown	0
+BGC0001302	68229	Streptomyces lomondensis	other/other	0
+BGC0001303	1703433	Micromonospora sp. RL09-050-HVF-A	PKS/Unknown	0
+BGC0001304	332952	Aspergillus flavus NRRL3357	PKS/Unknown	0
+BGC0001305	1279085	Fusarium fujikuroi IMI 58289	PKS/Unknown	0
+BGC0001306	332952	Aspergillus flavus NRRL3357	ribosomal/RiPP	0
+BGC0001307	1437453	Streptomyces leeuwenhoekii	ribosomal/RiPP	0
+BGC0001308	1463833	Streptomyces sp. NRRL B-24484	PKS/Unknown	0
+BGC0001309	174080	Cladonia uncialis	PKS/Unknown	0
+BGC0001310	1901	Streptomyces clavuligerus ATCC 27064	PKS/Type III	0
+BGC0001311	641112	Ruminococcus flavefaciens FD-1	ribosomal/RiPP	0
+BGC0001312	216595	Pseudomonas fluorescens SBW25	NRPS/Type I	7
+BGC0001313	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0001314	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0001315	3659	Cucumis sativus	terpene/Triterpene	0
+BGC0001316	34305	Lotus japonicus	other/other	0
+BGC0001317	34305	Lotus japonicus	terpene/Unknown	0
+BGC0001318	3983	Manihot esculenta	other/other	0
+BGC0001319	4081	Solanum lycopersicum	terpene/Unknown	0
+BGC0001320	4113	Solanum tuberosum	terpene/Unknown	0
+BGC0001321	62890	Solanum habrochaites	terpene/Unknown	0
+BGC0001322	4081	Solanum lycopersicum	terpene/Unknown	0
+BGC0001323	28526	Solanum pennellii	terpene/Unknown	0
+BGC0001324	4084	Solanum pimpinellifolium	terpene/Unknown	0
+BGC0001325	3469	Papaver somniferum	other/other	0
+BGC0001327	47872	Micromonospora purpureochromogenes	NRPS/Type I; PKS/Type I	5
+BGC0001328	457406	Micromonospora sp. M42	NRPS/Type I; PKS/Type I	7
+BGC0001329	68228	Streptomyces lilacinus	NRPS/Type I; PKS/Unknown	0
+BGC0001330	1661387	Micromonospora sp. RV43	NRPS/Type I; PKS/Type I	7
+BGC0001331	1169167	Salinispora arenicola CNR107	NRPS/Type I; PKS/Type I	7
+BGC0001332	1155718	Streptomyces sp. MspMP-M5	NRPS/Type I; PKS/Unknown	3
+BGC0001333	1047164	uncultured bacterium AB1650	other/other	0
+BGC0001334	1048205	Streptomyces uncialis	other/other	0
+BGC0001335	77133	uncultured bacterium	other/other	0
+BGC0001336	77133	uncultured bacterium	other/other	0
+BGC0001337	77133	uncultured bacterium	other/other	0
+BGC0001338	89489	Monascus ruber	PKS/Iterative type I	0
+BGC0001339	1828523	Phoma sp. MF5453	PKS/Iterative type I	0
+BGC0001340	89137	Byssochlamys fulva	PKS/Type I	0
+BGC0001341	85336	Rothia nasimurium	NRPS/Type I	4
+BGC0001342	52	Chondromyces crocatus	NRPS/Type I; PKS/Unknown	0
+BGC0001343	675526	Stigmatella aurantiaca Sg a15	PKS/Unknown	0
+BGC0001344	764904	Cystobacter sp. SBCb004	NRPS/Type I; PKS/Unknown	4
+BGC0001345	675526	Stigmatella aurantiaca Sg a15	NRPS/Type I	2
+BGC0001346	294	Pseudomonas fluorescens	NRPS/Type I	8
+BGC0001347	47883	Pseudomonas synxantha	NRPS/Type I	8
+BGC0001348	67373	Streptomyces varsoviensis	PKS/Type I	0
+BGC0001349	2878388	Streptomyces sp. SCSIO 03032	NRPS/Type I; PKS/Unknown	0
+BGC0001350	1798139	Leptolyngbya sp. ISBN3-Nov-94-8	PKS/Unknown	0
+BGC0001351	1649596	Streptomyces gandocaensis	NRPS/Type I	0
+BGC0001352	47716	Streptomyces olivaceus	NRPS/Type I; PKS/Unknown	0
+BGC0001353	1718437	Lentzea sp. ATCC 31319	NRPS/Type I; PKS/Unknown	0
+BGC0001354	1718436	Streptomyces thiolactonus	NRPS/Type I; PKS/Unknown	0
+BGC0001355	1460674	Streptomyces sp. MG11	NRPS/Type I; PKS/Unknown	0
+BGC0001356	1131935	Paenibacillus dendritiformis C454	ribosomal/unmodified	0
+BGC0001357	1510471	Nostoc sp. CAVN2	PKS/Unknown	0
+BGC0001358	33203	Purpureocillium lilacinum	NRPS/Type I; PKS/Unknown	11
+BGC0001359	285557	Streptomyces caniferus	PKS/Unknown	0
+BGC0001360	1365484	Penicillium roqueforti FM164	PKS/Unknown	0
+BGC0001361	682634	Serratia plymuthica 4Rx13	terpene/Unknown	0
+BGC0001362	391619	Phaeobacter inhibens DSM 17395	other/other	0
+BGC0001363	267608	Ralstonia solanacearum GMI1000	NRPS/Type I; PKS/Unknown	9
+BGC0001364	1120936	Actinomadura atramentaria DSM 43919	ribosomal/RiPP	0
+BGC0001365	1111077	Claviceps purpurea 20.1	NRPS/Type I	0
+BGC0001366	1840610	Streptomyces sp. FJS31-2	PKS/Unknown	0
+BGC0001367	502025	Haliangium ochraceum DSM 14365	NRPS/Type I; PKS/Unknown	0
+BGC0001368	1463851	Streptomyces sp. NRRL F-4474	NRPS/Type I	5
+BGC0001369	77133	uncultured bacterium	PKS/Unknown	0
+BGC0001370	1928	Streptomyces rochei	NRPS/Type I	11
+BGC0001371	1160106	Aspergillus nidulans NRRL 8112	NRPS/Type I	7
+BGC0001372	293382	Penicillium thymicola	terpene/Unknown	0
+BGC0001373	573841	Sordaria araneosa	PKS/Unknown	0
+BGC0001374	1887	Streptomyces albogriseolus	other/other	0
+BGC0001375	69488	Penicillium simplicissimum	terpene/Unknown	0
+BGC0001376	683272	Streptosporangium sp. FXJ7.131	PKS/Unknown	0
+BGC0001377	1048205	Streptomyces uncialis	PKS/Unknown	0
+BGC0001379	285500	Streptomyces luteocolor	NRPS/Type I	0
+BGC0001380	700516	Agrobacterium sp. ZX09	saccharide	0
+BGC0001381	455432	Nocardia terpenica	PKS/Unknown	0
+BGC0001382	67372	Streptomyces variabilis	NRPS/Type I; PKS/Unknown	0
+BGC0001383	86667	Jeotgalibacillus marinus	PKS/Unknown	0
+BGC0001384	1112731	Streptomyces sp. TK08046	PKS/Unknown	0
+BGC0001385	89137	Byssochlamys fulva	PKS/Unknown	0
+BGC0001386	1799151	Streptomyces sp. RI-77	PKS/Unknown	0
+BGC0001387	67282	Streptomyces calvus	other/other	0
+BGC0001388	1596	Lactobacillus gasseri	ribosomal/RiPP	0
+BGC0001389	36746	Pseudomonas cichorii	NRPS/Type I	22
+BGC0001390	80385	Stachybotrys bisbyi	NRPS/Type I; PKS/Unknown	0
+BGC0001391	180865	Bacillus thuringiensis serovar rongseni	ribosomal/RiPP	0
+BGC0001392	485918	Chitinophaga pinensis DSM 2588	ribosomal/RiPP	0
+BGC0001393	1034809	Staphylococcus lugdunensis N920143	NRPS/Type I	5
+BGC0001394	1278073	Myxococcus stipitatus DSM 14675	NRPS/Type I; PKS/Unknown	1
+BGC0001395	1867	Actinoplanes teichomyceticus	other/other	0
+BGC0001396	1846204	Streptomyces sp. A1(2016)	PKS/Unknown	0
+BGC0001397	1172567	Streptomyces globisporus C-1027	NRPS/Type I; PKS/Unknown	1
+BGC0001398	291059	Phomopsis leptostromiformis	ribosomal/RiPP	0
+BGC0001399	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	3
+BGC0001400	341663	Aspergillus terreus NIH2624	PKS/Unknown	0
+BGC0001401	47429	Armillaria mellea	PKS/Unknown	0
+BGC0001403	330879	Aspergillus fumigatus Af293	PKS/Unknown	0
+BGC0001404	500485	Penicillium rubens Wisconsin 54-1255	PKS/Unknown	0
+BGC0001405	306901	Chaetomium globosum CBS 148.51	PKS/Unknown	0
+BGC0001406	58343	Streptomyces canus	NRPS/Type I	11
+BGC0001407	699184	Bacillus cereus SJ1	ribosomal/RiPP	0
+BGC0001408	291331	Xanthomonas oryzae pv. oryzae KACC 10331	other/other	0
+BGC0001409	67329	Streptomyces minoensis	PKS/Unknown	0
+BGC0001410	817	Bacteroides fragilis	saccharide	0
+BGC0001411	817	Bacteroides fragilis	saccharide	0
+BGC0001412	817	Bacteroides fragilis	saccharide	0
+BGC0001413	1679164	Cystobacter sp. Cbv34	NRPS/Type I	8
+BGC0001414	1077944	Streptomyces muensis	NRPS/Type I	10
+BGC0001415	273526	Serratia marcescens subsp. marcescens Db11	NRPS/Type I; PKS/Unknown	5
+BGC0001416	2961896	Pseudomonas sp. In5	NRPS/Type I	30
+BGC0001417	1934914	Cystobacterineae bacterium	NRPS/Type I; PKS/Iterative type I	6
+BGC0001418	394096	Hyalangium minutum	NRPS/Type I; PKS/Iterative type I	6
+BGC0001419	394096	Hyalangium minutum	NRPS/Type I; PKS/Iterative type I	6
+BGC0001420	394096	Hyalangium minutum	NRPS/Type I; PKS/Iterative type I	6
+BGC0001421	1929279	Myxococcus sp.	NRPS/Type I; PKS/Iterative type I	8
+BGC0001422	483219	Myxococcus fulvus HW-1	NRPS/Type I; PKS/Iterative type I	7
+BGC0001423	1297742	Myxococcus hansupus	NRPS/Type I; PKS/Iterative type I	6
+BGC0001424	83456	Myxococcus virescens	NRPS/Type I; PKS/Iterative type I	6
+BGC0001425	246197	Myxococcus xanthus DK 1622	NRPS/Type I; PKS/Iterative type I	7
+BGC0001426	34	Myxococcus xanthus	NRPS/Type I; PKS/Iterative type I	7
+BGC0001427	34	Myxococcus xanthus	NRPS/Type I; PKS/Iterative type I	7
+BGC0001428	34	Myxococcus xanthus	NRPS/Type I; PKS/Iterative type I	7
+BGC0001429	378806	Stigmatella aurantiaca DW4/3-1	NRPS/Type I; PKS/Iterative type I	6
+BGC0001430	675526	Stigmatella aurantiaca Sg a15	NRPS/Type I; PKS/Iterative type I	6
+BGC0001431	41	Stigmatella aurantiaca	NRPS/Type I; PKS/Iterative type I	6
+BGC0001432	83460	Stigmatella erecta	NRPS/Type I; PKS/Iterative type I	6
+BGC0001433	41951	Streptomyces argillaceus	PKS/Type I	6
+BGC0001434	290110	Xenorhabdus budapestensis	NRPS/Type I	0
+BGC0001435	1469403	Streptomyces sp. ZJ306	NRPS/Type I; PKS/Iterative type I	0
+BGC0001437	294	Pseudomonas fluorescens	NRPS/Type I	2
+BGC0001438	1982764	Streptomyces sp. CS057	PKS/Unknown; saccharide/hybrid/tailoring	0
+BGC0001439	1982761	Streptomyces sp. CS113	PKS/Unknown; saccharide/hybrid/tailoring	0
+BGC0001440	58350	Kitasatospora cystarginea	other/other	0
+BGC0001441	1931	Streptomyces sp.	other/other	0
+BGC0001442	1931	Streptomyces sp. strain ATCC 14903	NRPS/Type I	2
+BGC0001443	1120936	Actinomadura atramentaria DSM 43919	NRPS/Type I; PKS/Unknown	2
+BGC0001444	1487711	Streptomyces sp. NTK 937	other/shikimate-derived	0
+BGC0001445	332952	Aspergillus flavus NRRL3357	NRPS/Type I; PKS/Iterative type I	1
+BGC0001446	332952	Aspergillus flavus NRRL3357	PKS/Iterative type I	1
+BGC0001447	1114959	Saccharomonospora azurea SZMC 14600	PKS/Unknown	0
+BGC0001448	77133	uncultured bacterium	NRPS/Type I	10
+BGC0001449	78579	Thermothelomyces thermophilus	NRPS/Type I; PKS/Iterative type I; other/other	2
+BGC0001450	374132	Penicillium terrestre	terpene/Sesquiterpene; PKS/Unknown	1
+BGC0001451	1074049	Candidatus Burkholderia crenata	NRPS/Type I	8
+BGC0001452	2109332	Streptomyces sp. CS149	PKS/Unknown	0
+BGC0001453	41951	Streptomyces argillaceus	other/other	0
+BGC0001454	41951	Streptomyces argillaceus	other/other	0
+BGC0001455	41951	Streptomyces argillaceus	NRPS/Type I; PKS/Unknown	2
+BGC0001456	41951	Streptomyces argillaceus	terpene/Unknown	0
+BGC0001457	285557	Streptomyces caniferus	NRPS/Type I	0
+BGC0001458	369723	Salinispora tropica CNB-440	other/aminocoumarin	0
+BGC0001459	546365	Amycolatopsis regifaucium	NRPS/Type I	8
+BGC0001460	1284240	Amycolatopsis decaplanina DSM 44594	NRPS/Type I	8
+BGC0001461	208442	Amycolatopsis keratiniphila subsp. nogabecina	NRPS/Type I	7
+BGC0001462	76021	Amycolatopsis coloradensis	NRPS/Type I	7
+BGC0001463	43662	Pseudoalteromonas piscicida	other/other	0
+BGC0001464	1437473	Pseudoalteromonas sp. PS5	other/other	0
+BGC0001465	717774	Marinomonas mediterranea MMB-1	other/other	0
+BGC0001466	28567	Talaromyces wortmannii	PKS/Iterative type I	0
+BGC0001467	1173023	Fischerella sp. PCC 9431	NRPS/Type I; PKS/Type I	4
+BGC0001468	53446	Streptomyces cinnamoneus	other/trna-derived	0
+BGC0001469	1736290	Brevibacillus sp. Leaf182	NRPS/Type I	6
+BGC0001470	1736290	Brevibacillus sp. Leaf182	PKS/Trans-AT type I	20
+BGC0001471	394193	Amycolatopsis saalfeldensis	ribosomal/RiPP	0
+BGC0001472	1337893	Streptomyces bernensis	ribosomal/RiPP	0
+BGC0001473	2116518	Micromonospora arborensis	ribosomal/RiPP	0
+BGC0001474	565073	Streptomyces tateyamensis	ribosomal/RiPP	0
+BGC0001475	341663	Aspergillus terreus NIH2624	terpene/Unknown	0
+BGC0001477	1265399	Streptomyces sp. ID38640	NRPS/Type I; PKS/Type I	18
+BGC0001478	1265399	Streptomyces sp. ID38640	other/other	0
+BGC0001480	1408450	Methylobacter tundripaludum 21/22	other/other	0
+BGC0001481	1279085	Fusarium fujikuroi IMI 58289	terpene/Unknown	0
+BGC0001483	1429103	Streptomyces sp. RM-5-8	other/other	0
+BGC0001484	1676613	Actinomadura sp. ATCC 39365	other/other	0
+BGC0001485	2039464	Actinoplanes tsinanensis	other/other	0
+BGC0001486	629265	Pseudomonas syringae pv. maculicola str. ES4326	ribosomal/RiPP	0
+BGC0001488	746360	Pseudomonas fluorescens WH6	other/other	0
+BGC0001489	180999	Cladonia uncialis subsp. uncialis	PKS/Unknown	0
+BGC0001490	1962685	Hormoscilla spongeliae SP4	other/pbde	0
+BGC0001491	56427	Couchioplanes caeruleus subsp. caeruleus	PKS/Unknown	0
+BGC0001492	1676287	Streptomyces sp. LC-6-2	PKS/Unknown	0
+BGC0001493	67256	Streptomyces achromogenes subsp. achromogenes	ribosomal/RiPP	0
+BGC0001494	1217657	Acinetobacter gyllenbergii CIP 110306	ribosomal/RiPP	0
+BGC0001495	478108	Actinoallomurus fulvus	PKS/Unknown	0
+BGC0001496	909613	Actinokineospora spheciospongiae	ribosomal/RiPP	0
+BGC0001497	1931	Streptomyces sp.	NRPS/Type I	2
+BGC0001498	1427518	Xenorhabdus szentirmaii DSM 16338	other/other	0
+BGC0001499	553	Pantoea ananatis	other/other	0
+BGC0001500	1820605	Actinoallomurus sp. ID145698	PKS/Unknown	0
+BGC0001501	1930928	Fischerella sp. TAU	other/other	0
+BGC0001502	380703	Aeromonas hydrophila subsp. hydrophila ATCC 7966	NRPS/Type I	4
+BGC0001503	37632	Amycolatopsis sp.	PKS/Unknown	0
+BGC0001504	1896961	Amycolatopsis sp. AA4	PKS/Unknown	0
+BGC0001505	1380707	Sphaerospermopsis sp. LEGE 00249	ribosomal/RiPP	0
+BGC0001506	1463884	Streptomyces sp. NRRL S-146	ribosomal/RiPP	0
+BGC0001507	358823	Streptomyces olindensis	ribosomal/RiPP	0
+BGC0001508	5082	Penicillium roqueforti	PKS/Unknown	0
+BGC0001509	294	Pseudomonas fluorescens	NRPS/Type I	11
+BGC0001510	516360	Streptomyces hygrospinosus	other/other	0
+BGC0001511	103721	Actinosynnema pretiosum subsp. pretiosum	PKS/Unknown	0
+BGC0001512	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001513	1883427	Actinobacteria bacterium	PKS/Unknown	0
+BGC0001514	212427	Streptomyces citricolor	other/other	0
+BGC0001515	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	6
+BGC0001516	332952	Aspergillus flavus NRRL3357	NRPS/Type I	0
+BGC0001517	341663	Aspergillus terreus NIH2624	NRPS/Type I	0
+BGC0001518	510516	Aspergillus oryzae RIB40	terpene/Unknown	0
+BGC0001519	1286094	Streptomyces aurantiacus JA 4570	NRPS/Type I; PKS/Unknown	7
+BGC0001520	1423	Bacillus subtilis	PKS/Unknown	0
+BGC0001521	316274	Herpetosiphon aurantiacus DSM 785	NRPS/Type I	0
+BGC0001522	67294	Streptomyces filamentosus	PKS/Unknown	0
+BGC0001523	686293	Streptomyces sp. 211726	PKS/Unknown	0
+BGC0001524	760154	Sulfurospirillum barnesii SES-3	NRPS/Type I; PKS/Unknown	0
+BGC0001525	945782	Synechocystis salina LEGE 06155	other/other	0
+BGC0001526	945781	Synechocystis salina LEGE 06099	other/other	0
+BGC0001527	42742	Gelatoporia subvermispora	other/other	0
+BGC0001528	1979465	Phoma betae	terpene/Sesterterpene	0
+BGC0001529	1894972	Streptomyces sp. RI18	other/other	0
+BGC0001530	53446	Streptomyces cinnamoneus	other/other	0
+BGC0001531	104268	Tenacibaculum mesophilum	other/other	0
+BGC0001532	1465	Brevibacillus laterosporus	NRPS/Type I	14
+BGC0001533	1928	Streptomyces rochei	PKS/Unknown	0
+BGC0001534	67294	Streptomyces filamentosus	other/other	0
+BGC0001535	67294	Streptomyces filamentosus	other/other	0
+BGC0001536	1465	Brevibacillus laterosporus	NRPS/Type I	12
+BGC0001537	1550033	Streptomyces sp. NBRC 110030	PKS/Unknown	0
+BGC0001538	1487711	Streptomyces sp. NTK 937	NRPS/Type I; PKS/Unknown	0
+BGC0001539	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	ribosomal/RiPP	0
+BGC0001540	1981977	Streptomyces zelensis	other/other	0
+BGC0001541	122368	Cercospora beticola	PKS/Unknown	0
+BGC0001542	348901	Cercospora zeina	PKS/Unknown	0
+BGC0001543	158327	Hahella chejuensis	PKS/Unknown	0
+BGC0001544	1392248	Aspergillus campestris IBT 28561	NRPS/Type I; PKS/Unknown	0
+BGC0001545	229533	Fusarium graminearum PH-1	NRPS/Type I	0
+BGC0001546	2039464	Actinoplanes tsinanensis	other/other	0
+BGC0001547	1549217	Aspergillus stellatus	terpene/Unknown	0
+BGC0001548	1971	Streptomyces albulus	ribosomal/RiPP	0
+BGC0001549	1286094	Streptomyces aurantiacus JA 4570	ribosomal/RiPP	0
+BGC0001550	68223	Streptomyces katrae	ribosomal/RiPP	0
+BGC0001551	1907	Streptomyces glaucescens	ribosomal/RiPP	0
+BGC0001552	227882	Streptomyces avermitilis MA-4680 = NBRC 14893	ribosomal/RiPP	0
+BGC0001553	858632	Streptomyces sp. JV178	NRPS/Type I; PKS/Unknown	0
+BGC0001554	269797	Methanosarcina barkeri str. Fusaro	other/other	0
+BGC0001555	475609	Escherichia coli chi7122	ribosomal/RiPP	0
+BGC0001556	1931	Streptomyces sp.	NRPS/Type I; PKS/Unknown	0
+BGC0001557	644132	Paecilomyces divaricatus	PKS/Unknown	0
+BGC0001558	1169155	Streptomyces sp. CNT302	PKS/Unknown	0
+BGC0001559	52	Chondromyces crocatus	ribosomal/RiPP	0
+BGC0001560	1454205	Moorea producens JHB	NRPS/Type I; PKS/Unknown	3
+BGC0001561	146536	Streptomyces curacoi	NRPS/Type I	0
+BGC0001562	146536	Streptomyces curacoi	NRPS/Type I	0
+BGC0001563	318706	Cochliobolus pallescens	NRPS/Type I; PKS/Unknown	0
+BGC0001564	2052836	Cuspidothrix issatschenkoi CHARLIE-1	NRPS/Type I; PKS/Unknown	3
+BGC0001565	37994	Beauveria felina	NRPS/Type I	11
+BGC0001566	379530	Cylindrospermum licheniforme UTEX B 2014	PKS/Unknown	0
+BGC0001567	1915	Streptomyces lincolnensis	NRPS/Type I	5
+BGC0001568	861528	Streptomyces sp. SCSIO 1666	PKS/Unknown	0
+BGC0001569	316284	Streptomyces noursei ATCC 11455	NRPS/Type I	6
+BGC0001570	1971	Streptomyces albulus	NRPS/Type I	3
+BGC0001571	1897413	Nodulisporium sp.	terpene/Unknown	0
+BGC0001572	549	Pantoea agglomerans	other/other	0
+BGC0001573	83212	Claviceps africana	other/other	0
+BGC0001574	66431	Streptomyces thioluteus	NRPS/Type I	0
+BGC0001575	457412	Ruminococcus sp. 5_1_39BFAA	NRPS/Type I	3
+BGC0001576	1216	Prochloron didemni	ribosomal/RiPP	0
+BGC0001577	1216	Prochloron didemni	ribosomal/RiPP	0
+BGC0001578	441959	Talaromyces stipitatus ATCC 10500	PKS/Unknown	0
+BGC0001579	53446	Streptomyces cinnamoneus	ribosomal/RiPP	0
+BGC0001580	67265	Kitasatospora aburaviensis	PKS/Unknown	0
+BGC0001581	255848	Streptomyces aizunensis	PKS/Unknown	0
+BGC0001582	1562372	Nonomuraea sp. MJM5123	NRPS/Type I	13
+BGC0001584	1703935	Streptomyces sp. CB02366	PKS/Unknown	0
+BGC0001585	150374	Escovopsis weberi	other/other	0
+BGC0001586	316	Pseudomonas stutzeri	saccharide	0
+BGC0001587	227882	Streptomyces avermitilis MA-4680 = NBRC 14893	other/other	0
+BGC0001588	884204	Burkholderia pseudomallei 1026b	saccharide	0
+BGC0001589	216591	Burkholderia cenocepacia J2315	saccharide	0
+BGC0001590	1958824	Streptomyces sp. KY5	PKS/Type II aromatic	0
+BGC0001591	1091571	uncultured bacterium CSLC2	other/other	0
+BGC0001592	1535768	Streptomyces lunaelactis	other/other	0
+BGC0001593	1977088	Streptomyces ficellus	NRPS/Type I	0
+BGC0001594	83542	Fischerella muscicola UTEX 1829	other/other	0
+BGC0001595	1930929	Fischerella sp. SAG 46.79	other/other	0
+BGC0001596	1888	Streptomyces albus	PKS/Type II aromatic	0
+BGC0001597	1752060	Actinomadura fulva subsp. indica	PKS/Unknown	0
+BGC0001600	5518	Fusarium graminearum	PKS/Unknown	0
+BGC0001601	1596	Lactobacillus gasseri	ribosomal/RiPP	0
+BGC0001602	1596	Lactobacillus gasseri	ribosomal/RiPP	0
+BGC0001603	1877	Micromonospora echinospora	saccharide	0
+BGC0001604	5127	Fusarium fujikuroi	terpene/Unknown	0
+BGC0001605	394	Sinorhizobium fredii NGR234	terpene/Unknown	0
+BGC0001606	1279085	Fusarium fujikuroi IMI 58289	PKS/Unknown	0
+BGC0001607	1476877	Streptomyces sp. NRRL B-1347	other/other	0
+BGC0001608	413882	[Polyangium] brachysporum	NRPS/Type I	12
+BGC0001609	413071	Trichoderma virens Gv29-8	NRPS/Type I	0
+BGC0001610	387850	Streptomyces ahygroscopicus subsp. wuzhouensis	other/other	0
+BGC0001611	1703943	Streptomyces sp. CB01883	PKS/Type I	0
+BGC0001612	230521	Fischerella ambigua UTEX 1903	other/other	0
+BGC0001613	1888172	Trichoderma hypoxylon	terpene/Unknown	0
+BGC0001615	1885250	Heteroscytonema crispum UCFS10	NRPS/Type I	0
+BGC0001616	34381	Aspergillus japonicus	NRPS/Type I; PKS/Unknown	0
+BGC0001617	721885	Stereum hirsutum FP-91666 SS1	terpene/Unknown	0
+BGC0001618	1284	Staphylococcus hyicus	ribosomal/RiPP	0
+BGC0001619	1582798	Streptomyces sp. WAC2288	PKS/Unknown	0
+BGC0001620	1893	Streptomyces atratus	NRPS/Type I; PKS/Unknown	7
+BGC0001621	332952	Aspergillus flavus NRRL3357	NRPS/Type I	2
+BGC0001622	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001623	1670457	Streptomyces sp. MSC090213JE08	NRPS/Type I; PKS/Unknown	6
+BGC0001624	393283	Pestalotiopsis fici	other/other	0
+BGC0001625	1703943	Streptomyces sp. CB01883	PKS/Unknown	0
+BGC0001626	1283841	Stachybotrys chlorohalonata IBT 40285	PKS/Unknown	0
+BGC0001627	83332	Mycobacterium tuberculosis H37Rv	NRPS/Type I	3
+BGC0001628	1962669	Kibdelosporangium sp. AK-AA56	NRPS/Type I	7
+BGC0001629	2056244	Pseudomonas sp. QS1027	NRPS/Type I	19
+BGC0001630	312019	uncultured Candidatus Entotheonella sp.	NRPS/Type I; PKS/Unknown	5
+BGC0001631	449440	Microcystis aeruginosa NIES-87	NRPS/Type I; PKS/Unknown	5
+BGC0001632	449441	Microcystis aeruginosa NIES-88	ribosomal/RiPP	0
+BGC0001633	1223523	Streptomyces mobaraensis NBRC 13819 = DSM 40847	other/other	0
+BGC0001634	1463870	Streptomyces sp. NRRL F-5702	ribosomal/RiPP	0
+BGC0001635	1909395	Nonomuraea sp. ATCC 55076	NRPS/Type I; PKS/Unknown	6
+BGC0001636	95742	Curvularia clavata	NRPS/Type I	0
+BGC0001637	571	Klebsiella oxytoca	NRPS/Type I	0
+BGC0001638	574	Klebsiella pneumoniae subsp. ozaenae	ribosomal/RiPP	0
+BGC0001639	573	Klebsiella pneumoniae	ribosomal/RiPP	0
+BGC0001640	1275	Kocuria rosea	ribosomal/RiPP	0
+BGC0001641	243265	Photorhabdus laumondii subsp. laumondii TTO1	NRPS/Type I	15
+BGC0001642	1279085	Fusarium fujikuroi IMI 58289	terpene/Unknown	0
+BGC0001643	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001644	1445510	Gynuella sunshinyii YC6258	PKS/Unknown	0
+BGC0001645	1463881	Streptomyces sp. NRRL S-118	ribosomal/RiPP	0
+BGC0001647	1857892	Streptomyces sp. MP131-18	PKS/Unknown	0
+BGC0001648	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001649	1914	Streptomyces lavendulae	PKS/Unknown	0
+BGC0001650	69	Lysobacter enzymogenes	NRPS/Type I	3
+BGC0001651	203275	Tannerella forsythia 92A2	other/other	0
+BGC0001652	563922	Streptomyces sp. ICBB 8177	NRPS/Type I	0
+BGC0001653	718014	Microbispora sp. GMKU363	PKS/Unknown	0
+BGC0001654	226186	Bacteroides thetaiotaomicron VPI-5482	saccharide	0
+BGC0001655	1245473	Nocardiopsis alba DSM 43377	ribosomal/RiPP	0
+BGC0001656	671071	Planktothrix paucivesiculata PCC 9631	PKS/Unknown	0
+BGC0001657	1809648	Lysobacter sp. RH2180-5	NRPS/Type I	12
+BGC0001658	1825094	Amycolatopsis sp. M39	PKS/Unknown	0
+BGC0001659	61235	Fusarium equiseti	terpene/Unknown	0
+BGC0001660	531310	Marinactinospora thermotolerans	ribosomal/RiPP	0
+BGC0001661	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001662	58352	Kitasatospora mediocidica	PKS/Unknown	0
+BGC0001663	1929948	Nostoc sp. UIC 10110	PKS/Unknown	0
+BGC0001665	216594	Mycobacterium marinum M	PKS/Unknown	0
+BGC0001666	1245497	Micromonospora sp. HK160111	PKS/Unknown	0
+BGC0001667	548826	Fischerella sp. CENA161	NRPS/Type I; PKS/Unknown	6
+BGC0001668	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	1
+BGC0001670	1961	Streptomyces cinnamonensis	PKS/Unknown	0
+BGC0001671	358	Agrobacterium tumefaciens	NRPS/Type I	0
+BGC0001672	1937528	[Flexibacter] sp. ATCC 35103	NRPS/Type I	0
+BGC0001673	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	ribosomal/RiPP	0
+BGC0001674	68239	Streptomyces mirabilis	ribosomal/RiPP	0
+BGC0001675	1943	Streptomyces griseoruber	PKS/Unknown	0
+BGC0001676	1454112	Streptomyces sp. FXJ1.235	other/other	0
+BGC0001677	5082	Penicillium roqueforti	PKS/Unknown	0
+BGC0001679	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	0
+BGC0001680	709797	Bradyrhizobiaceae bacterium SG-6C	other/other	0
+BGC0001681	862962	Bacteroides fragilis 638R	other/other	0
+BGC0001682	557722	Pseudomonas aeruginosa LESB58	other/other	0
+BGC0001683	665959	Bacillus sp. 2_A_57_CT2	other/other	0
+BGC0001684	244366	Klebsiella variicola	other/other	0
+BGC0001685	883121	Raoultella ornithinolytica 10-5246	other/other	0
+BGC0001687	1091567	uncultured bacterium CSL12	other/other	0
+BGC0001688	1091571	uncultured bacterium CSLC2	other/other	0
+BGC0001689	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001690	553510	Streptomyces gilvosporeus	PKS/Unknown	0
+BGC0001691	1053259	Thelonectria discophora	other/other	0
+BGC0001692	406817	Xenorhabdus nematophila ATCC 19061	NRPS/Type I	3
+BGC0001693	1877	Micromonospora echinospora	PKS/Unknown	0
+BGC0001694	188770	Streptomyces koyangensis	PKS/Unknown	0
+BGC0001695	1653203	Streptomyces conglobatus	NRPS/Type I	2
+BGC0001696	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0001697	367110	Neurospora crassa OR74A	PKS/Unknown	0
+BGC0001698	290110	Xenorhabdus budapestensis	NRPS/Type I	0
+BGC0001699	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	4
+BGC0001700	2070498	Streptomyces sp. IMB7-145	PKS/Unknown	0
+BGC0001701	40520	Blautia obeum	ribosomal/RiPP	0
+BGC0001702	103733	Saccharothrix syringae	NRPS/Type I; PKS/Unknown	0
+BGC0001703	1570104	Nostoc sp. CCAP 1453/38	other/other	0
+BGC0001704	1966654	Nodularia sp. HBU26	other/other	0
+BGC0001705	1869241	Nostoc sp. CENA543	NRPS/Type I; PKS/Unknown	4
+BGC0001706	1243767	Hypoxylon pulicicidum	terpene/Unknown	0
+BGC0001707	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0001708	1392255	Aspergillus novofumigatus IBT 16806	PKS/Unknown; terpene/Unknown	0
+BGC0001709	1971	Streptomyces albulus	PKS/Unknown	0
+BGC0001710	294	Pseudomonas fluorescens	NRPS/Type I	2
+BGC0001711	60550	Burkholderia pyrrocinia	NRPS/Type I; PKS/Unknown	6
+BGC0001712	1392250	Aspergillus steynii IBT 23096	other/other	0
+BGC0001713	529	Ochrobactrum anthropi	other/other	0
+BGC0001714	1238180	Amycolatopsis azurea DSM 43854	PKS/Type I	0
+BGC0001715	1397	Bacillus circulans	NRPS/Type I	8
+BGC0001716	1437823	Xenorhabdus nematophila AN6/1	NRPS/Type I	9
+BGC0001717	69488	Penicillium simplicissimum	NRPS/Type I	1
+BGC0001718	690307	Aspergillus aculeatus ATCC 16872	NRPS/Type I	1
+BGC0001719	47716	Streptomyces olivaceus	PKS/Unknown	0
+BGC0001720	655819	Beauveria bassiana ARSEF 2860	PKS/Unknown	0
+BGC0001721	292	Burkholderia cepacia	NRPS/Type I	0
+BGC0001722	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0001723	1890	Streptomyces antibioticus	PKS/Unknown	0
+BGC0001724	933388	Penicillium oxalicum 114-2	NRPS/Type I; PKS/Unknown	1
+BGC0001725	1404	Bacillus megaterium	other/other	0
+BGC0001726	68249	Streptomyces pactum	NRPS/Type I; PKS/Unknown	1
+BGC0001727	349520	Paenibacillus polymyxa E681	ribosomal/RiPP	0
+BGC0001728	349520	Paenibacillus polymyxa E681	NRPS/Type I; PKS/Unknown	7
+BGC0001729	104259	Penicillium brasilianum	PKS/Unknown; terpene/Unknown	0
+BGC0001731	285551	Streptomyces paulus	other/other	0
+BGC0001732	1484062	Streptomyces sp. YN86	other/other	0
+BGC0001733	118163	Pleurocapsa sp. PCC 7327	ribosomal/RiPP	0
+BGC0001734	5065	Aspergillus sp.	NRPS/Type I	0
+BGC0001735	1890	Streptomyces antibioticus	other/other	0
+BGC0001736	243265	Photorhabdus laumondii subsp. laumondii TTO1	NRPS/Type I	0
+BGC0001737	184914	Corallococcus coralloides	NRPS/Type I; PKS/Unknown	0
+BGC0001738	1756125	Pyrenochaetopsis sp.	NRPS/Type I; PKS/Unknown	0
+BGC0001739	1463861	Streptomyces sp. NRRL F-525	other/other	0
+BGC0001740	33903	Streptomyces avermitilis	NRPS/Type I; PKS/Unknown	4
+BGC0001741	1986016	Phyllosticta cirsii	NRPS/Type I; PKS/Unknown	0
+BGC0001742	371632	Candidatus Streptomyces philanthi bv. triangulum	PKS/Unknown	0
+BGC0001743	1590	Lactobacillus plantarum	ribosomal/RiPP	0
+BGC0001745	118161	Pleurocapsa sp. PCC 7319	ribosomal/RiPP	0
+BGC0001746	457429	Streptomyces pristinaespiralis ATCC 25486	terpene/Unknown	0
+BGC0001747	28112	Tannerella forsythia	other/other	0
+BGC0001748	1869241	Nostoc sp. CENA543	NRPS/Type I; PKS/Unknown	3
+BGC0001749	242507	Pyricularia oryzae 70-15	PKS/Unknown	0
+BGC0001750	889268	Nannocystis pusilla	NRPS/Type I; PKS/Unknown	2
+BGC0001751	2012863	Pyxidicoccus sp. MCy9557	NRPS/Type I; PKS/Unknown	0
+BGC0001752	1488406	Streptomyces sp. MBT76	NRPS/Type I	6
+BGC0001753	66858	Streptomyces globisporus subsp. globisporus	ribosomal/RiPP	0
+BGC0001754	267608	Ralstonia solanacearum GMI1000	NRPS/Type I; PKS/Unknown	9
+BGC0001755	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001756	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0001757	406817	Xenorhabdus nematophila ATCC 19061	other/other	0
+BGC0001758	882378	Paraburkholderia rhizoxinica HKI 454	NRPS/Type I	7
+BGC0001759	37632	Amycolatopsis sp.	PKS/Unknown	0
+BGC0001760	1265868	Streptomyces rimosus subsp. rimosus ATCC 10970	NRPS/Type I	4
+BGC0001761	56	Sorangium cellulosum	PKS/Unknown	0
+BGC0001762	1912612	Streptomyces sp. KIB-H033	other/other	0
+BGC0001763	1893	Streptomyces atratus	NRPS/Type I; PKS/Unknown	7
+BGC0001764	1898652	Streptomyces sp. SoC090715LN-17	NRPS/Type I	1
+BGC0001765	358	Agrobacterium tumefaciens	saccharide	0
+BGC0001766	1169156	Streptomyces sp. CNB091	NRPS/Type I	0
+BGC0001767	1169181	Salinispora pacifica CNY331	NRPS/Type I	4
+BGC0001768	660122	[Nectria] haematococca mpVI 77-13-4	NRPS/Type I	5
+BGC0001769	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0001770	1849710	Streptomyces sp. SD85	PKS/Unknown	0
+BGC0001771	1957	Streptomyces sclerotialus	NRPS/Type I	1
+BGC0001772	2055235	Anabaena sp. UHCC 0451	PKS/Unknown	0
+BGC0001773	1690815	Pseudonocardia sp. HH130630-07	PKS/Unknown	0
+BGC0001774	68197	Streptomyces fimbriatus	other/other	0
+BGC0001775	1293529	Cordana terrestris	terpene/Unknown	0
+BGC0001776	5079	Penicillium janthinellum	terpene/Unknown	0
+BGC0001778	68268	Streptomyces showdoensis	other/other	0
+BGC0001779	40318	Streptomyces nodosus	ribosomal/RiPP	0
+BGC0001780	2002978	Herpetosiphon sp. B060	NRPS/Type I	4
+BGC0001781	161355	Planomonospora sphaerica	ribosomal/RiPP	0
+BGC0001782	2878388	Streptomyces sp. SCSIO 03032	other/other	0
+BGC0001783	1888	Streptomyces flocculus	other/other	0
+BGC0001784	73044	Streptomyces seoulensis	PKS/Unknown	0
+BGC0001785	68270	Streptomyces spectabilis	PKS/Unknown	0
+BGC0001786	48936	Novosphingobium subterraneum	ribosomal/RiPP	0
+BGC0001787	1307	Streptococcus suis	ribosomal/RiPP	0
+BGC0001788	1307	Streptococcus suis	ribosomal/RiPP	0
+BGC0001789	1307	Streptococcus suis	ribosomal/RiPP	0
+BGC0001790	1912599	Pseudomonas acidophila	NRPS/Type I	3
+BGC0001791	1445510	Gynuella sunshinyii YC6258	NRPS/Type I	3
+BGC0001792	1886	Streptomyces albidoflavus	NRPS/Type I	18
+BGC0001793	1963369	Chaetothyriaceae sp.	NRPS/Type I; PKS/Unknown	1
+BGC0001794	570715	Alternaria oxytropis	NRPS/Type I; PKS/Unknown	1
+BGC0001795	2055236	Nostoc sp. UHCC 0450	PKS/Unknown	0
+BGC0001796	1121121	Brevibacillus laterosporus DSM 25	NRPS/Type I	5
+BGC0001797	1892	Streptomyces anulatus	ribosomal/RiPP	0
+BGC0001798	1931	Streptomyces sp.	PKS/Type I	0
+BGC0001799	3469	Papaver somniferum	other/other	0
+BGC0001800	1652106	Candidatus Entotheonella serta	NRPS/Type I; PKS/Unknown	5
+BGC0001801	953739	Streptomyces venezuelae ATCC 10712	NRPS/Type I	3
+BGC0001802	1428626	Streptomyces malaysiense	ribosomal/RiPP	0
+BGC0001803	67338	Streptomyces olivoviridis	ribosomal/RiPP	0
+BGC0001804	1703937	Streptomyces sp. CB03234	PKS/Unknown	0
+BGC0001805	571	Klebsiella oxytoca	NRPS/Type I	2
+BGC0001806	29442	Pseudomonas tolaasii	NRPS/Type I	18
+BGC0001807	68249	Streptomyces pactum	NRPS/Type I; PKS/Unknown	6
+BGC0001808	42236	Streptomyces diastatochromogenes	other/other	0
+BGC0001809	541229	Bacillus thuringiensis serovar chinensis CT-43	other/other	0
+BGC0001810	338584	Polymorphospora rubra	PKS/Unknown	0
+BGC0001811	282267	Fusarium asiaticum	terpene/Unknown	0
+BGC0001812	2008351	Micromonospora chalcea subsp. izumensis	PKS/Unknown	0
+BGC0001813	1463930	Streptomyces sp. NRRL WC-3703	NRPS/Type I	4
+BGC0001814	2052824	Streptomyces sp. KCB13F003	NRPS/Type I	6
+BGC0001815	1048205	Streptomyces uncialis	PKS/Unknown	0
+BGC0001816	1955450	Shuttle vector AtFAC9J20	NRPS/Type I; PKS/Unknown	2
+BGC0001817	1582798	Streptomyces sp. WAC2288	other/other	0
+BGC0001818	1213862	Streptomyces sp. SANK 60404	NRPS/Type I	2
+BGC0001819	54571	Streptomyces venezuelae	PKS/Unknown	0
+BGC0001820	1955101	Gliocladium sp.	NRPS/Type I	0
+BGC0001821	1955101	Gliocladium sp.	NRPS/Type I	0
+BGC0001822	1965334	Cystobacter sp.	NRPS/Type I	8
+BGC0001823	2020327	Streptomyces sp. CB02120-2	NRPS/Type I; PKS/Unknown	2
+BGC0001824	40578	Xenorhabdus beddingii	NRPS/Type I	3
+BGC0001825	1437823	Xenorhabdus nematophila AN6/1	NRPS/Type I	4
+BGC0001826	1851571	Xenorhabdus sp. KJ12.1	NRPS/Type I	0
+BGC0001827	2203296	Sarocladium sp. 'schorii'	PKS/Unknown	0
+BGC0001828	1911	Streptomyces griseus	PKS/Unknown	0
+BGC0001830	351187	Salinispora pacifica	PKS/Unknown	0
+BGC0001831	246197	Myxococcus xanthus DK 1622	PKS/Unknown	0
+BGC0001833	28095	Burkholderia gladioli	NRPS/Type I	4
+BGC0001834	764904	Cystobacter sp. SBCb004	NRPS/Type I	8
+BGC0001835	1445510	Gynuella sunshinyii YC6258	PKS/Unknown	0
+BGC0001836	1445510	Gynuella sunshinyii YC6258	PKS/Trans-AT type I	0
+BGC0001837	102129	Leptolyngbya sp. PCC 7375	PKS/Type I	0
+BGC0001838	303	Pseudomonas putida	NRPS/Type I	7
+BGC0001839	1662659	Aspergillus sp. Z5	terpene/Hemiterpene	0
+BGC0001840	1463899	Streptomyces sp. NRRL S-325	NRPS/Type I; PKS/Unknown	0
+BGC0001841	330084	Amycolatopsis jejuensis	NRPS/Type I; PKS/Unknown	0
+BGC0001842	205922	Pseudomonas fluorescens Pf0-1	NRPS/Type I	11
+BGC0001843	2487928	Paenibacillus sp. M-152	NRPS/Type I	0
+BGC0001844	882378	Paraburkholderia rhizoxinica HKI 454	NRPS/Type I	6
+BGC0001845	2305222	Streptomyces sp. CBMAI 2042	other/aminocoumarin; PKS/Unknown; NRPS/Type I	6
+BGC0001846	2305222	Streptomyces sp. CBMAI 2042	saccharide/hybrid/tailoring; NRPS/Type I	4
+BGC0001847	554	Pectobacterium carotovorum	other/other	0
+BGC0001848	2201999	Micromonospora sp. B006	other/other	0
+BGC0001849	67373	Streptomyces varsoviensis	ribosomal/unmodified	0
+BGC0001850	1510026	Streptomyces sp. F001	other/shikimate-derived	0
+BGC0001851	285574	Streptomyces erythrochromogenes	PKS/Type II aromatic	0
+BGC0001852	1463904	Streptomyces sp. NRRL S-378	PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0001853	41951	Streptomyces argillaceus	NRPS/Type I; PKS/Type I	10
+BGC0001854	5544	Trichoderma harzianum	PKS/Iterative type I	0
+BGC0001855	1192023	Aquimarina sp. Aq349	PKS/Unknown	0
+BGC0001856	285557	Streptomyces caniferus	PKS/Type I	23
+BGC0001857	209559	Aspergillus sp. CLMG-2019a	other/other; NRPS/Type I; PKS/Iterative type I	1
+BGC0001858	321614	Parastagonospora nodorum SN15	PKS/Unknown	0
+BGC0001859	317	Pseudomonas syringae	other/phosphonate	0
+BGC0001860	469371	Thermobispora bispora DSM 43833	ribosomal/RiPP	0
+BGC0001861	1053176	Bacillus cereus BAG2O-1	ribosomal/RiPP	0
+BGC0001862	33936	Aeribacillus pallidus	ribosomal/RiPP	0
+BGC0001863	1405	Bacillus mycoides	ribosomal/RiPP; terpene/Unknown	0
+BGC0001864	879089	Listeria monocytogenes SLCC2540	ribosomal/RiPP	0
+BGC0001865	321614	Parastagonospora nodorum SN15	PKS/Iterative type I	0
+BGC0001866	264951	Byssochlamys spectabilis	PKS/Unknown	0
+BGC0001867	74547	Prochlorococcus marinus str. MIT 9313	ribosomal/RiPP	0
+BGC0001868	1427518	Xenorhabdus szentirmaii DSM 16338	other/phenazine	0
+BGC0001869	1427518	Xenorhabdus szentirmaii DSM 16338	other/phenazine; NRPS/Type I	1
+BGC0001870	290110	Xenorhabdus budapestensis	other/other	0
+BGC0001871	208964	Pseudomonas aeruginosa PAO1	NRPS/Type I	0
+BGC0001872	406818	Xenorhabdus bovienii SS-2004	PKS/Unknown	0
+BGC0001873	1427518	Xenorhabdus szentirmaii DSM 16338	NRPS/Type I	2
+BGC0001874	5059	Aspergillus flavus	NRPS/Type I; PKS/Unknown	1
+BGC0001875	12908	Nocardia arthritidis AUSMDU00012717 Unclassified.	PKS/Type I	0
+BGC0001876	1283305	Thalassospira sp. CNJ-328	NRPS/Type I	0
+BGC0001877	2601673	Streptomyces sp. ISID311	PKS/Unknown	0
+BGC0001878	1476877	Streptomyces sp. NRRL B-1347	NRPS/Type I; PKS/Unknown	0
+BGC0001879	294	Pseudomonas fluorescens	other/other	0
+BGC0001880	2304196	Scytonema sp. UIC 10036	ribosomal/RiPP	0
+BGC0001881	148305	Pyricularia grisea	NRPS/Type I; PKS/Iterative type I	2
+BGC0001882	500485	Penicillium rubens Wisconsin 54-1255	PKS/Unknown	0
+BGC0001883	1563115	Symbiodinium sp. clade A Y106	other/other	0
+BGC0001884	1174528	Fischerella sp. PCC 9339	NRPS/Type I; PKS/Unknown	1
+BGC0001885	1463850	Streptomyces sp. NRRL F-4335	NRPS/Type I; PKS/Unknown	3
+BGC0001886	1111077	Claviceps purpurea 20.1	PKS/Unknown	0
+BGC0001887	527030	Bacillus thuringiensis serovar huazhongensis BGSC 4BD1	ribosomal/RiPP	0
+BGC0001888	237631	Ustilago maydis 521	other/other	0
+BGC0001889	269800	Thermobifida fusca YX	ribosomal/RiPP	0
+BGC0001890	1224742	Vibrio campbellii ATCC BAA-1116	NRPS/Type I	2
+BGC0001891	394503	Ruminiclostridium cellulolyticum H10	other/other	0
+BGC0001893	332648	Botrytis cinerea B05.10	terpene/Sesquiterpene	0
+BGC0001894	1590	Lactobacillus plantarum	saccharide	0
+BGC0001895	2083284	Streptomyces sp. CB09001	PKS/Unknown	0
+BGC0001896	66425	Streptomyces luteoverticillatus	other/other	0
+BGC0001897	396596	Burkholderia ambifaria IOP40-10	PKS/Unknown	0
+BGC0001898	58346	Streptomyces platensis	terpene/Unknown	0
+BGC0001899	985895	Leptosphaeria maculans JN3	PKS/Unknown	0
+BGC0001900	1055524	Burkholderia cenocepacia H111	NRPS/Type I	1
+BGC0001901	5544	Trichoderma harzianum	PKS/Unknown	0
+BGC0001902	83456	Myxococcus virescens	NRPS/Type I; PKS/Unknown	1
+BGC0001903	1400207	Streptomyces sp. MA37	other/other	0
+BGC0001904	47874	Micromonospora rosaria	PKS/Type II aromatic	0
+BGC0001905	78355	Streptomyces somaliensis	PKS/Unknown	0
+BGC0001906	1169046	Daldinia eschscholzii IFB-TL01	PKS/Unknown	0
+BGC0001907	1169046	Daldinia eschscholzii IFB-TL01	PKS/Unknown	0
+BGC0001908	1849710	Streptomyces sp. SD85	PKS/Unknown	0
+BGC0001909	41251	Strobilurus tenacellus	PKS/Unknown	0
+BGC0001910	1470456	Streptomyces cyslabdanicus	terpene/Diterpene	0
+BGC0001911	1892	Streptomyces anulatus	terpene/Unknown	0
+BGC0001912	1213862	Streptomyces sp. SANK 60404	NRPS/Type I	2
+BGC0001913	1729595	fungal sp. ATCC 74256	PKS/Unknown	0
+BGC0001914	1894972	Streptomyces sp. RI18	other/other	0
+BGC0001915	1979465	Phoma betae	terpene/Unknown	0
+BGC0001916	1914	Streptomyces lavendulae	PKS/Unknown	0
+BGC0001917	1920	Streptomyces nigrescens	PKS/Unknown	0
+BGC0001918	1931	Streptomyces sp.	NRPS/Type I; PKS/Unknown	2
+BGC0001919	67339	Streptomyces orinoci	NRPS/Type I; PKS/Unknown	2
+BGC0001920	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0001921	1931	Streptomyces sp.	other/other	0
+BGC0001922	1898658	Streptomyces sp. SoC090715LN-16	PKS/Unknown	0
+BGC0001923	749675	Acremonium egyptiacum	terpene/Unknown; PKS/Unknown	0
+BGC0001924	749675	Acremonium egyptiacum	terpene/Unknown	0
+BGC0001925	1931	Streptomyces sp.	other/other	0
+BGC0001926	198730	Talaromyces verruculosus	PKS/Unknown	0
+BGC0001927	1931	Streptomyces sp.	other/other	0
+BGC0001928	1400207	Streptomyces sp. MA37	other/other	0
+BGC0001929	1345	Streptococcus ferus	ribosomal/RiPP	0
+BGC0001930	33936	Aeribacillus pallidus	ribosomal/RiPP	0
+BGC0001931	12908	unidentified unclassified sequences.	PKS/Unknown	0
+BGC0001932	58352	Kitasatospora mediocidica	PKS/Unknown	0
+BGC0001933	1380707	Sphaerospermopsis sp. LEGE 00249	ribosomal/RiPP	0
+BGC0001935	66883	Streptomyces cyaneofuscatus	other/other	0
+BGC0001936	1243767	Hypoxylon pulicicidum	terpene/Unknown	0
+BGC0001937	47759	Streptomyces tubercidicus	other/other	0
+BGC0001938	1652106	Candidatus Entotheonella serta	PKS/Type III	0
+BGC0001939	73044	Streptomyces seoulensis	PKS/Unknown	0
+BGC0001940	394095	Pyxidicoccus fallax	PKS/Unknown	0
+BGC0001941	33	Myxococcus fulvus	PKS/Type I	0
+BGC0001942	92743	Streptomyces rimosus subsp. paromomycinus	NRPS/Type I; PKS/Unknown	3
+BGC0001943	1965334	Cystobacter sp.	NRPS/Type I	8
+BGC0001944	47486	Streptosporangium sp.	PKS/Unknown	0
+BGC0001945	1929279	Myxococcus sp.	NRPS/Type I	4
+BGC0001946	28095	Burkholderia gladioli	NRPS/Type I; PKS/Unknown	2
+BGC0001947	470	Acinetobacter baumannii	saccharide	0
+BGC0001948	1931	Streptomyces sp.	other/other	0
+BGC0001950	1382638	Cylindrospermum moravicum CCALA 993	NRPS/Type I	9
+BGC0001951	1382619	Cylindrospermum alatosporum CCALA 994	NRPS/Type I	9
+BGC0001952	2303153	Anabaena minutissima UTEX B 1613	NRPS/Type I	9
+BGC0001953	2303154	Anabaena sp. UHCC-0399	NRPS/Type I	8
+BGC0001954	28567	Talaromyces wortmannii	NRPS/Type I; PKS/Unknown	0
+BGC0001955	129921	Amycolatopsis keratiniphila NRRL B24117	saccharide; NRPS/Type I	8
+BGC0001956	285483	Streptomyces miharaensis	PKS/Unknown	0
+BGC0001957	2586640	Streptomyces novoguineensis	PKS/Unknown	0
+BGC0001958	2586640	Streptomyces novoguineensis	other/other	0
+BGC0001959	66424	Streptomyces hiroshimensis	other/other	0
+BGC0001960	66424	Streptomyces hiroshimensis	PKS/Unknown	0
+BGC0001961	1931	Streptomyces sp.	NRPS/Type I	4
+BGC0001962	1297573	Cyanobium sp. LEGE 06113	PKS/Unknown	0
+BGC0001963	1962977	Catenulispora sp.	PKS/Type I	0
+BGC0001964	1934914	Cystobacterineae bacterium	PKS/Unknown	0
+BGC0001965	337066	Streptomyces albus subsp. chlorinus	other/other	0
+BGC0001966	1707701	Phoma sp.	NRPS/Type I; PKS/Iterative type I	8
+BGC0001967	67305	Streptomyces hawaiiensis	NRPS/Type I; PKS/Unknown	6
+BGC0001968	77133	uncultured bacterium	NRPS/Type I	13
+BGC0001969	28567	Talaromyces wortmannii	terpene/Unknown	0
+BGC0001970	1458930	Okeania hirsuta	NRPS/Type I; PKS/Unknown	1
+BGC0001971	1458930	Okeania hirsuta	NRPS/Type I; PKS/Unknown	1
+BGC0001972	66424	Streptomyces hiroshimensis	other/other	0
+BGC0001973	66424	Streptomyces hiroshimensis	other/other	0
+BGC0001974	945030	Digenea simplex	other/other	0
+BGC0001975	1893	Streptomyces atratus	NRPS/Type I	10
+BGC0001976	1707701	Phoma sp.	terpene/Unknown	0
+BGC0001977	1707701	Phoma sp.	other/other	0
+BGC0001978	209559	Aspergillus sp. CLMG-2019a	NRPS/Type I; PKS/Unknown	1
+BGC0001979	67376	Streptomyces vinaceusdrappus	PKS/Unknown	0
+BGC0001980	306	Pseudomonas sp.	NRPS/Type I	11
+BGC0001982	148305	Pyricularia grisea	NRPS/Type I; PKS/Unknown	0
+BGC0001983	1894	Kitasatospora aureofaciens	other/other	0
+BGC0001984	1931	Streptomyces sp.	NRPS/Type I	12
+BGC0001985	67283	Streptomyces candidus	other/other	0
+BGC0001986	68185	Streptomyces chrestomyceticus	other/other	0
+BGC0001987	198620	Pseudomonas koreensis	PKS/Unknown	0
+BGC0001988	1392255	Aspergillus novofumigatus IBT 16806	PKS/Unknown	0
+BGC0001989	28985	Kluyveromyces lactis	other/other	0
+BGC0001991	272630	Methylorubrum extorquens AM1	PKS/Unknown	0
+BGC0001992	665029	Erwinia amylovora CFBP1430	other/other	0
+BGC0001993	349520	Paenibacillus polymyxa E681	NRPS/Type I	7
+BGC0001994	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	other/other	0
+BGC0001995	510516	Aspergillus oryzae RIB40	terpene/Unknown	0
+BGC0001996	510516	Aspergillus oryzae RIB40	other/other	0
+BGC0001997	4097	Nicotiana tabacum	terpene/Unknown	0
+BGC0001998	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0001999	396598	Paraburkholderia graminis C4D1M	NRPS/Type I	6
+BGC0002000	1286094	Streptomyces aurantiacus JA 4570	PKS/Unknown	0
+BGC0002001	1328314	Azotobacter chroococcum NCIMB 8003	NRPS/Type I; PKS/Unknown	5
+BGC0002002	47917	Serratia fonticola	NRPS/Type I	0
+BGC0002003	413882	[Polyangium] brachysporum	NRPS/Type I	12
+BGC0002004	595536	Methylosinus trichosporium OB3b	ribosomal/RiPP	0
+BGC0002005	64187	Xanthomonas oryzae pv. oryzae	ribosomal/RiPP	0
+BGC0002006	1888	Streptomyces albus	ribosomal/RiPP	0
+BGC0002007	208445	Amycolatopsis tolypomycina	terpene/Unknown	0
+BGC0002008	351671	Xenorhabdus doucetiae	other/other	0
+BGC0002009	208444	Amycolatopsis vancoresmycina	PKS/Unknown	0
+BGC0002010	1169156	Streptomyces sp. CNB091	NRPS/Type I; PKS/Unknown	2
+BGC0002011	1125972	Amycolatopsis alba DSM 44262	PKS/Unknown	0
+BGC0002012	1283301	Streptomyces afghaniensis 772	PKS/Unknown	0
+BGC0002013	146536	Streptomyces curacoi	ribosomal/RiPP	0
+BGC0002014	1592326	Actinobacteria bacterium OK006	NRPS/Type I; PKS/Unknown	5
+BGC0002015	1904044	Streptomyces sp. ZS0098	ribosomal/RiPP	0
+BGC0002016	2093747	Streptomyces sp. QL37	PKS/Unknown	0
+BGC0002017	570268	Nocardiopsis potens DSM 45234	NRPS/Type I	0
+BGC0002018	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	other/other	0
+BGC0002019	1703937	Streptomyces sp. CB03234	terpene/Unknown	0
+BGC0002020	243265	Photorhabdus laumondii subsp. laumondii TTO1	saccharide; NRPS/Type I	1
+BGC0002021	512565	Actinoplanes missouriensis 431	PKS/Unknown	0
+BGC0002022	83291	Streptomyces armeniacus	PKS/Unknown	0
+BGC0002023	394193	Amycolatopsis saalfeldensis	ribosomal/RiPP	0
+BGC0002024	1311812	Nocardia argentinensis	PKS/Type I	0
+BGC0002025	1434086	Jahnella sp. MSr9139	NRPS/Type I; PKS/Unknown	5
+BGC0002026	1434086	Jahnella sp. MSr9139	NRPS/Type I; PKS/Unknown	6
+BGC0002027	629265	Pseudomonas syringae pv. maculicola str. ES4326	ribosomal/RiPP	0
+BGC0002028	1911	Streptomyces griseus	PKS/Unknown	0
+BGC0002029	1535768	Streptomyces lunaelactis	other/other	0
+BGC0002030	264951	Byssochlamys spectabilis	PKS/Unknown	0
+BGC0002031	452652	Kitasatospora setae KM-6054	other/other	0
+BGC0002032	2283197	Streptomyces sp. S816	PKS/Unknown	0
+BGC0002033	278992	Streptomyces ambofaciens ATCC 23877	PKS/Unknown	0
+BGC0002034	2517818	Streptomyces sp. IB2014 016-6	other/other	0
+BGC0002035	1735992	Neonectria sp. DH2	NRPS/Type I; PKS/Unknown	1
+BGC0002036	1914	Streptomyces lavendulae	other/other	0
+BGC0002037	208964	Pseudomonas aeruginosa PAO1	NRPS/Type I	4
+BGC0002038	2583819	Streptomyces sp. DASNCL29	PKS/Unknown	0
+BGC0002039	1311815	Nocardia interforma ATCC 21072	other/other	0
+BGC0002040	212423	Streptomyces kaniharaensis	other/other	0
+BGC0002041	67283	Streptomyces candidus	other/other	0
+BGC0002042	54571	Streptomyces venezuelae	NRPS/Type I	1
+BGC0002043	246197	Myxococcus xanthus DK 1622	ribosomal/RiPP	0
+BGC0002044	1593482	Massilia sp. YMA4	NRPS/Type I	8
+BGC0002045	2607326	Streptomonospora sp. PA3	PKS/Type II	0
+BGC0002046	1445510	Gynuella sunshinyii YC6258	NRPS/Type I; PKS/Trans-AT type I	15
+BGC0002047	37326	Nocardia brasiliensis	PKS/Unknown	0
+BGC0002048	882378	Mycetohabitans rhizoxinica HKI 454	NRPS/Type I	9
+BGC0002049	63737	Nostoc punctiforme PCC 73102	ribosomal/RiPP	0
+BGC0002050	2713619	Burkholderia sp. B8(2020)	NRPS/Type I; PKS/Trans-AT type I	16
+BGC0002051	1931	Streptomyces sp.	NRPS/Type I	3
+BGC0002052	1931	Streptomyces sp.	other/ectoine	0
+BGC0002053	1931	Streptomyces sp.	ribosomal/unmodified	0
+BGC0002054	2586640	Streptomyces novoguineensis	PKS/Unknown; NRPS/Type I; saccharide	0
+BGC0002055	1163772	sponge metagenome	NRPS/Type I; PKS/Trans-AT type I	16
+BGC0002056	1163772	sponge metagenome	NRPS/Type I; PKS/Trans-AT type I	13
+BGC0002057	2599938	Kiritimatiellaeota bacterium	NRPS/Type I; PKS/Trans-AT type I	17
+BGC0002058	1225197	Streptococcus mutans B04Sm5	PKS/Unknown; NRPS/Type I	1
+BGC0002059	1885894	Xanthomonas cannabis pv. cannabis	NRPS/Type I; PKS/Trans-AT type I	14
+BGC0002060	205918	Pseudomonas syringae pv. syringae B728a	PKS/Trans-AT type I	6
+BGC0002062	644132	Paecilomyces divaricatus	PKS/Unknown	0
+BGC0002063	2572248	Cryptosporiopsis sp. 8999	PKS/Iterative type I	2
+BGC0002064	2653857	Amycolatopsis sp. YIM 10	ribosomal/RiPP	0
+BGC0002065	41251	Strobilurus tenacellus	PKS/Unknown	0
+BGC0002066	5544	Trichoderma harzianum	NRPS/Type I; PKS/Iterative type I	2
+BGC0002067	933388	Penicillium oxalicum 114-2	NRPS/Type I; PKS/Iterative type I	2
+BGC0002068	2590016	Labrenzia sp. PHM005	NRPS/Type I; PKS/Unknown	2
+BGC0002070	1179773	Saccharothrix espanaensis DSM 44229	PKS/Unknown	0
+BGC0002071	2056244	Pseudomonas sp. QS1027	NRPS/Type I	8
+BGC0002072	465541	Streptomyces sp. Mg1	PKS/Type I	29
+BGC0002073	43769	Corynebacterium propinquum	NRPS/Type I	0
+BGC0002074	1854574	Streptomyces huasconensis	ribosomal/unmodified	0
+BGC0002075	294	Pseudomonas fluorescens	NRPS/Type I	1
+BGC0002078	77133	uncultured bacterium	NRPS/Type I	12
+BGC0002079	77133	uncultured bacterium	NRPS/Type I	12
+BGC0002080	2795974	Stieleria maiorica	other/trna-derived	0
+BGC0002081	2602572	Streptomyces sp. Tue6314	PKS/Unknown	0
+BGC0002082	538381	Stappia indica	NRPS/Type I; PKS/Unknown	0
+BGC0002083	28095	Burkholderia gladioli	PKS/Trans-AT type I	11
+BGC0002084	2028102	Planomonospora sp. ID82291	ribosomal/unmodified	0
+BGC0002085	47853	Micromonospora carbonacea	saccharide/oligosaccharide	0
+BGC0002086	47853	Micromonospora carbonacea	PKS/Unknown	0
+BGC0002087	28095	Burkholderia gladioli 238	NRPS/Type I; PKS/Type I	10
+BGC0002088	47853	Micromonospora carbonacea africana	PKS/Unknown; saccharide/oligosaccharide	0
+BGC0002089	680198	Streptomyces scabiei 87.22	NRPS/Type I	2
+BGC0002090	68213	Streptomyces griseoaurantiacus	PKS/Type I; NRPS/Type I	2
+BGC0002091	527005	Yersinia ruckeri ATCC 29473	NRPS/Type I	1
+BGC0002092	306	Pseudomonas sp.	NRPS/Type I	11
+BGC0002093	28576	Talaromyces variabilis	PKS/Unknown; NRPS/Type I	1
+BGC0002094	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	other/other	0
+BGC0002095	66430	Streptomyces roseus	NRPS/Type I	0
+BGC0002096	2545265	Streptomyces sp. AJS327	PKS/Unknown	0
+BGC0002097	2749844	Micromonospora sp. 28ISP2-46	NRPS/Type I; PKS/Type II; saccharide/hybrid/tailoring	0
+BGC0002098	129921	Amycolatopsis keratiniphila	PKS/Unknown	0
+BGC0002099	2028102	Planomonospora sp. ID107089	ribosomal/unmodified	0
+BGC0002100	2162715	Streptomyces sp. CS147	NRPS/Type I; other/other	0
+BGC0002101	1826667	Streptomyces sp. CMB-0406 CBM-0406	PKS/Type I	13
+BGC0002102	58346	Streptomyces platensis	PKS/Unknown	0
+BGC0002103	224308	Bacillus subtilis subsp. subtilis str. 168	other/other	0
+BGC0002104	66423	Streptomyces eurocidicus ATCC 27428	NRPS/Type I; PKS/Type I	15
+BGC0002105	67581	Streptomyces viridosporus NRRL 2414	PKS/Type I	11
+BGC0002106	132474	Streptomyces rimosus subsp. rimosus NRRL WC-3558	PKS/Modular type I	0
+BGC0002107	176299	Agrobacterium fabrum str. C58	NRPS/Type I; PKS/Unknown	6
+BGC0002108	566461	Streptomyces viridosporus ATCC 14672	NRPS/Type I	10
+BGC0002109	1871188	Kitasatospora sp.	NRPS/Type I	9
+BGC0002110	132474	Streptomyces rimosus subsp. rimosus WC-3908	ribosomal/RiPP	0
+BGC0002111	257985	Bacillus thuringiensis serovar andalousiensis NRRL B-23139	ribosomal/RiPP	0
+BGC0002113	2765005	Fusarium sp. 190-020-2	other/other	0
+BGC0002114	2024858	Sandaracinus sp. MSr10575	NRPS/Type I; PKS/Trans-AT type I	3
+BGC0002115	1886	Streptomyces albidoflavus J1074	ribosomal/unmodified	0
+BGC0002117	2600296	Halomonas sp. MG34	NRPS/Type I	9
+BGC0002118	2818510	Candidatus Synoicihabitans palmerolidicus	NRPS/Type I; PKS/Trans-AT type I	1
+BGC0002119	2818510	Candidatus Synoicihabitans palmerolidicus	NRPS/Type I; PKS/Trans-AT type I	1
+BGC0002120	455432	Nocardia terpenica IFM 0706	ribosomal/RiPP	0
+BGC0002122	47500	Aneurinibacillus migulanus	NRPS/Type I	0
+BGC0002123	1898042	Pseudovibrio brasiliensis Ab134	NRPS/Type I; PKS/Trans-AT type I	9
+BGC0002124	46165	Actinomadura verrucosospora NRRL:B18236	PKS/Type I	15
+BGC0002125	1108595	Chromobacterium vaccinii MWU205	NRPS/Type I	8
+BGC0002126	2820808	Lysobacter sp. K5869	NRPS/Type I	8
+BGC0002127	100226	Streptomyces coelicolor A3(2)	PKS/Unknown	0
+BGC0002128	100226	Streptomyces coelicolor A3(2)	other/other	0
+BGC0002129	77133	uncultured bacterium	PKS/Unknown	0
+BGC0002130	1898	Streptomyces cacaoi CA-170360	ribosomal/RiPP	0
+BGC0002131	2834438	Chloroflexi bacterium TSY	NRPS/Type I; PKS/Type I; saccharide/hybrid/tailoring	3
+BGC0002132	136993	Methylosinus sp. LW4	ribosomal/RiPP	0
+BGC0002133	107635	Methylosinus sp. LW3	ribosomal/RiPP	0
+BGC0002134	406818	Xenorhabdus bovienii SS-2004	other/other	0
+BGC0002135	406818	Xenorhabdus bovienii SS-2004	NRPS/Type I	0
+BGC0002136	1445510	Gynuella sunshinyii YC6258	NRPS/Type I; PKS/Trans-AT type I	7
+BGC0002137	1463846	Streptomyces sp. NRRL F-3213	PKS/Unknown	0
+BGC0002138	1940	Streptomyces albireticuli NRRL B-1670	PKS/Iterative type I	1
+BGC0002139	209559	Aspergillus burnettii FRR 5400	PKS/Iterative type I	2
+BGC0002140	1488414	Streptomyces sp. MBT84	PKS/Unknown	0
+BGC0002141	42235	Streptomyces bottropensis DO-45	PKS/Unknown	0
+BGC0002142	2745196	Amycolatopsis sp. CA-230715	PKS/Unknown	0
+BGC0002143	2801033	Streptomyces sp. CA-256286	PKS/Unknown	0
+BGC0002144	1223565	Rhizobium sp. Pop5	ribosomal/RiPP	0
+BGC0002146	2040732	Cladobotryum sp.	NRPS/Type I	0
+BGC0002147	1703938	Streptomyces sp. CB02009	NRPS/Type I	0
+BGC0002148	984208	Sphaerospermopsis torques-reginae ITEP-024	other/other	0
+BGC0002149	209559	Aspergillus alliaceus ATCC 20738	NRPS/Type I; terpene/Diterpene	0
+BGC0002150	2816232	Streptomyces triculaminicus	ribosomal/RiPP	0
+BGC0002151	51201	Streptomyces griseocarneus	ribosomal/RiPP	0
+BGC0002152	220664	Pseudomonas protegens Pf-5	other/other	0
+BGC0002153	134622	Candidatus Thermopylae lasonolidus	PKS/Unknown	0
+BGC0002154	242507	Pyricularia oryzae 70-15	PKS/Unknown	0
+BGC0002155	242507	Pyricularia oryzae 70-15	PKS/Unknown	0
+BGC0002156	1156157	Fulvia fulva CBS 131901	PKS/Unknown	0
+BGC0002157	5059	Aspergillus flavus	NRPS/Type I; other/other	0
+BGC0002158	242507	Pyricularia oryzae 70-15	NRPS/Type I; PKS/Unknown	1
+BGC0002159	240176	Coprinopsis cinerea okayama7#130	terpene/Unknown	0
+BGC0002161	1229662	Pestalotiopsis fici W106-1	PKS/Unknown	0
+BGC0002162	331117	Aspergillus fischeri NRRL 181	terpene/Unknown	0
+BGC0002163	1028729	Fusarium pseudograminearum CS3096	other/other	0
+BGC0002164	35717	Epichloe festucae	NRPS/Type I	2
+BGC0002165	321614	Parastagonospora nodorum SN15	PKS/Unknown	0
+BGC0002167	332952	Aspergillus flavus NRRL3357	NRPS/Type I	0
+BGC0002168	1549217	Aspergillus stellatus	PKS/Unknown	0
+BGC0002169	690307	Aspergillus aculeatus ATCC 16872	PKS/Unknown; NRPS/Type I	1
+BGC0002170	1549217	Aspergillus stellatus	PKS/Unknown	0
+BGC0002171	380704	Aspergillus niger ATCC 1015	NRPS/Type I; PKS/Unknown	1
+BGC0002172	229533	Fusarium graminearum PH-1	NRPS/Type I	9
+BGC0002173	451804	Aspergillus fumigatus A1163	terpene/Unknown; saccharide	0
+BGC0002174	35717	Epichloe festucae	NRPS/Type I	0
+BGC0002175	510516	Aspergillus oryzae RIB40	PKS/Unknown	0
+BGC0002176	229533	Fusarium graminearum PH-1	terpene/Unknown	0
+BGC0002177	1159556	Ustilaginoidea virens	PKS/Unknown	0
+BGC0002178	229533	Fusarium graminearum PH-1	NRPS/Type I	0
+BGC0002179	5599	Alternaria alternata	NRPS/Type I	4
+BGC0002180	227321	Aspergillus nidulans FGSC A4	PKS/Unknown	0
+BGC0002181	693819	Rhodocybe pseudopiperita	terpene/Unknown	0
+BGC0002182	29875	Trichoderma virens	other/other	0
+BGC0002183	49331	Wickerhamiella pararugosa	NRPS/Type I	2
+BGC0002184	344612	Aspergillus clavatus NRRL 1	terpene/Unknown	0
+BGC0002185	5081	Penicillium sp.	PKS/Unknown	0
+BGC0002186	229533	Fusarium graminearum PH-1	NRPS/Type I; PKS/Unknown	3
+BGC0002187	1380566	Pochonia chlamydosporia 170	PKS/Unknown	0
+BGC0002188	1028729	Fusarium pseudograminearum CS3096	NRPS/Type I; PKS/Unknown	6
+BGC0002189	1318459	Fusarium pseudograminearum CS5834	NRPS/Type I	3
+BGC0002190	857340	Acremonium chrysogenum ATCC 11550	PKS/Unknown	0
+BGC0002191	229533	Fusarium graminearum PH-1	PKS/Unknown	0
+BGC0002192	1813822	fungal sp. No.14919	PKS/Unknown	0
+BGC0002193	341663	Aspergillus terreus NIH2624	other/other	0
+BGC0002194	105696	Epicoccum nigrum	PKS/Unknown	0
+BGC0002195	510516	Aspergillus oryzae RIB40	other/other	0
+BGC0002196	36656	Penicillium crustosum	PKS/Unknown	0
+BGC0002197	36656	Penicillium crustosum	PKS/Unknown; NRPS/Type I	1
+BGC0002198	2081996	Aspergillus terreus var. terreus	NRPS/Type I	2
+BGC0002199	2582783	Aspergillus nanangensis	other/other	0
+BGC0002200	240499	Calcarisporium arbuscula	PKS/Unknown	0
+BGC0002201	930091	Bipolaris victoriae FI3	ribosomal/RiPP	0
+BGC0002202	930091	Bipolaris victoriae FI3	ribosomal/RiPP	0
+BGC0002203	655819	Beauveria bassiana ARSEF 2860	NRPS/Type I; PKS/Unknown; other/other	3
+BGC0002204	41900	Aspergillus flavipes	PKS/Unknown; NRPS/Type I	1
+BGC0002205	321614	Parastagonospora nodorum SN15	PKS/Unknown; NRPS/Type I	0
+BGC0002206	1491466	Trichoderma guizhouense	PKS/Unknown	0
+BGC0002207	93625	Psilocybe cyanescens	other/other	0
+BGC0002208	40382	Aspergillus ustus	NRPS/Type I	0
+BGC0002209	40382	Aspergillus ustus	PKS/Unknown	0
+BGC0002210	657443	Aspergillus violaceofuscus	PKS/Unknown; NRPS/Type I	0
+BGC0002211	1460663	Paraphaeosphaeria sporulosa	PKS/Unknown	0
+BGC0002212	1381753	Moniliophthora roreri MCA 2997	PKS/Unknown	0
+BGC0002213	741275	Punctularia strigosozonata HHB-11173 SS5	PKS/Unknown	0
+BGC0002214	994086	Hydnomerulius pinastri MD-312	PKS/Unknown	0
+BGC0002215	1263415	Endocarpon pusillum Z07020	PKS/Unknown	0
+BGC0002216	413071	Trichoderma virens Gv29-8	terpene/Unknown	0
+BGC0002218	1883078	Dentipellis sp. KUC8613	terpene/Unknown	0
+BGC0002219	721885	Stereum hirsutum FP-91666 SS1	terpene/Unknown	0
+BGC0002220	741275	Punctularia strigosozonata HHB-11173 SS5	terpene/Unknown	0
+BGC0002221	578457	Serpula lacrymans var. lacrymans S7.9	terpene/Unknown	0
+BGC0002222	2819868	Diffractella curvata	PKS/Unknown	0
+BGC0002223	1525810	Scytalidium album	PKS/Type I	0
+BGC0002224	2819868	Diffractella curvata	PKS/Type I	0
+BGC0002225	690307	Aspergillus aculeatus ATCC 16872	terpene/Unknown	0
+BGC0002226	690307	Aspergillus aculeatus ATCC 16872	NRPS/Type I	2
+BGC0002227	1033177	Aspergillus luchuensis IFO 4308	NRPS/Type I	0
+BGC0002228	1573173	Colletotrichum incanum	NRPS/Type I	0
+BGC0002229	690307	Aspergillus aculeatus ATCC 16872	PKS/Unknown	0
+BGC0002230	2789198	Tolypocladium sp. 49Y	PKS/Unknown; NRPS/Type I	0
+BGC0002231	334819	Fusarium verticillioides 7600	PKS/Unknown; NRPS/Type I	0
+BGC0002232	1111077	Claviceps purpurea 20.1	other/other	0
+BGC0002233	413071	Trichoderma virens Gv29-8	PKS/Unknown	0
+BGC0002234	1388766	Aspergillus ruber CBS 135680	PKS/Unknown	0
+BGC0002235	242507	Pyricularia oryzae 70-15	PKS/Unknown; NRPS/Type I	0
+BGC0002236	510516	Aspergillus oryzae RIB40	PKS/Unknown	0
+BGC0002237	510516	Aspergillus oryzae RIB40	PKS/Unknown	0
+BGC0002238	510516	Aspergillus oryzae RIB40	PKS/Unknown	0
+BGC0002239	2046025	Acremonium sp.	PKS/Unknown; NRPS/Type I	1
+BGC0002240	5530	Metarhizium anisopliae	PKS/Unknown	0
+BGC0002241	2562441	Byssochlamys sp. IMV 00236	PKS/Unknown	0
+BGC0002242	40382	Aspergillus ustus	NRPS/Type I	0
+BGC0002243	1353983	Cladonia macilenta KoLRI003786	PKS/Unknown	0
+BGC0002244	289240	Neopestalotiopsis clavispora	PKS/Unknown	0
+BGC0002245	701091	Bipolaris maydis C5	terpene/Unknown	0
+BGC0002246	945553	Hypholoma sublateritium FD-334 SS-4	terpene/Unknown	0
+BGC0002247	1934353	Amesia nigricolor	PKS/Unknown; NRPS/Type I	1
+BGC0002248	332952	Aspergillus flavus NRRL3357	terpene/Unknown; NRPS/Type I	1
+BGC0002249	112178	Arthrinium phaeospermum	PKS/Unknown	0
+BGC0002250	426418	Pyrenophora tritici-repentis Pt-1C-BFP	PKS/Unknown; NRPS/Type I	0
+BGC0002251	1986089	Cyanodermella asteris	NRPS/Type I	0
+BGC0002252	76940	Coprinopsis strossmayeri	terpene/Unknown	0
+BGC0002253	2741095	Aspergillus sp. FM242	PKS/Unknown	0
+BGC0002254	2741095	Aspergillus sp. FM242	PKS/Unknown	0
+BGC0002255	1168013	Ascomycota sp. F53	PKS/Unknown	0
+BGC0002256	61235	Fusarium equiseti	NRPS/Type I; other/other	2
+BGC0002257	364010	Xylaria schweinitzii	PKS/Unknown	0
+BGC0002258	1549217	Aspergillus stellatus	PKS/Unknown	0
+BGC0002259	983644	Cordyceps militaris CM01	PKS/Unknown; NRPS/Type I	3
+BGC0002260	327061	Annulohypoxylon truncatum	terpene/Unknown	0
+BGC0002261	29916	Fusarium sp.	PKS/Unknown	0
+BGC0002262	2487000	Hypomontagnella monticulosa	PKS/Unknown	0
+BGC0002263	2695271	Spiromastix sp. SCSIO F190	PKS/Unknown; terpene/Unknown	0
+BGC0002264	1873369	Aspergillus hancockii	NRPS/Type I	2
+BGC0002265	350623	Stereocaulon alpinum	PKS/Type I	0
+BGC0002266	454130	Aspergillus calidoustus	terpene/Unknown; PKS/Unknown	0
+BGC0002267	341663	Aspergillus terreus NIH2624	PKS/Unknown	0
+BGC0002268	5081	Penicillium sp.	PKS/Unknown; NRPS/Type I	1
+BGC0002269	240499	Calcarisporium arbuscula	PKS/Unknown; NRPS/Type I	1
+BGC0002270	655844	Metarhizium robertsii ARSEF 23	NRPS/Type I; PKS/Unknown	1
+BGC0002271	341663	Aspergillus terreus NIH2624	NRPS/Type I	1
+BGC0002272	341663	Aspergillus terreus NIH2624	NRPS/Type I	2
+BGC0002273	341663	Aspergillus terreus NIH2624	NRPS/Type I	1
+BGC0002274	341663	Aspergillus terreus NIH2624	NRPS/Type I	1
+BGC0002275	1450533	Aspergillus niger CBS 101883	NRPS/Type I; PKS/Unknown	1
+BGC0002276	227321	Aspergillus nidulans FGSC A4	NRPS/Type I	1
+BGC0002277	5382	Suillus grevillei	NRPS/Type I	1
+BGC0002278	104259	Penicillium brasilianum	other/other; NRPS/Type I	1
+BGC0002279	1128401	Omphalotus olearius VT 653.13	terpene/Unknown	0
+BGC0002280	1128401	Omphalotus olearius VT 653.13	terpene/Unknown	0
+BGC0002281	249398	Fusarium commune	PKS/Unknown; NRPS/Type I	1
+BGC0002282	212423	Streptomyces kaniharaensis	other/other	0
+BGC0002283	82996	Serratia plymuthica	terpene/Unknown	0
+BGC0002284	1727214	Rhodococcus sp. H-CA8f	other/other	0
+BGC0002285	1904044	Streptomyces sp. ZS0098	ribosomal/RiPP	0
+BGC0002286	243265	Photorhabdus laumondii subsp. laumondii TTO1	NRPS/Type I	5
+BGC0002287	1309	Streptococcus mutans	NRPS/Type I	1
+BGC0002288	2742134	Streptomyces sp. NA03103	NRPS/Type I	4
+BGC0002289	1437453	Streptomyces leeuwenhoekii	ribosomal/RiPP	0
+BGC0002290	1896107	Biscogniauxia sp.	other/other	0
+BGC0002291	1495638	Streptomyces sp. M56	PKS/Unknown	0
+BGC0002292	67283	Streptomyces candidus	other/other	0
+BGC0002293	1931	Streptomyces sp.	NRPS/Type I	12
+BGC0002294	285532	Streptomyces achromogenes subsp. streptozoticus	other/other	0
+BGC0002295	1912	Streptomyces hygroscopicus	NRPS/Type I; saccharide	1
+BGC0002296	2546228	Moorena producens ASI16Jul14-2	NRPS/Type I; PKS/Unknown	4
+BGC0002297	2579162	Phormidium sp. LP904c	NRPS/Type I; PKS/Unknown	7
+BGC0002298	446469	Sanguibacter keddieii DSM 10542	ribosomal/RiPP	0
+BGC0002299	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	other/other	0
+BGC0002300	668825	Streptomyces sp. ATCC 700974	NRPS/Type I	0
+BGC0002301	370937	Aschersonia paraphysata	PKS/Unknown	0
+BGC0002302	411470	[Ruminococcus] gnavus ATCC 29149	saccharide	0
+BGC0002303	38300	Streptomyces pristinaespiralis	ribosomal/RiPP	0
+BGC0002304	28576	Talaromyces variabilis	PKS/Unknown; NRPS/Type I	1
+BGC0002305	1931	Streptomyces sp.	other/other	0
+BGC0002306	1036171	Paenibacillus polymyxa ATCC 842	ribosomal/RiPP	0
+BGC0002307	52259	Streptomyces humidus	ribosomal/RiPP	0
+BGC0002308	1931	Streptomyces sp.	other/other; PKS/Unknown	0
+BGC0002309	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	terpene/Unknown	0
+BGC0002310	132474	Streptomyces rimosus subsp. rimosus	ribosomal/RiPP	0
+BGC0002311	267747	Cutibacterium acnes KPA171202	ribosomal/RiPP	0
+BGC0002312	101571	Burkholderia ubonensis	ribosomal/RiPP	0
+BGC0002313	285532	Streptomyces achromogenes subsp. streptozoticus	other/other	0
+BGC0002314	2203205	Streptomyces sp. WAC 01529	NRPS/Type I	10
+BGC0002315	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002316	418759	Saccharopolyspora cebuensis	ribosomal/RiPP	0
+BGC0002317	549	Pantoea agglomerans	ribosomal/RiPP	0
+BGC0002318	58343	Streptomyces canus	ribosomal/RiPP	0
+BGC0002319	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0002320	500485	Penicillium rubens Wisconsin 54-1255	terpene/Unknown	0
+BGC0002321	2163413	Metschnikowia aff. pulcherrima	other/other	0
+BGC0002322	1563222	Citrobacter pasteurii	ribosomal/RiPP	0
+BGC0002323	29388	Staphylococcus capitis	ribosomal/RiPP	0
+BGC0002324	83451	Archangium violaceum	NRPS/Type I; PKS/Unknown	2
+BGC0002326	412963	Mycetohabitans rhizoxinica	NRPS/Type I	9
+BGC0002327	28095	Burkholderia gladioli	NRPS/Type I	5
+BGC0002328	394503	Ruminiclostridium cellulolyticum H10	ribosomal/RiPP	0
+BGC0002329	28094	Trinickia caryophylli	NRPS/Type I	6
+BGC0002330	272129	Kamptonema sp. PCC 6506	ribosomal/RiPP	0
+BGC0002331	384676	Pseudomonas entomophila L48	other/other	0
+BGC0002332	2066855	Candidatus Entotheonella sp.	PKS/Type III	0
+BGC0002333	80860	Streptomyces cyanogenus	PKS/Unknown	0
+BGC0002334	43658	Pseudoalteromonas rubra	other/other; ribosomal/RiPP	0
+BGC0002335	28095	Burkholderia gladioli	NRPS/Type I	5
+BGC0002336	28095	Burkholderia gladioli	NRPS/Type I	0
+BGC0002337	1463880	Streptomyces sp. NRRL S-1022	ribosomal/RiPP	0
+BGC0002338	2026763	Myxococcales bacterium	PKS/Unknown	0
+BGC0002339	1867796	Vitiosangium cumulatum	terpene/Unknown	0
+BGC0002340	2542736	Streptomyces sp. CB02980	NRPS/Type I; other/other	1
+BGC0002341	2603660	Planctomycetales bacterium 10988	other/other	0
+BGC0002342	34	Myxococcus xanthus	NRPS/Type I; PKS/Unknown	0
+BGC0002343	1048205	Streptomyces uncialis	other/other; ribosomal/RiPP	0
+BGC0002344	1122611	Nonomuraea coxensis DSM 45129	NRPS/Type I	7
+BGC0002345	294	Pseudomonas fluorescens	other/other	0
+BGC0002346	33915	Saccharopolyspora sp.	ribosomal/RiPP	0
+BGC0002347	2893586	Actinoalloteichus caeruleus WH1-2216-6	other/other	0
+BGC0002348	341663	Aspergillus terreus NIH2624	NRPS/Type I	1
+BGC0002349	2802641	Kutzneria sp. CA-103260	PKS/Type I	0
+BGC0002350	1223523	Streptomyces mobaraensis NBRC 13819 = DSM 40847	NRPS/Type I; PKS/Unknown; saccharide	7
+BGC0002351	984195	Pseudomonas sp. SHC52	NRPS/Type I	8
+BGC0002352	455432	Nocardia terpenica	other/other	0
+BGC0002353	47853	Micromonospora carbonacea ATCC 39149	ribosomal/RiPP	0
+BGC0002354	1449976	Kutzneria albida DSM 43870	other/other	0
+BGC0002355	42238	Streptomyces neyagawaensis	PKS/Unknown; other/other	0
+BGC0002356	68180	Streptomyces blastmyceticus	PKS/Unknown; other/other	0
+BGC0002357	1934390	Streptomyces sp. RK95-74	PKS/Unknown; other/other	0
+BGC0002358	1886	Streptomyces albidoflavus	PKS/Unknown	0
+BGC0002359	337066	Streptomyces albus subsp. chlorinus	NRPS/Type I	1
+BGC0002360	47760	Streptomyces aurantiacus	NRPS/Type I	9
+BGC0002361	2561920	Streptomyces sp. IB201691-2A2	PKS/Unknown; saccharide	0
+BGC0002362	230091	Micromonospora endolithica	PKS/Unknown	0
+BGC0002363	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0002364	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002365	1931	Streptomyces sp.	other/other; PKS/Unknown	0
+BGC0002366	1333476	Streptomyces sp. SCSIO 11863	PKS/Unknown	0
+BGC0002367	680198	Streptomyces scabiei 87.22	NRPS/Type I	5
+BGC0002368	5077	Penicillium citrinum	other/other; NRPS/Type I	2
+BGC0002369	1926885	Actinomadura rubteroloni	PKS/Unknown	0
+BGC0002370	2750812	Actinomadura graeca	NRPS/Type I	8
+BGC0002371	1898042	Pseudovibrio brasiliensis	NRPS/Type I	9
+BGC0002372	1931	Streptomyces sp.	PKS/Unknown; terpene/Unknown; other/other	0
+BGC0002373	1931	Streptomyces sp.	NRPS/Type I	0
+BGC0002374	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002375	2259629	Cladosporium sp. SW67	PKS/Unknown; NRPS/Type I; ribosomal/RiPP	1
+BGC0002376	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002377	1571707	Streptomyces sp. SNM55	NRPS/Type I	8
+BGC0002378	1931	Streptomyces sp.	NRPS/Type I	6
+BGC0002379	2749999	Pseudomonas sp. RtIB026	NRPS/Type I	14
+BGC0002381	67257	Streptomyces albus subsp. albus	other/other; PKS/Unknown	0
+BGC0002382	646534	Grimontia marina	ribosomal/RiPP	0
+BGC0002383	659352	Streptomyces sp. SN-593	PKS/Unknown	0
+BGC0002384	72226	Lysobacter sp.	NRPS/Type I	12
+BGC0002385	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002386	1254432	Sorangium cellulosum So0157-2	NRPS/Type I; PKS/Unknown	0
+BGC0002387	683228	Micromonospora yangpuensis	PKS/Unknown	0
+BGC0002388	39947	Oryza sativa Japonica Group	terpene/Unknown	0
+BGC0002389	4577	Zea mays	terpene/Sesquiterpene	0
+BGC0002390	4577	Zea mays	terpene/Sesquiterpene	0
+BGC0002391	4577	Zea mays	terpene/Unknown	0
+BGC0002392	39947	Oryza sativa Japonica Group	terpene/Unknown	0
+BGC0002393	3988	Ricinus communis	terpene/Unknown	0
+BGC0002394	29808	Taxus chinensis	terpene/Unknown	0
+BGC0002395	112509	Hordeum vulgare subsp. vulgare	terpene/Unknown	0
+BGC0002397	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0002398	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0002400	109376	Brassica oleracea var. oleracea	terpene/Unknown	0
+BGC0002401	3702	Arabidopsis thaliana	terpene/Unknown	0
+BGC0002402	3562	Spinacia oleracea	terpene/Unknown	0
+BGC0002403	112509	Hordeum vulgare subsp. vulgare	PKS/Unknown	0
+BGC0002404	4081	Solanum lycopersicum	other/other	0
+BGC0002405	4081	Solanum lycopersicum	saccharide	0
+BGC0002406	39947	Oryza sativa Japonica Group	other/other	0
+BGC0002407	285578	Streptomyces angustmyceticus	saccharide; other/other	0
+BGC0002408	279113	Collimonas pratensis	NRPS/Type I	0
+BGC0002409	683308	Frankia sp. CH37	NRPS/Type I	0
+BGC0002410	683308	Frankia sp. CH37	NRPS/Type I	0
+BGC0002411	373994	Rivularia sp. PCC 7116	NRPS/Type I; PKS/Unknown	0
+BGC0002412	1654360	Photobacterium galatheae	NRPS/Type I	0
+BGC0002413	349966	Yersinia frederiksenii ATCC 33641	NRPS/Type I	0
+BGC0002414	556	Dickeya chrysanthemi	NRPS/Type I	0
+BGC0002415	680	Vibrio campbellii	NRPS/Type I	0
+BGC0002416	34073	Variovorax paradoxus	NRPS/Type I; PKS/Unknown	0
+BGC0002417	1246301	Variovorax paradoxus B4	NRPS/Type I; PKS/Unknown	0
+BGC0002418	391936	Alcanivorax pacificus W11-5	NRPS/Type I; PKS/Unknown	0
+BGC0002419	397945	Acidovorax citrulli AAC00-1	NRPS/Type I; PKS/Unknown	0
+BGC0002420	543728	Variovorax paradoxus S110	NRPS/Type I; PKS/Unknown	0
+BGC0002421	266265	Paraburkholderia xenovorans LB400	NRPS/Type I	0
+BGC0002422	86265	Pseudomonas thivervalensis	NRPS/Type I	0
+BGC0002423	28095	Burkholderia gladioli	other/other	0
+BGC0002424	1873460	Saccharothrix sp.	NRPS/Type I	0
+BGC0002425	1931	Streptomyces sp.	ribosomal/RiPP	0
+BGC0002426	1931	Streptomyces sp.	NRPS/Type I	0
+BGC0002427	655844	Metarhizium robertsii ARSEF 23	terpene/Unknown; PKS/Unknown	0
+BGC0002428	229533	Fusarium graminearum PH-1	PKS/Type I; terpene/Diterpene	0
+BGC0002429	759273	Colletotrichum higginsianum IMI 349063	PKS/Type I; terpene/Diterpene	0
+BGC0002430	1967	Streptomyces kanamyceticus	NRPS/Type I; saccharide	0
+BGC0002431	1989	Actinomadura sp.	PKS/Unknown; saccharide	0
+BGC0002432	1042163	Brevibacillus laterosporus LMG 15441	NRPS/Type I	0
+BGC0002433	322710	Azotobacter vinelandii DJ	NRPS/Type I	0
+BGC0002434	1871188	Kitasatospora sp.	PKS/Unknown; NRPS/Type I	0
+BGC0002435	686309	Micromonospora haikouensis	other/other	0
+BGC0002436	212427	Streptomyces citricolor	other/other	0
+BGC0002438	1892770	Pithomyces chartarum	other/other	0
+BGC0002439	1956	Streptomyces diastaticus	other/other	0
+BGC0002440	1931	Streptomyces sp.	NRPS/Type I	0
+BGC0002441	1213862	Streptomyces sp. SANK 60404	PKS/Unknown; NRPS/Type I	0
+BGC0002442	155322	Bacillus toyonensis	ribosomal/RiPP	0
+BGC0002443	47716	Streptomyces olivaceus	PKS/Unknown	0
+BGC0002445	47427	Armillaria gallica	terpene/Unknown	0
+BGC0002446	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002447	1396	Bacillus cereus	ribosomal/RiPP	0
+BGC0002448	68280	Streptomyces violaceusniger	NRPS/Type I	0
+BGC0002449	77133	uncultured bacterium	other/other	0
+BGC0002450	77133	uncultured bacterium	other/other	0
+BGC0002451	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002452	97405	Streptomyces kitasatoensis	PKS/Unknown	0
+BGC0002453	73044	Streptomyces seoulensis	PKS/Unknown	0
+BGC0002454	1519471	Streptomyces sp. NRRL S-4	PKS/Unknown	0
+BGC0002455	28095	Burkholderia gladioli	PKS/Unknown	0
+BGC0002456	1559982	Streptomyces sp. NBRC 109436	PKS/Unknown; NRPS/Type I	0
+BGC0002458	66896	Streptacidiphilus griseoplanus	NRPS/Type I	0
+BGC0002459	45130	Bipolaris sorokiniana	terpene/Unknown	0
+BGC0002460	758803	Nocardiopsis flavescens	other/other	0
+BGC0002461	193461	Streptomyces aureus	PKS/Unknown	0
+BGC0002462	212423	Streptomyces kaniharaensis	saccharide	0
+BGC0002463	93061	Staphylococcus aureus subsp. aureus NCTC 8325	other/other	0
+BGC0002464	257313	Bordetella pertussis Tohama I	other/other	0
+BGC0002465	393595	Alcanivorax borkumensis SK2	NRPS/Type I	4
+BGC0002466	316280	Streptomyces peucetius subsp. caesius ATCC 27952	NRPS/Type I	0
+BGC0002467	1111738	Thermocrispum agreste DSM 44070	NRPS/Type I	0
+BGC0002468	882102	Vibrio anguillarum 775	NRPS/Type I	0
+BGC0002469	392500	Shewanella woodyi ATCC 51908	other/other	0
+BGC0002470	32049	Synechococcus sp. PCC 7002	other/other	0
+BGC0002471	509173	Acinetobacter baumannii AYE	other/other	0
+BGC0002472	1393	Brevibacillus brevis	NRPS/Type I	0
+BGC0002473	1120925	Acinetobacter bouvetii DSM 14964 = CIP 107468	NRPS/Type I	0
+BGC0002474	358	Agrobacterium tumefaciens	NRPS/Type I	0
+BGC0002475	380021	Pseudomonas protegens	NRPS/Type I	0
+BGC0002476	511145	Escherichia coli str. K-12 substr. MG1655	NRPS/Type I	0
+BGC0002477	1703928	Streptomyces sp. CB00072	PKS/Unknown	0
+BGC0002478	1703922	Streptomyces sp. CB02414	PKS/Unknown	0
+BGC0002479	285483	Streptomyces miharaensis	PKS/Unknown; NRPS/Type I; saccharide	0
+BGC0002480	1380707	Sphaerospermopsis sp. LEGE 00249	PKS/Unknown; NRPS/Type I	0
+BGC0002481	2304196	Scytonema sp. UIC 10036	ribosomal/RiPP	0
+BGC0002482	2721247	Symphyonema bifilamentata 97.28	other/other	0
+BGC0002483	180999	Cladonia uncialis subsp. uncialis	PKS/Unknown	0
+BGC0002484	128403	Scytonema hofmannii PCC 7110	NRPS/Type I; PKS/Unknown	0
+BGC0002485	1181	Desmonostoc sp. PCC 7906	ribosomal/RiPP; other/other	0
+BGC0002487	158878	Staphylococcus aureus subsp. aureus Mu50	other/other	0
+BGC0002488	1036673	Paenibacillus mucilaginosus KNP414	other/other	0
+BGC0002489	208964	Pseudomonas aeruginosa PAO1	other/other	0
+BGC0002490	214092	Yersinia pestis CO92	other/other	0
+BGC0002491	43662	Pseudoalteromonas piscicida	NRPS/Type I	0
+BGC0002492	246197	Myxococcus xanthus DK 1622	NRPS/Type I	0
+BGC0002493	318586	Paracoccus denitrificans PD1222	NRPS/Type I	0
+BGC0002494	666	Vibrio cholerae	NRPS/Type I	0
+BGC0002495	29488	Photorhabdus luminescens	NRPS/Type I	0
+BGC0002496	82996	Serratia plymuthica	NRPS/Type I	0
+BGC0002497	1931	Streptomyces sp.	other/other	0
+BGC0002498	1931	Streptomyces sp.	other/other	0
+BGC0002499	285532	Streptomyces achromogenes subsp. streptozoticus	PKS/Unknown; NRPS/Type I	0
+BGC0002500	68249	Streptomyces pactum	PKS/Unknown	0
+BGC0002501	303698	Penicillium steckii	other/other	0
+BGC0002502	5127	Fusarium fujikuroi	PKS/Unknown	0
+BGC0002503	1934313	Chitinimonas sp.	NRPS/Type I; PKS/Unknown	0
+BGC0002504	310350	Nocardiopsis sp.	PKS/Unknown	0
+BGC0002505	2480843	Xenoacremonium sp. BF-2018a	PKS/Unknown; NRPS/Type I	0
+BGC0002506	1581323	Streptomyces sp. FXJ8.102	PKS/Unknown	0
+BGC0002507	108922	Chrysosporium merdarium	PKS/Unknown	0
+BGC0002508	1650571	Streptomyces pathocidini	other/other	0
+BGC0002509	1931	Streptomyces sp.	NRPS/Type I	0
+BGC0002510	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002511	1353983	Cladonia macilenta KoLRI003786	PKS/Unknown	0
+BGC0002512	2748322	Brasilonema sp. CT11	NRPS/Type I	0
+BGC0002513	1400770	Cladonia metacorallifera KoLRI002260	PKS/Unknown	0
+BGC0002514	42239	Streptomyces sampsonii	PKS/Unknown	0
+BGC0002515	5454	Ascochyta rabiei	PKS/Unknown	0
+BGC0002516	1325723	Fusarium neocosmosporiellum	PKS/Unknown	0
+BGC0002517	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002518	2662259	Pseudomonas sp. SZ57	NRPS/Type I	0
+BGC0002519	746128	Aspergillus fumigatus	other/other	0
+BGC0002520	1876	Micromonospora sp.	PKS/Unknown	0
+BGC0002521	303	Pseudomonas putida	NRPS/Type I	0
+BGC0002522	306	Pseudomonas sp.	NRPS/Type I	0
+BGC0002523	66901	Streptomyces nobilis	NRPS/Type I	0
+BGC0002524	2740676	Bacillus sp. Xin1	NRPS/Type I	0
+BGC0002525	29916	Fusarium sp.	PKS/Unknown	0
+BGC0002526	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002527	1283330	Azotobacter vinelandii CA	other/other	0
+BGC0002528	1283330	Azotobacter vinelandii CA	NRPS/Type I	0
+BGC0002529	1283330	Azotobacter vinelandii CA	NRPS/Type I	0
+BGC0002530	359391	Brucella abortus 2308	NRPS/Type I	0
+BGC0002531	339670	Burkholderia ambifaria AMMD	NRPS/Type I	0
+BGC0002532	272123	Anabaena cylindrica PCC 7122	NRPS/Type I; PKS/Unknown	0
+BGC0002533	1200302	Photobacterium damselae subsp. piscicida DI21	NRPS/Type I; PKS/Unknown	0
+BGC0002534	1649596	Streptomyces gandocaensis	NRPS/Type I; PKS/Unknown	0
+BGC0002535	58344	Streptomyces celluloflavus	NRPS/Type I	0
+BGC0002536	1449346	Kitasatospora azatica KCTC 9699	NRPS/Type I	0
+BGC0002537	5065	Aspergillus sp.	PKS/Unknown; terpene/Unknown	0
+BGC0002538	1087732	Chaetomium olivaceum	PKS/Unknown	0
+BGC0002539	2502037	Discosia rubi	other/other	0
+BGC0002540	2719566	Streptomyces hygrospinosus subsp. beijingensis	PKS/Unknown	0
+BGC0002541	1931	Streptomyces sp.	other/other	0
+BGC0002542	2530358	Moorena bouillonii bAprat14	PKS/Unknown; NRPS/Type I	0
+BGC0002543	168477	Phialomyces arenicola	NRPS/Type I	0
+BGC0002544	1814	Amycolatopsis methanolica	NRPS/Type I	0
+BGC0002545	1876	Micromonospora sp.	PKS/Unknown	0
+BGC0002546	38033	Chaetomium globosum	NRPS/Type I; PKS/Unknown	0
+BGC0002547	654447	Streptomyces youssoufiensis	PKS/Unknown	0
+BGC0002548	306	Pseudomonas sp.	NRPS/Type I	0
+BGC0002549	2828659	Parmelia sp. 050094	PKS/Unknown	0
+BGC0002550	47716	Streptomyces olivaceus	PKS/Unknown	0
+BGC0002551	2665154	Nostoc sp. UHCC-0398	other/other; ribosomal/RiPP; terpene/Unknown	0
+BGC0002552	411144	Amycolatopsis sp. CP2808	PKS/Unknown	0
+BGC0002553	59737	Rathayibacter iranicus	other/other	0
+BGC0002554	1905	Streptomyces exfoliatus	other/other	0
+BGC0002555	2046025	Acremonium sp.	NRPS/Type I; PKS/Unknown	0
+BGC0002556	1931	Streptomyces sp.	other/other	0
+BGC0002557	5078	Penicillium griseofulvum	terpene/Unknown	0
+BGC0002558	1931	Streptomyces sp.	PKS/Unknown	0
+BGC0002559	1912	Streptomyces hygroscopicus	PKS/Unknown	0
+BGC0002560	1519471	Streptomyces sp. NRRL S-4	ribosomal/RiPP	0
+BGC0002561	1931	Streptomyces sp.	other/other	0
+BGC0002562	1047172	Nocardia sp. CS682	PKS/Unknown	0
+BGC0002563	134536	Paraburkholderia caledonica	NRPS/Type I	0
+BGC0002564	420953	Paraburkholderia megapolitana	NRPS/Type I	0
+BGC0002565	41899	Burkholderia plantarii	NRPS/Type I	0
+BGC0002567	2083010	Streptomyces sp. MA5143a	other/other	0
+BGC0002568	680198	Streptomyces scabiei 87.22	other/other	0
+BGC0002569	216591	Burkholderia cenocepacia J2315	NRPS/Type I	0
+BGC0002570	223283	Pseudomonas syringae pv. tomato str. DC3000	NRPS/Type I; PKS/Unknown	0
+BGC0002571	223283	Pseudomonas syringae pv. tomato str. DC3000	NRPS/Type I	0
+BGC0002572	2814655	Nostoc sp. UHCC 0702	NRPS/Type I; PKS/Unknown	0
+BGC0002573	2577050	Streptomyces mozunensis	other/other	0
+BGC0002574	4058	Catharanthus roseus	terpene/Unknown	0
+BGC0002575	1307	Streptococcus suis	ribosomal/RiPP	0
+BGC0002576	2025	Thermoactinomyces sp.	ribosomal/RiPP	0
+BGC0002577	1358	Lactococcus lactis	ribosomal/RiPP	0
+BGC0002578	953739	Streptomyces venezuelae ATCC 10712	other/other	0
+BGC0002579	2751	Carnobacterium maltaromaticum	ribosomal/RiPP	0
+BGC0002580	1359	Lactococcus cremoris	ribosomal/RiPP	0
+BGC0002581	1931	Streptomyces sp.	NRPS/Type I	9
+BGC0002582	68185	Streptomyces chrestomyceticus	NRPS/Type I	0
+BGC0002583	210007	Streptococcus mutans UA159	ribosomal/RiPP	0
+BGC0002584	634337	Streptomyces sp. FXJ1.264	ribosomal/RiPP	0
+BGC0002586	1590	Lactiplantibacillus plantarum	ribosomal/RiPP	0
+BGC0002587	249581	Streptomyces ossamyceticus	PKS/Unknown	0
+BGC0002588	77133	uncultured bacterium	other/other	0
+BGC0002589	764904	Cystobacter sp. SBCb004	NRPS/Type I	0
+BGC0002590	2162715	Streptomyces sp. CS147	NRPS/Type I; PKS/Unknown	0
+BGC0002591	1931	Streptomyces sp.	PKS/Unknown; terpene/Unknown	0
+BGC0002592	341663	Aspergillus terreus NIH2624	PKS/Unknown	0
+BGC0002593	136282	Pseudevernia furfuracea	PKS/Unknown	0
+BGC0002594	229533	Fusarium graminearum PH-1	PKS/Unknown	0
+BGC0002595	2696576	Taiwanofungus camphoratus	PKS/Unknown	0
+BGC0002596	1111077	Claviceps purpurea 20.1	PKS/Unknown	0
+BGC0002597	2777965	Nodularia sp. LEGE 06071	NRPS/Type I; PKS/Unknown	0
+BGC0002598	357447	Aspergillus westerdijkiae	PKS/Unknown	0
+BGC0002599	746128	Aspergillus fumigatus	other/other	0
+BGC0002600	746128	Aspergillus fumigatus	other/other	0
+BGC0002601	746128	Aspergillus fumigatus	other/other	0
+BGC0002602	5059	Aspergillus flavus	other/other	0
+BGC0002603	46472	Aspergillus versicolor	PKS/Unknown	0
+BGC0002604	1287682	Aspergillus felis	PKS/Unknown	0
+BGC0002605	40993	Aspergillus carbonarius	NRPS/Type I; PKS/Unknown	0
+BGC0002606	5061	Aspergillus niger	NRPS/Type I; PKS/Unknown	0
+BGC0002607	357447	Aspergillus westerdijkiae	NRPS/Type I; PKS/Unknown	0
+BGC0002608	306088	Aspergillus steynii	NRPS/Type I; PKS/Unknown	0
+BGC0002609	1341132	Aspergillus welwitschiae	NRPS/Type I; PKS/Unknown	0
+BGC0002610	1549217	Aspergillus stellatus	terpene/Unknown	0
+BGC0002611	1810919	Aspergillus mulundensis	NRPS/Type I	0
+BGC0002612	1549217	Aspergillus stellatus	terpene/Unknown	0
+BGC0002613	170651	Vibrio neptunius	NRPS/Type I; PKS/Unknown	0
+BGC0002614	904690	Penicillium shearii	NRPS/Type I; PKS/Unknown	0
+BGC0002615	374132	Penicillium terrestre	terpene/Unknown	0
+BGC0002616	5082	Penicillium roqueforti	PKS/Unknown	0
+BGC0002617	1813945	Penicillium sp. YT-2016	NRPS/Type I	0
+BGC0002618	36656	Penicillium crustosum	terpene/Unknown	0
+BGC0002619	5074	Penicillium brevicompactum	PKS/Unknown	0
+BGC0002620	2494733	Fulvivirga marina	other/other	0
+BGC0002621	285578	Streptomyces angustmyceticus	other/other	0
+BGC0002622	39947	Oryza sativa Japonica Group	other/other	0
+BGC0002623	1401878	Microcystis aeruginosa LEGE 91341	NRPS/Type I; PKS/Unknown	0
+BGC0002625	1828758	Desmonostoc muscorum LEGE 12446	NRPS/Type I; PKS/Unknown	0
+BGC0002626	442893	Nostoc sp. TH1S01	ribosomal/RiPP	0
+BGC0002627	272129	Kamptonema sp. PCC 6506	ribosomal/RiPP	0
+BGC0002628	1191734	Aquimarina sp. Aq135	NRPS/Type I; PKS/Unknown	0
+BGC0002629	1890733	Limnothrix sp. CACIAM 69d	ribosomal/RiPP	0
+BGC0002630	84531	Lysobacter antibioticus	ribosomal/RiPP	0
+BGC0002631	394095	Pyxidicoccus fallax	ribosomal/RiPP	0
+BGC0002632	2914041	Nostoc sp. UHCC 0870	NRPS/Type I	0
+BGC0002633	111781	Leptolyngbya sp. PCC 7376	other/other	0
+BGC0002634	66428	Streptomyces parvus	PKS/Unknown; NRPS/Type I; other/other	0
+BGC0002635	103728	Actinokineospora diospyrosa	ribosomal/RiPP	0
+BGC0002637	2203211	Streptomyces sp. WAC 06783	NRPS/Type I	7
+BGC0002638	2203201	Streptomyces sp. WAC 00631	NRPS/Type I	7
+BGC0002639	879302	Lactobacillus iners LEAF 2052A-d	NRPS/Type I	0
+BGC0002640	485447	Thalassomonas actiniarum	ribosomal/RiPP	0
+BGC0002641	326423	Bacillus velezensis FZB42	NRPS/Type I	3
+BGC0002642	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	other/other	0
+BGC0002643	2712845	Aetokthonos hydrillicola Thurmond2011	other/other	0
+BGC0002644	860625	Chondria armata	other/other; terpene/Unknown	0
+BGC0002645	208964	Pseudomonas aeruginosa PAO1	other/other	0
+BGC0002646	1873369	Aspergillus hancockii	PKS/Unknown	0
+BGC0002648	2926851	Shewanella sp. N2AIL	PKS/Unknown	0
+BGC0002649	2919322	Amycolatopsis sp. EV170708-02-1	NRPS/Type I; PKS/Unknown	0
+BGC0002650	2699428	Streptomyces sp. ATCC 21386	PKS/Unknown; NRPS/Type I	0
+BGC0002651	77044	Rosellinia necatrix	terpene/Unknown	0
+BGC0002652	2315235	Streptomyces sp. SHP22-7	other/other; saccharide	0
+BGC0002653	528191	Paenibacillus xylanexedens	NRPS/Type I	0
+BGC0002654	77133	uncultured bacterium	NRPS/Type I	10
+BGC0002655	1859971	Paramyrothecium roridum	NRPS/Type I	0
+BGC0002656	1449353	Streptacidiphilus oryzae TH49	PKS/Unknown	0
+BGC0002657	68270	Streptomyces spectabilis	PKS/Unknown; NRPS/Type I	0
+BGC0002658	284135	Sarocladium oryzae	PKS/Unknown; NRPS/Type I	0
+BGC0002659	1121939	Halomonas anticariensis FP35 = DSM 16096	ribosomal/RiPP	0
+BGC0002660	634771	Chitinophaga eiseniae	NRPS/Type I	0
+BGC0002661	2919940	Streptomyces tasikensis	NRPS/Type I	0
+BGC0002662	200379	Lentzea flaviverrucosa	NRPS/Type I	0
+BGC0002663	1333538	Bacillus amyloliquefaciens UMAF6639	ribosomal/RiPP	0
+BGC0002664	2784450	Xylaria sp. 218_066	NRPS/Type I	0
+BGC0002665	629265	Pseudomonas syringae pv. maculicola str. ES4326	ribosomal/RiPP	0
+BGC0002666	1400207	Streptomyces sp. MA37	NRPS/Type I; other/other	0
+BGC0002667	238834	Clostridium estertheticum	ribosomal/RiPP	0
+BGC0002668	238834	Clostridium estertheticum	ribosomal/RiPP	0
+BGC0002669	1463920	Streptomyces sp. NRRL S-87	ribosomal/RiPP	0
+BGC0002670	426428	Fusarium oxysporum f. sp. lycopersici 4287	other/other	0
+BGC0002671	1871626	Verrucosispora sp.	PKS/Unknown	0
+BGC0002672	1873460	Saccharothrix sp.	PKS/Unknown	0
+BGC0002673	455632	Streptomyces griseus subsp. griseus NBRC 13350	PKS/Unknown; other/other	0
+BGC0002674	1351	Enterococcus faecalis	ribosomal/RiPP	0
+BGC0002675	43658	Pseudoalteromonas rubra	PKS/Unknown	0
+BGC0002676	1892	Streptomyces anulatus	NRPS/Type I	0
+BGC0002677	63737	Nostoc punctiforme PCC 73102	other/other	0
+BGC0002678	983594	Burkholderia cepacia ATCC 25416	NRPS/Type I	0
+BGC0002679	243365	Chromobacterium violaceum ATCC 12472	NRPS/Type I	0
+BGC0002680	243365	Chromobacterium violaceum ATCC 12472	NRPS/Type I	0
+BGC0002681	177416	Francisella tularensis subsp. tularensis SCHU S4	other/other	0
+BGC0002682	674	Vibrio mimicus	other/other	0
+BGC0002683	103690	Nostoc sp. PCC 7120 = FACHB-418	NRPS/Type IV	0
+BGC0002684	2844382	Pseudonocardia sp. ICBG1293	NRPS/Type I	0
+BGC0002685	553201	Rothia mucilaginosa ATCC 25296	NRPS/Type I	0
+BGC0002686	2591108	Actinomadura sp. WMMA1423	NRPS/Type I	0
+BGC0002687	1678028	Massilia sp. NR 4-1	PKS/Unknown; NRPS/Type I	0
+BGC0002688	35762	Planobispora rosea	NRPS/Type I	0
+BGC0002689	522373	Stenotrophomonas maltophilia K279a	NRPS/Type I	0
+BGC0002690	1479020	Verrucosispora sp. FIM060022	other/other	0
+BGC0002691	170651	Vibrio neptunius	NRPS/Type I	0
+BGC0002692	1572660	Kribbella speibonae	other/other	0
+BGC0002693	2169583	Pseudomonas sp. SXM-1	NRPS/Type I	0
+BGC0002694	383629	Phaeobacter inhibens 2.10	other/other	0
+BGC0002695	2736254	Bacillus sp. WMMC1349	NRPS/Type I	0
+BGC0002696	1833	Rhodococcus erythropolis	NRPS/Type I	0
+BGC0002697	1003195	Streptomyces cattleya NRRL 8057 = DSM 46488	NRPS/Type I; PKS/Unknown	2
+BGC0002698	999550	Pseudophaeobacter arcticus DSM 23566	ribosomal/RiPP	0
+BGC0002699	63737	Nostoc punctiforme PCC 73102	ribosomal/RiPP	0
+BGC0002700	1793963	Bacillus nakamurai	ribosomal/RiPP	0
+BGC0002701	49283	Paenibacillus thiaminolyticus	ribosomal/RiPP	0
+BGC0002702	2203210	Streptomyces sp. WAC 06738	NRPS/Type I	9
+BGC0002703	1364935	Halorussus salinus	ribosomal/RiPP	0
+BGC0002704	1364935	Halorussus salinus	ribosomal/RiPP	0
+BGC0002705	1364935	Halorussus salinus	ribosomal/RiPP	0
+BGC0002706	34	Myxococcus xanthus	NRPS/Type I	0
+BGC0002707	741705	Coniophora puteana RWD-64-598 SS2	terpene/Unknown	0
+BGC0002708	741705	Coniophora puteana RWD-64-598 SS2	terpene/Unknown	0
+BGC0002709	229533	Fusarium graminearum PH-1	PKS/Unknown	0
+BGC0002710	655844	Metarhizium robertsii ARSEF 23	NRPS/Type I	0
+BGC0002711	63737	Nostoc punctiforme PCC 73102	PKS/Unknown	0
+BGC0002712	310779	Streptomyces yanglinensis	PKS/Unknown	0
+BGC0002713	141679	Photorhabdus laumondii subsp. laumondii	NRPS/Type I	3
+BGC0002714	141679	Photorhabdus laumondii subsp. laumondii	NRPS/Type I; PKS/Unknown	3
+BGC0002715	141679	Photorhabdus laumondii subsp. laumondii	NRPS/Type I; PKS/Unknown	2
+BGC0002716	141679	Photorhabdus laumondii subsp. laumondii	NRPS/Type I	5
+BGC0002717	984208	Sphaerospermopsis torques-reginae ITEP-024	other/other	0
+BGC0002718	2691577	Actinomadura sp. RB99	NRPS/Type I	0
+BGC0002719	294	Pseudomonas fluorescens	NRPS/Type I	8
+BGC0002721	112509	Hordeum vulgare subsp. vulgare	saccharide	0
+BGC0002722	4113	Solanum tuberosum	other/other; terpene/Unknown; saccharide	0
+BGC0002723	180498	Jatropha curcas	terpene/Unknown	0
+BGC0002724	180498	Jatropha curcas	terpene/Unknown	0
+BGC0002725	1312234	Streptomyces prunicolor NBRC 13075	ribosomal/RiPP	0
+BGC0002726	45130	Bipolaris sorokiniana	PKS/Unknown	0
+BGC0002727	1735992	Neonectria sp. DH2	PKS/Unknown; NRPS/Type I	0
+BGC0002728	690307	Aspergillus aculeatus ATCC 16872	NRPS/Type I; terpene/Unknown	0
+BGC0002729	367110	Neurospora crassa OR74A	PKS/Unknown	0
+BGC0002730	104259	Penicillium brasilianum	NRPS/Type I	0
+BGC0002731	2582783	Aspergillus nanangensis	PKS/Unknown	0
+BGC0002732	479432	Streptosporangium roseum DSM 43021	PKS/Unknown	0
+BGC0002733	28095	Burkholderia gladioli	other/other	0
+BGC0002734	341663	Aspergillus terreus NIH2624	PKS/Unknown	0
+BGC0002735	665007	Streptomyces incarnatus	PKS/Unknown; NRPS/Type I	0
+BGC0002736	341663	Aspergillus terreus NIH2624	terpene/Unknown	0
+BGC0002745	60169	Penicillium polonicum	PKS/Unknown	0
+BGC0002746	1314807	Dendrothele bispora CBS 962.96	ribosomal/RiPP	0
+BGC0002747	5353	Lentinula edodes	ribosomal/RiPP	0
+BGC0002749	41067	Aspergillus candidus	NRPS/Type VI; PKS/Type I	0
+BGC0002750	1984801	Streptomyces sp. CLI2509	ribosomal/unmodified	0
+BGC0002751	589385	Amycolatopsis xylanica	ribosomal/unmodified	0
+BGC0002752	1148509	Pseudomonas prosekii LMG 26867	NRPS/Type I	0
+BGC0002754	1454205	Moorena producens JHB	NRPS/Type I	0
+BGC0002755	1597781	Eleftheria terrae P9846	NRPS/Type I	0
+BGC0002758	227321	Aspergillus nidulans FGSC A4	PKS/Type I	0
+BGC0002759	293381	Penicillium bialowiezense CBS 227.28	terpene/Sesquiterpene; PKS/Iterative type I	0
+BGC0002760	184914	Corallococcus coralloides 1071	NRPS/Type I	0
+BGC0002765	2056244	Pseudomonas sp. QS1027	NRPS/Type I	0
+BGC0002768	1150862	Pseudomonas fuscovaginae UPB0736	NRPS/Type I	0
+BGC0002775	2842355	Pseudomonas fakonensis strain COW40	NRPS/Type I	0
+BGC0002778	86192	Pseudomonas  chlororaphis subsp. aurantiaca DSM 19603	NRPS/Type I	0
+BGC0002779	1397282	Pseudomonas sp. PH1b	NRPS/Type I	1
+BGC0002786	455632	Streptomyces griseus subsp. griseus nbrc 13350 	terpene/Sesquiterpene	0
+BGC0002788	316280	Streptomyces peucetius subsp. caesius ATCC 27952	PKS/Modular type I	0
+BGC0002789	1914	Streptomyces lavendulae strain YAKB-15	PKS/Modular type I	0
+BGC0002804	1124983	Pseudomonas protegens CHA0	other/other	0
+BGC0002805	68239	Streptomyces mirabilis strain P8-A	other/other	0
+BGC0002806	674054	Pseudomonas baetica a390	NRPS/Type I; PKS/Type I	0
+BGC0002808	680198	Streptomyces scabiei 87.22	PKS/Type I	0
+BGC0002810	68270	Streptomyces spectabilis CPCC 200148	NRPS/Type I; PKS/Unknown	0
+BGC0002812	759273	Colletotrichum higginsianum IMI 349063	PKS/Type I; terpene/Monoterpene	0
+BGC0002813	442870	Acanthopleuribacter pedis KCTC 12899	PKS/Trans-AT type I; NRPS/Type I	0
+BGC0002814	442870	Acanthopleuribacter pedis KCTC 12899	NRPS/Type I; PKS/Trans-AT type I	0
+BGC0002815	442870	Acanthopleuribacter pedis KCTC 12899	NRPS/Type I; PKS/Modular type I	0
+BGC0002816	455432	Nocardia terpenica AUSMDU00012715	PKS/Modular type I	0
+BGC0002825	455432	Nocardia terpenica IFM 0406	ribosomal/unmodified	0
+BGC0002826	1121302	Clostridium cavendishii DSM 21758	other/other	0
+BGC0002832	54914	Brevibacillus parabrevis HD1.4A	NRPS/Type I	15
+BGC0002835	1437453	Streptomyces S. leeuwenhoekii Streptomyces leeuwenhoekii DSM42122	ribosomal/RiPP	0
+BGC0002844	1108140	Bukrholderia  catarinensis 89	NRPS/Type I; PKS/Type I	0
+BGC0002845	330879	Aspergillus fumigatus Af293	PKS/Type I; terpene/Diterpene	0
+BGC0002846	2023057	Orpheovirus  IHUMI-LCC2	terpene/Sesterterpene	0
+BGC0002847	655844	Metarhizium robertsii ARSEF23	PKS/Type I	0
+BGC0002848	75552	Aspergillus duricaulis  CBS 481.65	PKS/Type I	0
+BGC0002849	2715282	Aspergillus luteorubrus  MST-FP2246	PKS/Type II highly reducing	0
+BGC0002850	1931	Streptomyces  PC5	NRPS/Type I	0
+BGC0002851	1188315	Streptomyces violaceusniger AgN23	PKS/Type I	0
+BGC0002852	3077947	Pestalotiopsis sp BRIP 39872	NRPS/Type I; PKS/Type I	0
+BGC0002853	67301	Streptomyces fragilis NBRC 12862	NRPS/Type VI	0
+BGC0002854	3107663	Eudoremicrobium malaspinii 	ribosomal/RiPP	0
+BGC0002855	469280	 Aspergillus striatus ATCC 64988	terpene/Diterpene	0
+BGC0002856	1494466	Burkholderia FERM  BP-3421	ribosomal/RiPP	0
+BGC0002857	81972	Arabidopsis lyrata 	terpene/Triterpene	0
+BGC0002858	1931	Actinomycetes Streptomyces sp. GG23	NRPS/Type I	0
+BGC0002859	152480	Burkholderia ambifaria BCC0203	PKS/Type I	0
+BGC0002860	2810306	Streptomyces sp. CL12-4	terpene/Diterpene	0
+BGC0002861	1121386	Dendrosporobacter quercicolus DSM 1736	PKS/Type III	0
+BGC0002862	1931	Streptomyces sp. 	PKS/Type I	0
+BGC0002863	310350	Nocardiopsis sp. HB-J378	PKS/Type II aromatic	0
+BGC0002864	2911399	Ovatospora sp. SCSIO SY280D	PKS/Type I	0
+BGC0002865	137221	Rheum palmatum 	PKS/Type III	0
+BGC0002866	205918	Pseudomonas syringae B728a	NRPS/other	0
+BGC0002867	2003561	Penicillium  meliponae  MMSRG-058	PKS/Type I	0
+BGC0002868	1931	Streptomyces sp PC5	NRPS/Type I	10
+BGC0002869	2748873	Streptomyces sp. CB04723	PKS/Type II highly reducing	0
+BGC0002870	271848	Burkholderia thailandensis E264	ribosomal/RiPP	0
+BGC0002871	41899	 Burkholderia plantarii ATCC 43733	NRPS/Type I	0
+BGC0002872	5503	Curvularia lunata ATCC 74067	PKS/Type I	0
+BGC0002873	28095	Burkholderia gladioli BCC0238	PKS/Type I	0
+BGC0002874	1400770	Cladonia metacorallifera KoLRI002260	PKS/Type I	0
+BGC0002875	32244	Quillaja saponaria 	terpene/Triterpene	0
+BGC0002876	1810909	 Aspergillus desertorum CBS 653.73	terpene/Diterpene	0
+BGC0002877	983644	 Cordyceps Cordyceps militaris CM01	PKS/Type I	0
+BGC0002878	471852	  Thermomonospora curvata DSM43183	ribosomal/RiPP	0
+BGC0002879	1931	Streptomyces sp. 	NRPS/Type I	0
+BGC0002880	2480854	Hormoscilla sp. GUM007	NRPS/Type I	0
+BGC0002881	28095	Burkholderia gladioli BCC0238	NRPS/Type I	0
+BGC0002882	2689578	Streptomyces  unclassified Streptomyces RK44	ribosomal/RiPP	0
+BGC0002883	1353983	Cladonia macilenta KoLRI003786	PKS/Type I	0
+BGC0002884	162425	Aspergillus nidulans  FSGC A1145	NRPS/Type I	0
+BGC0002885	1449976	Kutzneria albida DSM 43870	PKS/Type II highly reducing	0
+BGC0002886	1702241	Caldora  penicillata  FK14-30	NRPS/Type I; PKS/Type I	0
+BGC0002887	645133	Colletotrichum graminicola M1.001	PKS/Type I	0
+BGC0002888	156453	Streptomyces yunnanensis 	ribosomal/RiPP	0
+BGC0002889	1871188	Kitasatospora  sp. YINM00002	NRPS/Type I	0
+BGC0002890	312306	Pseudomonas entomophila 4A7	NRPS/Type I	0
+BGC0002891	1756131	Arthrinium sp. NF2194	PKS/Type II aromatic; terpene/Sesquiterpene	0
+BGC0002892	98346	Actinomadura  parvosata subsp.  kistnae 	NRPS/Type I	0
+BGC0002893	68223	Streptomyces katrae NRRL B-16271	ribosomal/RiPP	0
+BGC0002894	488731	Burkholderia seminalis Bp9022	ribosomal/RiPP	0
+BGC0002895	446	Legionella pneumophila 	ribosomal/RiPP	0
+BGC0002896	446	Legionella pneumophila 	ribosomal/RiPP	0
+BGC0002897	1304885	Desulforegula conservatrix Mb1Pa	ribosomal/RiPP	0
+BGC0002898	317735	Enterococcus caccae 	ribosomal/RiPP	0
+BGC0002899	1396	Bacillus cereus strain CMCC P0011 plasmid pRML05	ribosomal/RiPP	0
+BGC0002900	1169311	Enterococcus faecalis ATCC 6055	ribosomal/RiPP	0
+BGC0002901	105612	Dellaglioa algida CMTALT10	ribosomal/RiPP	0
+BGC0002902	1396	Bacillus cereus 	ribosomal/RiPP	0
+BGC0002903	411235	Streptacidiphilus melanogenes 	ribosomal/RiPP	0
+BGC0002904	1341132	  	PKS/Type I	0
+BGC0002905	2696576	 Taiwanofungus camphoratus S27	terpene/Sesquiterpene	0
+BGC0002906	3702	Arabidopsis thaliana 	terpene/Triterpene	0
+BGC0002907	587909	Amycolatopsis arida CGMCC 4.5579	terpene/Diterpene	0
+BGC0002908	1940	Streptomyces albireticuli NRRL B-1670	terpene/Diterpene	0
+BGC0002909	199592	Microbacterium paraoxydans DSM 15019	ribosomal/RiPP	0
+BGC0002910	246196	Mycolicibacterium smegmatis MC2 155	ribosomal/RiPP	0
+BGC0002911	1229662	Pestalotiopsis fici W106-1	NRPS/Type I; PKS/Type I	0
+BGC0002912	2741070	Sorangiineae  MSr11367	NRPS/Type II	0
+BGC0002913	88074	Kitasatospora cineracea DSM 44781	NRPS/Type I; PKS/Type I	0
+BGC0002914	3019847	Okeania sp. VPG18-21 	NRPS/Type I	0
+BGC0002915	2980556	Streptomyces sp. CA-278952	NRPS/Type I; PKS/Type I	0
+BGC0002916	114700	Streptomyces indonesiensis DSM41759	PKS/Type II aromatic	0
+BGC0002917	147802	Lactobacillus iners 	ribosomal/RiPP	0
+BGC0002918	2981253	Pseudomonas cow5 	NRPS/Type I	0
+BGC0002919	68187	Streptomyces cirratus 248-Sq2	NRPS/Type I	0
+BGC0002920	907463	Longimycelium tulufanense CGMCC 4.5737 (DSM 46696)	ribosomal/RiPP	0
+BGC0002921	1609100	Streptomyces sp. NRRL S-1521	ribosomal/RiPP	0
+BGC0002922	3107663	Eudoremicrobium malaspinii 	ribosomal/RiPP	0
+BGC0002923	1047172	Nocardia sp. CS682	PKS/Type III	0
+BGC0002924	1926885	Actinomadura rubteroloni RB29	PKS/Type II aromatic	0
+BGC0002925	1890733	Limnothrix  sp.  CACIAM 69d	ribosomal/RiPP	0
+BGC0002926	294	Pseudomonas fluorescens strain MYb115	PKS/Type I	0
+BGC0002927	406817	Xenorhabdus  nematophila  ATCC 19061	ribosomal/RiPP	0
+BGC0002928	1931	Streptomyces sp. MST-91080	PKS/Type I	0
+BGC0002929	352472	Dictyostelium discoideum AX4	PKS/Type I	0
+BGC0002930	1835702	Penicillium arizonense IBT 12289	PKS/Type II aromatic; terpene/Sesquiterpene	0
+BGC0002931	1982761	Streptomyces sp. CS113	NRPS/Type I; PKS/Type I	0
+BGC0002932	37632	Amycolatopsis sp. strain DEM30355	PKS/Type II aromatic	0
+BGC0002933	1635095	 Albophoma Albaphoma yamanashiensis (Tolypocladium album) FO-254	terpene/Diterpene	0
+BGC0002934	33	Myxococcus  fulvus MCy8288	ribosomal/RiPP	0
+BGC0002935	47874	Micromonospora rosaria strain DSM 803	ribosomal/RiPP	0
+BGC0002936	87276	Umbilicaria deusta 	PKS/Type I	0
+BGC0002937	1	Chondromyces  crocatus  Cm c5	NRPS/Type I	0
+BGC0002938	5518	Fusarium graminearum F15	terpene/Sesquiterpene	0
+BGC0002939	1931	Streptomyces sp. 	NRPS/Type I	0
+BGC0002940	56	Sorangium cellulosum So ce1875	NRPS/Type VI; PKS/Type I	0
+BGC0002941	66423	Streptomyces eurocidicus CGMCC 4.1086	PKS/Type II aromatic	0
+BGC0002942	1929279	Myxococcus sp sp. MCy9171	ribosomal/RiPP	0
+BGC0002943	1137284	Marinomonas fungiae JCM 18476	ribosomal/RiPP	0
+BGC0002944	1771346	Anabaena sp. XSPORK2A	NRPS/Type I; PKS/Type I	3
+BGC0002945	2997651	Streptomyces  sp. 438-3	PKS/Type II aromatic	0
+BGC0002946	676	Vibrio fluvialis ATCC 33809	ribosomal/RiPP	0
+BGC0002947	92644	Streptomyces malaysiensis NA3722	NRPS/other	0
+BGC0002948	686293	Streptomyces sp. 211726	PKS/Type I	0
+BGC0002949	3034230	Microbulbifer sp. VAAF005	NRPS/Type I	0
+BGC0002950	2712845	Aetokthonos hydrillicola Thurmond2011	NRPS/Type I; PKS/Type I	0
+BGC0002951	2842355	Pseudomonas fakonensis strain COW40	NRPS/Type I	0
+BGC0002952	449441	Microcystis aeruginosa  NIES-88	ribosomal/RiPP	0
+BGC0002953	326622	Annulohypoxylon moriforme CBS 123579	PKS/Type I; terpene/Sesquiterpene	0
+BGC0002954	479430	Actinospica  robiniae  DSM 44927	ribosomal/RiPP	0
+BGC0002955	1282	Staphylococcus epidermidis IVK83	NRPS/Type I	0
+BGC0002956	1213857	Colletotrichum orbiculare 104-T (MAFF 240422)	terpene/Sesterterpene	0
+BGC0002957	135947	Actinoplanes awajinensis subsp. mycoplanecinus ATCC 33919	NRPS/Type I	0
+BGC0002958	1931	Streptomyces sp.  AM4900	PKS/Type I	0
+BGC0002959	285515	Streptomyces albospinus  JCM3399	PKS/Type II aromatic	0
+BGC0002960	943816	Streptomyces  qinglanensis  CGMCC 4.6825	NRPS/Type I; PKS/Type I	0
+BGC0002961	1931	Streptomyces sp. SN-C1	PKS/Type II highly reducing	0
+BGC0002962	2761619	Nodularia sphaerocarpa UHCC 0038	NRPS/Type I	0
+BGC0002963	2993315	Paucibacter aquatile B51	ribosomal/RiPP	0
+BGC0002964	316280	Streptomyces peucetius ATCC 27952	PKS/Type I	0
+BGC0002965	1128664	Amycolatopsis cihanbeyliensis DSM 45679	ribosomal/RiPP	0
+BGC0002966	2715282	Aspergillus luteorubrus MST-FP2246	PKS/Type I	0
+BGC0002967	486	Neisseria  lactamica  NCTC10618	ribosomal/RiPP	0
+BGC0002968	648999	Micromonospora  sp. L5	ribosomal/RiPP	0
+BGC0002969	391037	Salinispora  arenicola  CNS-205	terpene/Diterpene	0
+BGC0002970	36656	Penicillium  crustosum PRB-2	PKS/Type I	0
+BGC0002971	229533	Fusarium  graminearum  PH-1 	PKS/Type I	0
+BGC0002972	235985	 Streptacidiphilus jiangxiensis 	ribosomal/RiPP	0
+BGC0002973	2913412	Streptomyces  sp. CB09030	PKS/Type I	0
+BGC0002974	376150	Paraliomyxa  miuraensis SMH-27-4	NRPS/Type I; PKS/Type I	0
+BGC0002975	1224151	Dickeya solani MK10	NRPS/Type I; PKS/Type I	0
+BGC0002976	1488356	Streptomyces sp. MBT27	NRPS/Type I	0
+BGC0002977	1423	Bacillus  subtilis  fmb60	NRPS/Type I; PKS/Type I	0
+BGC0002978	1931	Streptomyces sp SNJ018	NRPS/Type I	10
+BGC0002979	1872127	Actinoallomurus  sp. ID145808	NRPS/Type I; PKS/Type I	0
+BGC0002980	451804	Aspergillus fumigatus A1163	PKS/Type I	0
+BGC0002981	1931	Streptomyces sp MS-271 	ribosomal/RiPP	0
+BGC0002982	1172030	Micromonospora  sp. WMMB235	PKS/Type II aromatic	0
+BGC0002983	1914	Streptomyces lavendulae BCRC 12163	NRPS/Type III; saccharide	0
+BGC0002984	1079268	Dactylonectria  alcacerensis  CT-6	PKS/Type I	0
+BGC0002985	2884823	Paramyrothecium sp. XJ0827 	NRPS/Type I	0
+BGC0002986	1931	Streptomyces sp MS-271 	ribosomal/RiPP	0
+BGC0002987	2211609	Fusarium  scirpi CGMCC 3.3656	PKS/Type I	0
+BGC0002988	3064901	Streptomyces sp. FXY-T5	PKS/Type I	0
+BGC0002989	3032582	Microbulbifer  sp. MLAF003	NRPS/Type I	0
+BGC0002990	1970	Streptomyces morookaensis NRRL B-12429	ribosomal/RiPP	0
+BGC0002991	2923272	Streptomyces tubbatahanensis  strain DSD3025	PKS/Type II aromatic	0
+BGC0002992	2203203	Streptomyces  WAC1420	saccharide	0
+BGC0002993	69781	Penicillium oxalicum MEFC104	NRPS/Type I; PKS/Type I	0
+BGC0002994	3002640	Streptomyces sp. 71268	NRPS/Type I	0
+BGC0002995	69789	Penicillium  soppii CBS:869.70	NRPS/Type I	5
+BGC0002996	293374	Penicillium palitans NRRL 2033	NRPS/Type I	0
+BGC0002997	553480	Photorhabdus asymbiotica subsp. asymbiotica ATCC 43949	ribosomal/RiPP	0
+BGC0002998	1053259	Neonectria discophora SNB-CN63	PKS/Type I	0
+BGC0002999	1365484	Penicillium roqueforti FM164	PKS/Type I	0
+BGC0003000	396772	Streptomyces lavendulae  subsp. lavendulae	NRPS/Type I	0
+BGC0003001	260742	Streptomyces sp SS	NRPS/Type I	0
+BGC0003002	1433141	Actinoplanes sp. DSM24059	ribosomal/RiPP	0
+BGC0003003	1532557	Achromobacter sp. RTa	ribosomal/RiPP	0
+BGC0003004	1331668	Streptomyces  sparsogenes   DSM 40356	ribosomal/RiPP	0
+BGC0003005	564369	Luteibacter anthropi DSM 23190	NRPS/Type I	0
+BGC0003006	2041049	Cephalotrichum gorgonifer NG_p51	PKS/Type I	0
+BGC0003007	443923	Planktothrix agardhii NIES-205	NRPS/Type I	0
+BGC0003008	47855	Micromonospora citrea strain DSM 43903	ribosomal/RiPP	0
+BGC0003009	1503925	Pedobacter  lusitanus NL19	ribosomal/RiPP	0
+BGC0003010	417203	Mycetohabitans  endofungorum B5 (HKI-0456)	NRPS/Type I	0
+BGC0003011	3047880	Phaeosphaeriaceae sp. CF-150626	PKS/Type I; terpene/Sesquiterpene	0
+BGC0003012	2571125	Streptomyces piniterrae sp. jys28 	PKS/Type II aromatic	0
+BGC0003013	5065	Aspergillus sp. SCSIO SX7S7	PKS/Type I	0
+BGC0003014	67365	Streptomyces sparsogenes ATCC 25498 	ribosomal/RiPP	0
+BGC0003015	85698	Achromobacter xylosoxidans sp. 2789STDY5663426	ribosomal/RiPP	0
+BGC0003016	1901	Streptomyces clavuligerus DSM 738	NRPS/Type I	0
+BGC0003017	1126212	Macrophomina phaseolina MS6	NRPS/Type I; PKS/Type I	0
+BGC0003018	69788	Penicillium Sclerotiorum SNB-CN111	PKS/Type I	0
+BGC0003019	1121022	Asticcacaulis benevestitus DSM 16100	ribosomal/RiPP	0
+BGC0003020	53446	Streptomyces cinnamoneus DSM 40646	NRPS/other	0
+BGC0003021	665004	Thermobifida cellulosilytica TB100	ribosomal/RiPP	0
+BGC0003022	158836	Enterobacter  hormaechei LB3	ribosomal/RiPP	0
+BGC0003023	413882	Caldimonas brevitalea DSM 7029	NRPS/Type I	0
+BGC0003024	330879	Aspergillus fumigatus Af293	NRPS/other	0
+BGC0003025	2968475	Mycoavidus sp. SF9855	NRPS/Type I	0
+BGC0003026	1265493	Streptomyces sp. LaPpAA-199	ribosomal/RiPP	0
+BGC0003027	3002640	Streptomyces sp. 71268	PKS/Type I	0
+BGC0003028	36652	Penicillium crustosum PRB-2	NRPS/Type I; PKS/Type II highly reducing	0
+BGC0003029	93372	Streptomyces sp.  CL190	PKS/Type III; terpene/Diterpene	0
+BGC0003030	1463892	Streptomyces sp. NRRL S‑1868	NRPS/other	0
+BGC0003031	1609100	 Streptomyces sp. NRRL S-1521	NRPS/other	0
+BGC0003032	69789	Penicillium soppii Okera-1 / IBT 18220	PKS/Type I	0
+BGC0003033	3074379	Streptomyces sp. 147326	ribosomal/RiPP	0
+BGC0003034	40382	Aspergillus ustus 3.3904	terpene/Sesquiterpene	0
+BGC0003035	444103	Streptomyces sp. CNQ-509 	ribosomal/RiPP	0
+BGC0003036	449441	Microcystis aeruginosa NIES-88	ribosomal/RiPP	0
+BGC0003037	55212	Erwinia rhapontici P45	PKS/Type I	0
+BGC0003038	1931	Streptomyces  sp, P01 	PKS/Type II aromatic	0
+BGC0003039	370978	Runella limosa DSM 17973	ribosomal/RiPP	0
+BGC0003040	1965334	Cystobacter  sp. SBCb004	NRPS/Type I; PKS/Type I	0
+BGC0003041	665912	Bipolaris sorokiniana ND90Pr	terpene/Sesquiterpene	0
+BGC0003042	2971798	Streptomyces ginsengnesis G7	NRPS/Type I; PKS/Type I	0
+BGC0003043	1114970	Pseudomonas ogarae 	ribosomal/RiPP	0
+BGC0003044	457944	Nostoc   sp. KVJ20	NRPS/Type I; saccharide	0
+BGC0003045	1163409	Rhodanobacter  thiooxydans LCS2	ribosomal/RiPP	0
+BGC0003046	1908	Streptomyces griseus subsp. griseus strain NRRL WC-3645	ribosomal/RiPP	0
+BGC0003047	1279085	Fusarium fujikuroi isolate IMI58289	NRPS/Type I	0
+BGC0003048	1110502	Tistrella mobilis KA081020-065	NRPS/Type I	0
+BGC0003049	316280	Streptomyces  peucetius subsp. caesius ATCC 27952	PKS/Type I	0
+BGC0003050	1522760	Streptomyces sp. ADI96-02 	ribosomal/RiPP	0
+BGC0003051	2833628	Streptomyces sp. MST-110588	NRPS/Type I	0
+BGC0003052	83382	Kitasatospora xanthocidica 	ribosomal/RiPP	0
+BGC0003053	685557	Mortierella alpina ATCC 32222	NRPS/Type I	0
+BGC0003054	41900	Aspergillus flavipes CNL-338	terpene/Diterpene	0
+BGC0003055	83382	Kitasatospora xanthocidica 	ribosomal/RiPP	0
+BGC0003056	2692796	Desertifilum sp. FACHB-866 	ribosomal/RiPP	0
+BGC0003057	63737	Nostoc punctiforme PCC 73102	PKS/Type III; saccharide	0
+BGC0003058	685557	Mortierella  alpina ATCC 32222	NRPS/Type I	0
+BGC0003059	1173111	Lihuaxuella thermophila 	ribosomal/RiPP	0
+BGC0003060	1522763	Streptomyces sp. ADI98-10	ribosomal/RiPP	0
+BGC0003061	498367	Streptomyces specialis GW41-1564	ribosomal/RiPP	0
+BGC0003062	1817406	Streptomyces marianii ICN19	ribosomal/RiPP	0
+BGC0003063	1839762	Streptomyces sp. DvalAA-43 	ribosomal/RiPP	0
+BGC0003064	1463874	Streptomyces sp. NRRL F-6131	PKS/Type II aromatic	0
+BGC0003065	2021	Thermobifida fusca 	ribosomal/RiPP	0
+BGC0003066	1888	Streptomyces albus ATCC 21838	saccharide	0
+BGC0003067	67263	Streptomyces griseus DSM 40695 or Tü 10 or ETH 7796	PKS/Type II arylpolyene	0
+BGC0003068	293	Brevundimonas diminuta  	ribosomal/RiPP	0
+BGC0003069	3054776	Microbulbifer sp. MKSA007	NRPS/Type I	0
+BGC0003070	1931	Streptomyces sp. JJC13	PKS/Type I	0
+BGC0003071	1121287	Chryseobacterium gregarium  DSM 19109	ribosomal/RiPP	0
+BGC0003072	229533	Fusarium graminearum PH-1	NRPS/Type I	0
+BGC0003073	43355	Crossiella  cryophila DSM 44230	terpene/Sesquiterpene	0
+BGC0003074	2077101	Pseudoalteromonas  T1lg65	NRPS/Type I	0
+BGC0003075	1449976	Kutzneria albida DSM 43870	PKS/Type II arylpolyene	0
+BGC0003076	1388766	Aspergillus ruber QEN-0407-G2 	NRPS/Type I	0
+BGC0003077	40382	Aspergillus ustus 3.3904	NRPS/Type III	0
+BGC0003078	58340	Streptomyces lavendulae subsp. lavendulae CCM 3239	PKS/Type II aromatic	0
+BGC0003079	1123320	Streptomyces flavidovirens DSM 40150	NRPS/Type V	0
+BGC0003080	371720	Streptomyces monomycini NRRL B-24309	NRPS/Type V	0
+BGC0003081	47763	Streptomyces lydicus NBRC 13058	ribosomal/RiPP	0
+BGC0003082	1883	Streptomyces lavendulae NRRL B-2774	NRPS/Type V	0
+BGC0003083	317655	Sphingopyxis alaskensis BR2256	ribosomal/RiPP	0
+BGC0003084	455193	Saccharopolyspora  antimicrobica DSM 45119	NRPS/Type V	0
+BGC0003085	40382	Aspergillus ustus ustus 3.3904 	NRPS/Type I	0
+BGC0003086	58117	actinomyces  Gram-positive bacteria  Microbispora rosea 	PKS/Type II aromatic	0
+BGC0003087	1343740	Streptomyces  rapamycinicus  NRRL 5491	PKS/Type I	0
+BGC0003088	201291	Penicillium brocae MA-231	terpene/Hemiterpene	0
+BGC0003089	1911	Streptomyces griseus IFO13350	PKS/Type III	0
+BGC0003090	1901	Streptomyces clavuligerus CGMCC 4.1611	terpene/Sesquiterpene	0
+BGC0003091	3311	Ginkgo biloba IRGN 6FRKPULKRB	terpene/Diterpene	0
+BGC0003092	2758041	Aureimonas mangrovi Aurantimonadaceae  M344	ribosomal/RiPP	0
+BGC0003093	2604179	Diaporthe sp. SYSU-MS4722	PKS/Type I	0
+BGC0003094	2633043	Phaeosphaeria sp. TTI001159	PKS/Type I	0
+BGC0003095	888745	Streptococcus  agalactiae  ATCC 13813	ribosomal/RiPP	0
+BGC0003096	563032	Rothia   dentocariosa M567	ribosomal/RiPP	0
+BGC0003097	762948	Rothia   dentocariosa  ATCC 17931	ribosomal/RiPP	0
+BGC0003098	1125724	Rothia  aeria  F0474	ribosomal/RiPP	0
+BGC0003099	192010	Fusarium mangiferae MRC7560	PKS/Type I	0
+BGC0003100	936556	Peptostreptococcaceae    bacterium AS15	ribosomal/RiPP	0
+BGC0003101	883155	Myroides   odoratus CIP 103059	ribosomal/RiPP	0
+BGC0003102	879301	 Lactobacillus   iners LEAF 2053A-b	ribosomal/RiPP	0
+BGC0003103	682148	Gardnerella   vaginalis 5-1	ribosomal/RiPP	0
+BGC0003104	883155	Myroides  odoratus CIP 103059	ribosomal/RiPP	0
+BGC0003105	784613	Lactobacillus   delbrueckii subsp. bulgaricus PB2003	ribosomal/RiPP	0
+BGC0003106	941968	 Clostridium   botulinum H04402 065	ribosomal/RiPP	0
+BGC0003107	883163	 Sphingobium  yanoikuyae  ATCC 51230	ribosomal/RiPP	0
+BGC0003108	2011797	Leptobacillium sp. CF-236968	PKS/Type I; terpene/Sesquiterpene	0
+BGC0003109	1718872	Stachybotrys sp. g12	PKS/Type I	0
+BGC0003110	2499835	Rubrivivax sp. ICH-3	ribosomal/RiPP	0
+BGC0003111	2986841	unclassified genus Myxococcaceae MCy9487	NRPS/Type I; PKS/Type I	0
+BGC0003112	43658	Pseudoalteromonas rubra 	ribosomal/RiPP	0
+BGC0003113	1955268	Jackrogersella multiformis CBS 119016	PKS/Type I	0
+BGC0003114	1883	Streptomyces sp. W2061	PKS/Type II aromatic	0
+BGC0003115	36656	Penicillium crustosum  PRB-2	PKS/Type I	0
+BGC0003116	67373	Streptomyces varsoviensis NRRL B-3589	ribosomal/RiPP	0
+BGC0003117	33	Myxococcus fulvus Mx f50	NRPS/Type I; PKS/Type I	0
+BGC0003118	2487000	hypomontagnella monticulosa MUCL 54604	PKS/Type I	0
+BGC0003119	690307	Aspergillus aculeatus ATCC 16872	terpene/Sesterterpene	0
+BGC0003120	1955266	Jackrogersella minutella CBS 135445	PKS/Type I	0
+BGC0003121	1123320	Embleya scabrispora DSM 41855	ribosomal/RiPP	0
+BGC0003122	391625	Plesiocystis pacifica SIR-1	ribosomal/RiPP	0
+BGC0003123	66429	Streptomyces roseoverticillatus 	ribosomal/RiPP	0
+BGC0003124	1206722	Nocardia araoensis NBRC 100135	PKS/Type I	0
+BGC0003125	1124835	Chryseobacterium carnipullorum DSM 25581	ribosomal/RiPP	0
+BGC0003126	425011	Aspergillus niger CBS 513.88	PKS/Type II aromatic	0
+BGC0003127	1931	Streptomyces sp. OUCMDZ-4348	PKS/Type I	0
+BGC0003128	1408	Bacillus pumilus B4107	ribosomal/RiPP	0
+BGC0003129	2726186	 Novosphingobium  sp. ERW19	ribosomal/RiPP	0
+BGC0003130	756982	Arthrobotrys oligospora ATCC 24927	NRPS/Type I	0
+BGC0003131	293387	Bacillus altitudinis ECC22	ribosomal/RiPP	0
+BGC0003132	55518	Magnetospirillum gryphiswaldense  R3/S1	PKS/Type I	0
+BGC0003133	2726186	Novosphingobium  sp. ERW19	ribosomal/RiPP	0
+BGC0003134	1908	Streptomyces globisporus 1912	PKS/Type II aromatic; saccharide	0
+BGC0003135	1934914	Cystobacterineae sp. MCy12733	NRPS/Type I; PKS/Type I	0
+BGC0003136	1929279	Myxococcus unclassified  MCy9171	ribosomal/RiPP	0
+BGC0003137	140437	Streptomyces sp. R1128	PKS/Type III	0
+BGC0003138	2849020	Schizonepeta tenuifolia 	terpene/Monoterpene	0
+BGC0003139	1214199	Streptococcus suis YS35	ribosomal/RiPP	0
+BGC0003140	27334	Penicillium expansum MD-8	terpene/Sesquiterpene	0
+BGC0003141	1306175	Streptomyces albofaciens JCM 4342	NRPS/Type I	0
+BGC0003142	229533	Fusarium graminearum PH-1	PKS/Type I; terpene/Diterpene	0
+BGC0003143	2974917	Amycolatopsis  sp.  PS_44_ISF1	PKS/Type I	0
+BGC0003144	136282	Pseudevernia furfuracea Physodic	PKS/Type I	0
+BGC0003145	1126212	Macrophomina phaseolina MS6	NRPS/Type I; PKS/Type II highly reducing	0
+BGC0003146	4565	Triticum aestivum 	terpene/Triterpene	0
+BGC0003147	124418	Tolypocladium album RK99-F33	NRPS/Type I; PKS/Type I	0
+BGC0003148	319629	Asperguillus brasiliensis 	NRPS/Type I	0
+BGC0003149	660028	Fusarium oxysporum MN25	NRPS/Type I; PKS/Type I	0
+BGC0003150	487627	Ascochyta  viciae-villosae ONG-16-641 (aka. AV22)	PKS/Type I	0
+BGC0003151	1365484	Penicillium roqueforti FM164	PKS/Type I	0
+BGC0003152	7668	Strongylocentrotus purpuratus 	PKS/Type I	0
+BGC0003153	948311	Fusarium proliferatum NRRL 62905	terpene/Sesterterpene	0
+BGC0003154	5059	Aspergillus flavus NRRL 3357	NRPS/Type I; PKS/Type I	0
+BGC0003155	1914	Streptomyces lavendulae NBRC 12789	NRPS/Type III; saccharide	0
+BGC0003156	1359208	Streptomyces  TP-A0356	NRPS/Type III; saccharide	0
+BGC0003157	198730	Talaromyces verruculosus TS63-9	terpene/Triterpene	0
+BGC0003158	1126212	Macrophomina phaseolina MS6	terpene/Triterpene	0
+BGC0003159	474922	Colletotrichum gloeosporioides 	terpene/Triterpene	0
+BGC0003160	314563	Streptomyces sp. TP-A0584	PKS/Type I; ribosomal/RiPP	0
+BGC0003161	1037530	Periglandula ipomoeae lasaF13	NRPS/Type III	0
+BGC0003162	35717	Epichloe festucae Fl1	NRPS/other	0
+BGC0003163	1037530	Periglandula ipomoeae IasaF13	terpene/Diterpene	0
+BGC0003164	1812480	Streptomyces  fd1-xmd	NRPS/other; saccharide	0
+BGC0003165	285500	Streptomyces luteocolor BD-12	NRPS/Type III; saccharide	0
+BGC0003166	183589	Pseudo-nitzschia multistriata 	terpene/Monoterpene	0
+BGC0003167	97485	Prymnesium parvum 12B1	PKS/Type I	0
+BGC0003168	2203203	Streptomyces sp. WAC1420	NRPS/Type I; saccharide	0
+BGC0003169	1406	Paenibacillus polymyxa PKB1	NRPS/Type I	0
+BGC0003170	1052684	Paenibacillus polymyxa M1	NRPS/Type I	0
