@@ -1,9 +1,6 @@
 # Do ketosynthase and adenylation domains evolve like a tree?
 
-Code, data and results for a phylogenetic and network analysis of ketosynthase (KS) and adenylation (A) domains from the curated biosynthetic gene clusters (BGCs) of MIBiG 4.0.
-
-Author: Ana Isabel Ferreira Pereira (MSc Bioinformatics and Computational Biology, Faculty of Sciences, University of Porto).
-Course report: Phylogenetic Analysis and Systematics, 2026/2027.
+Code, data and results for a phylogenetic and network analysis of ketosynthase (KS) and adenylation (A) domains from the curated biosynthetic gene clusters (BGCs) of MIBiG 4.0. *Devolped in the context of the course: Phylogenetic Analysis and Systematics, 2026/2027*. 
 
 ## Question
 
@@ -20,14 +17,21 @@ notebooks/
   03_phylogeny_pipeline_v2.ipynb   MAFFT, trimAl, IQ-TREE, NJ, nearest-neighbour test, delta null, summary.json
   04_outgroup_selection.ipynb      FabF/KAS II outgroups for KS (UniProt), with a decision log
 data/
+  entries_index.tsv                MIBiG 4.0 entry index (organism, taxon identifier, BGC class); input of notebook 02b
   ks_a_sequences_all.csv           all 9,968 domain sequences (5,406 KS, 4,562 A) with metadata
   KS_subsample.fasta, A_subsample.fasta, *_subsample_map.csv    the 200-sequence subsamples and their metadata
-  A_decisions.csv, A_sets.json     classification of 36 A domains (keep / flag / exclude) and the resulting datasets
-  KS_outgroups_*.fasta, *_table.csv, *_decision_log.json        outgroups and how they were chosen
+  A_decisions.csv, A_domains_checked.xlsx, A_sets.json          classification of 36 A domains (keep / flag / exclude),
+                                                                 with the reasons, and the resulting datasets
+  uniprot_fabF_candidates.tsv, uniprot_fabF_actino.tsv          UniProt tables the KS outgroups were drawn from
+  KS_outgroups_*.fasta, KS_outgroups_table.csv, KS_outgroups_decision_log.json    outgroups and how they were chosen
 results/
   phylo_<domain>_<set>[_<subset>]/ one folder per run: trimmed alignment (.trim.fasta, .trim.nex),
                                    ML tree (ml.treefile), IQ-TREE report (ml.iqtree), tree_ml.png, summary.json
-figures/                           figures of the report
+figures/
+  length_distributions.png         Figure 1
+  figure2_trees_KS_A.png           Figure 2 (ML trees of KS and A)
+  figure3_neighbornet_KS_A.png     Figure 3 (NeighborNet of KS and A)
+environment.yml                    conda environment (packages installed explicitly)
 ```
 
 ## Runs
@@ -41,19 +45,15 @@ figures/                           figures of the report
 
 All runs use model LG+F+R8 (selected by ModelFinder for KS and reused for A), 1,000 ultrafast bootstrap replicates, SH-aLRT, and random seed 42. The FabF outgroups did not form a clade excluding the KS, so all analyses are on unrooted trees.
 
-To repeat a run, open `03_phylogeny_pipeline_v2.ipynb` and set `DOMAIN`, `SET`, `SUBSET` and `MODEL` in the first code cell (for example `DOMAIN="A"; SET="none"; SUBSET="strict"; MODEL="LG+F+R8"`). Steps whose output file already exists are skipped.
+To repeat a run, open `03_phylogeny_pipeline_v2.ipynb` and set `DOMAIN`, `SET`, `SUBSET` and `MODEL` in the first code cell (for example `DOMAIN="A"; SET="none"; SUBSET="strict"; MODEL="LG+F+R8"`). Steps whose output file already exists are skipped. The notebooks expect the layout used while the analysis was run (`results/phylogeny_sequences/` for the inputs and `results/phylo_*/` for the outputs), so copy the files of `data/` there or adjust the paths in the first cells.
 
 ## What is not in this repository
 
-- The MIBiG 4.0 GenBank files (download them from https://mibig.secondarymetabolites.org). Notebook `02b` needs the path to them to be set in its first code cell.
+- The MIBiG 4.0 GenBank files (2,636 files; download them from https://mibig.secondarymetabolites.org). Notebook `02b` needs the path to them to be set in its first code cell.
 - Large IQ-TREE intermediate files (checkpoints, bootstrap trees, distance matrices) and the simulated alignments of the delta null.
-- The SplitsTree delta and Phi values. They were read by hand from SplitsTree App v6.11.1 and are recorded in the `splitstree` block of `summary.json` only for the two main runs. In the two sensitivity runs this block is empty.
+- The SplitsTree reports. The delta and Phi values were read by hand from SplitsTree App v6.11.1 and are recorded in the `splitstree` block of `summary.json` for the two main runs only. In the two sensitivity runs this block is empty.
 - The A-domain outgroups (notebook 05 was not used for the reported results).
 
 ## Software
 
-MAFFT v7.526 (`--auto`), trimAl (`-automated1`), IQ-TREE v3.1.4 (including AliSim), SplitsTree App v6.11.1, Python with Biopython, DendroPy, NumPy, pandas and matplotlib.
-
-## Licence
-
-To be decided.
+MAFFT v7.526 (`--auto`), trimAl (`-automated1`), IQ-TREE v3.1.4 (including AliSim), SplitsTree App v6.11.1, Python with Biopython, DendroPy, NumPy, pandas and matplotlib. `environment.yml` lists the packages installed in the conda environment used for the analysis; MAFFT, trimAl and IQ-TREE come from conda (bioconda).
