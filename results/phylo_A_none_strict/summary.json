@@ -29,19 +29,19 @@
   },
   "outgroup_check": {},
   "splitstree": {
-    "delta_P": 0.398,
-    "delta_WAG": 0.424,
-    "delta_WAG_gamma": 0.4397,
-    "phi_p_value": 0.998,
+    "delta_P": null,
+    "delta_WAG": null,
+    "delta_WAG_gamma": null,
+    "phi_p_value": null,
     "software": "SplitsTree App v6.11.1"
   },
   "delta_null": {
     "observed": 0.458,
     "null_mean": 0.39,
-    "null_min": 0.369,
-    "null_max": 0.413,
-    "n_sim": 20,
-    "p": 0.048
+    "null_min": 0.358,
+    "null_max": 0.415,
+    "n_sim": 200,
+    "p": 0.005
   },
   "nearest_neighbour_test": [
     {

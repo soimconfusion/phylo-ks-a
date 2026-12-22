@@ -38,12 +38,12 @@
     "software": "SplitsTree App v6.11.1"
   },
   "delta_null": {
-    "observed": 0.357,
-    "null_mean": 0.301,
-    "null_min": 0.29,
-    "null_max": 0.312,
-    "n_sim": 20,
-    "p": 0.048
+    "observed": 0.355,
+    "null_mean": 0.299,
+    "null_min": 0.274,
+    "null_max": 0.323,
+    "n_sim": 200,
+    "p": 0.005
   },
   "nearest_neighbour_test": [
     {

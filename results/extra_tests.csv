@@ -1,0 +1,20 @@
+run,grouping,version,tips,observed,null_mean,p
+KS_primary,genus (permuted between taxon ids),all neighbours,200,0.265,0.164,0.0002
+KS_primary,BGC class (permuted between BGCs),all neighbours,200,0.68,0.49,0.0001
+KS_primary,genus (permuted between taxon ids),other BGC only,200,0.26,0.156,0.0006
+KS_primary,BGC class (permuted between BGCs),other BGC only,200,0.67,0.484,0.0001
+KS_plus_actino,genus (permuted between taxon ids),all neighbours,200,0.255,0.164,0.0012
+KS_plus_actino,BGC class (permuted between BGCs),all neighbours,200,0.665,0.49,0.0002
+KS_plus_actino,genus (permuted between taxon ids),other BGC only,200,0.25,0.156,0.0005
+KS_plus_actino,BGC class (permuted between BGCs),other BGC only,200,0.655,0.484,0.0001
+A_main,genus (permuted between taxon ids),all neighbours,186,0.204,0.085,0.0001
+A_main,BGC class (permuted between BGCs),all neighbours,186,0.575,0.425,0.0002
+A_main,genus (permuted between taxon ids),other BGC only,186,0.188,0.06,0.0001
+A_main,BGC class (permuted between BGCs),other BGC only,186,0.565,0.409,0.0003
+A_main,14 flagged domains: nearest neighbour is also flagged,other BGC only,186,0.5,0.069,0.0001
+A_main,flagged domains among the 15 taxa with the highest Q-residual (WAG + gamma),-,186,8.0,1.12,0.0001
+A_main,median Q-residual: flagged / not flagged (WAG + gamma),-,186,0.0512,0.0225,
+A_strict,genus (permuted between taxon ids),all neighbours,172,0.203,0.081,0.0001
+A_strict,BGC class (permuted between BGCs),all neighbours,172,0.605,0.485,0.0048
+A_strict,genus (permuted between taxon ids),other BGC only,172,0.192,0.06,0.0001
+A_strict,BGC class (permuted between BGCs),other BGC only,172,0.593,0.474,0.0059
